@@ -1,0 +1,560 @@
+\documentclass[a4paper,10pt,ngerman]{scrartcl}
+
+% --- Engine detection ---
+\usepackage{iftex}
+
+% --- Language and quotes ---
+\usepackage{babel}              % uses "ngerman" from the class options
+\usepackage{csquotes}           % German quotation marks with \enquote
+
+% --- Fonts ---
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp}         % euro and other symbols
+  \usepackage{lmodern}
+\else                           % XeLaTeX / LuaLaTeX
+  \usepackage{unicode-math}     % also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+  \setmainfont{Latin Modern Roman}
+  \setsansfont{Latin Modern Sans}
+  \setmonofont{Latin Modern Mono}
+  \setmathfont{Latin Modern Math}
+\fi
+
+% KOMA headings: serif bold instead of the default bold sans-serif
+\setkomafont{disposition}{\normalfont\bfseries}
+
+% --- Math and chemistry ---
+\usepackage{amsmath}            % alignment and math modes
+\ifPDFTeX
+  \usepackage{amssymb}          % unicode-math covers this under XeLaTeX/LuaLaTeX
+\fi
+\usepackage[version=4]{mhchem}  % chemical equations
+
+% --- Layout ---
+\usepackage[left=4cm, right=2cm, top=2.5cm, bottom=2cm]{geometry} % Seitenränder
+\usepackage{setspace}           % line spacing
+\usepackage{fancyhdr}           % page numbers, headers
+\setlength{\headheight}{14.5pt}
+
+% Tiefe für Nummerierung und Inhaltsverzeichnis
+\setcounter{secnumdepth}{4}
+\setcounter{tocdepth}{4}
+
+% --- Graphics, floats, captions ---
+\usepackage{graphicx}
+\graphicspath{{Pictures_BL/}}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{xcolor}
+
+% --- Plots ---
+\usepackage{pgfplots}
+\pgfplotsset{width=7cm,compat=1.18}
+
+% --- Code listings ---
+\usepackage{listings}
+
+\definecolor{codegreen}{rgb}{0,0.5,0}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+
+\lstset{
+    language=Java,
+    basicstyle=\ttfamily\small,
+    keywordstyle=\color{blue}\bfseries,
+    commentstyle=\color{codegreen}\itshape,
+    stringstyle=\color{codepurple},
+    columns=fullflexible,           % removes the stretched letter spacing
+    keepspaces=true,                % keeps indentation intact
+    lineskip=-1pt,                  % tighter lines (try -0.5pt to -2pt)
+    showstringspaces=false,
+    breaklines=true,
+    breakatwhitespace=true,
+    tabsize=2,                      % narrower indentation
+    aboveskip=0.6em,
+    belowskip=0.6em,
+    xleftmargin=0.5em,
+}
+
+\usepackage{xurl}
+
+\title{\textbf{Biolumineszenz
+ in allen Basisnaturwissenschaften - Review und Evaluation}}
+\author{}
+\date{}
+
+% Seitenzahlen 
+\pagenumbering{arabic}
+\pagestyle{fancy}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+
+\begin{document}
+\maketitle
+\setstretch{1.5}
+\thispagestyle{empty} % Keine Seitenzahl
+
+\begin{center}
+  
+\begin{flushleft}
+  {\large\bfseries Ronja Johanna Ester}\\[1em]
+  {\large\bfseries Besondere Lernleistung im Fach Chemie}\\[1em]
+  {\large\bfseries Gymnasium Petrinum Brilon}\\[1em]
+  {\large\bfseries Schuljahr 2026/27}
+\end{flushleft}
+
+\begin{figure}[b]
+  \centering
+  \includegraphics[width=.3\linewidth]{Pictures_BL/Schullogo.png}
+\end{figure}
+\end{center}
+
+% Inhaltsverzeichnis
+\newpage 
+\thispagestyle{empty} % Keine Seitenzahl
+\tableofcontents
+
+\newpage
+
+%Inhalt beginnt
+
+\hfill \break 
+\textbf{Eine chemische Betrachtung von Biolumineszenz im chemischen Kontext und
+dessen Einordnung in Ökosystemen} % überschrift 
+
+\section{Einleitung}
+
+Biolumineszenz als Phänomen lässt sich in vielen verschiedenen Spezies 
+beobachten, jedoch steckt hinter vielen Formen des biologischen Leuchtens 
+ein ähnlicher chemischer Prozess. Dieser Prozess der Biolumineszenz soll in Folge
+dieser Review chemisch erklärt und biologisch eingeordnet werden. Dazu gehört die
+physikalische Grundlage, die diversen biochemische Ausprägungen und dessen Nutzen 
+in sowohl Ökosystemen als auch in verschiedenen Bereichen menschlicher
+Forschung und Industrien. Zur Unterstützung wurden außerdem Nachstellversuche 
+durchgeführt die die Wirksamkeit und Eigenschaften der involvierten Enzyme und Organismen
+untersuchen. 
+
+\section{2. Chemilumineszenz}
+
+Hinter der Biolumineszenz steckt der chemische Prozess der Chemilumeszenz(CL), die 
+dadurch definiert ist, dass im Rahmen einer chemischen Reaktion eines der 
+reagierenden Moleküle angeregt wird, was in der Freisetzung elektromagenetischer 
+Strahlung resultiert.$^{[1]}$
+\newline 
+\newline 
+Chemilumineszenz lässt sich in zwei Kategorien einteilen. Bei der direkten
+CL wird im Laufe einer chemischen Reaktion einer der Reaktionspartner energetisch
+angeregt, woraufhin er diese Energie direkt über die Emission eines Photons los wird. 
+Bei der indirekten CL wird die energie stattdessen durch einen chemilumineszenten 
+ressonanz energietranfer (CRET) von einem Molekül an ein anderes weitergegeben, welches
+den angeregten Zustand durch die emission von Licht aufheben kann.$^{[3]}$
+
+\begin{align*}
+  &\text{(a) direkt} \ce{A + B} \ce{-> C + D\text{*}} \ce{-> C + D + hv(\text{von D})} \\
+  &\text{(b) indirekt} \ce{A + B} \ce{-> C + D\text{*}} \ce{-> C\text{*} + D} 
+  \ce{-> C + D + hv(\text{von C})}
+\end{align*}
+
+Dass ein Molekül energetisch angeregt ist, was als chemiexcited intermediate(CEI) 
+bezeichnet wird, wird durch ein Sternchen am für das Molekül stehenden Buchstabens
+angezeig. Entsprechend statt Molekül A, angeregtes Molekül A*. Ist ein Molekül
+energetisch angeregt, stellt dies einen instabilen Zustand für das Molekül dar, den es möglichst schnell auflösen wird. In
+Phase 2 wird diese Energie in Form eines Photons freigesetzt, welches dann 
+unter anderem als sichtbares Licht verschiedener Farben von Menschen 
+wahrgenommen werden kann. Im gegensatz zur Fluoreszenz nimmt das Molekül 
+dabei vorher kein Photon auf, um ein angeregtes elektron zu erhalten, sondern
+erhält die nötige Energie durch die Interaktion und Veränderung durch einen
+Reaktionspartner.$^{[1]}$ 
+
+\subsection{2.1. Bedingungen der Chemilumeszenz }
+\subsubsection{2.1.1. Reaktionsthermie}
+
+Chemilumineszenz ist nicht durch die Thermie der Reaktion bedingt, da sowohl in 
+endo- als auch exothermen Reaktion Energie frei wird, wie in Folgender Abbildung 
+veranschaulicht wird.
+
+% Subfigures 
+\begin{figure}
+\centering
+\begin{subfigure}{.5\textwidth}
+  \centering
+  \includegraphics[width=.6\linewidth]{Exo_RK.png}
+  \caption{Endotherm}
+  \label{fig:sub1}
+\end{subfigure}%
+\begin{subfigure}{.5\textwidth}
+  \centering
+  \includegraphics[width=.6\linewidth]{endo_RK.png}
+  \caption{Exotherm}
+  \label{fig:sub2}
+\end{subfigure}
+\caption{Energiefreisetzung basierend auf der Reaktionsthermie$^{[1]}$}
+\label{fig:test}
+\end{figure}
+
+In beiden Fällen wird im Verlauf der Reaktion an einem Punkt Energie frei, die 
+auch in beiden Fällen in Form von elektromagnetischer Stahlung erfolgen kann.
+
+\subsubsection{2.1.2. Photonenenergie}
+Die resultierende Energie der Photonen darf dabei nicht kleiner sein als 
+die Summe aus Reaktionsenthalpie und Aktivierungsenergie sein, entsprechend gilt: 
+$$hf < E_a - \Delta H$$
+mit % später bitte nach links
+\begin{align*}
+    h &- \text{Planks Konstante} \\
+    f &- \text{Frequenz der Emitterten Strahlung} \\
+    E_a &- \text{Aktivierungsenergie der Reaktion} \\
+    \Delta H &- \text{Reaktionsenthalpie(Betrag)} \\
+\end{align*}
+
+\subsubsection{2.1.3. Reaktionsbedingungen}
+
+Eine Frage die sich dabei stellt, ist wann Chemilumineszenz tatsächlich eintritt, da
+überschüssige Energie ja auch über alternative Methoden freigesetzt werden kann.
+Für chemische Reaktionen gilt, dass mindestens eines der Edukte zu beginn bereits
+ein hohes energetisches Potential vorweisen muss, welches im Laufe der Reaktion
+dafür sorgt, dass ein energetisch angeregtes Intermediär Produkt P* entsteht. Dieses
+möchte diese Energie nun los werden und als Produkt P aus der Reaktion hervorgehen.
+P* hat die Möglichkeit die Energie durch die Emission eines Photons freizusetzten, sollte
+dies durch das vorherige Kriterium erlaubt sein, oder die Energie an andere 
+Moleküle weiterzugeben, in dem diese reagieren oder regulär durch Kollisionen 
+kinetische Energie austauschen. Emission ist dabei der schnellste Weg, um von P* zu
+P zu gelangen. Es kann außerdem zu Kombinationen aus Physikalischen 
+Energietransferprozessen und der Emission kommen, wo ein Teil der Energie das 
+System als elektromagnetiche Strahlung verlässt, während der Rest im System als 
+kinetische- oder Folgeaktivierungsenergie der moleküle verbleibt.$^{[1]}$ 
+
+\subsection{2.2. Chemilumineszenz am Beispiel von Luminol}
+
+Luminol ist der bekannteste Vertreter chemilumineszenter Reaktionen und wird 
+häufig als Schülerexperiment genutzt. Die Reaktion kann dadurch zusammengefasst werden,
+dass der Ausgangsstoff während der Reaktion zu einem angeregten Intermediärstoff 
+reagiert, der dann diesen Zustand wieder loswerden will.
+Liegt ausreichend Wasserstoffperoxid als Oxidationsmittel und der richtige pH-Wert
+in lösung vor, entsteht der Intermediärstoff
+LHOOH beziehungsweise das freie Luminol Radikal. Basierend darauf wie die 
+Konzentrationen der Reaktionspartner und lösungsbedingungen gehalten werden 
+unterschiedet sich auch die Lichtausbeute. charakteristisch für Luminol ist eine 
+gemessene Wellenlänge von $\lambda = 425$nm , was einem Türkis-Blau entspricht.$^{[3]}$
+Der Intermediärstoff wird nach dem Schema von Abbildung 2 wieder abgebaut.$^{[2]}$:
+
+\begin{figure}
+  \centering
+  \includegraphics[width=1\linewidth]{Luminol_reaktion.png}
+  \caption{Abbau von Luminol zu sichtbarem Licht$^{[3]}$}
+  \label{fig:l}
+\end{figure}
+
+In Abbildung 2 sieht man zunächst wie das luminol Molekül zu LHOOH oxidiert wird 
+und im nächsten Schritt in den angeregten Zustand gebracht wird. Im letztens Schritt
+wird das Verlassen dieses Zustandes gezeigt, wobei das Licht frei wird.
+
+An diesem Beispiel kann man sehen, dass der Prozess bei dem messbares Licht
+aus einer chemischen Reaktion hervorgeht an viele Bedingungnen geknüpft, und ich 
+Reaktionsketten eingebettet sein kann. Zusätzlich lässt sich feststellen, dass
+die gleiche Reaktion basierend auf den Bedingungen unterschiedliche 
+Lichtausbeuten bieten kann. Luminol fällt durch seinen letzten Schritt in die 
+Kategorie der direkten CL, da die Anregung nicht zuvor noch
+an andere Stellen verlagert wird. \newline \newline 
+
+Chemilumineszenz alleine hat bereits viele Anwendungen aber der Fokus im 
+Folgenden wird die Umsetzung in biologischen Systemen durch die biolumineszenz-
+Enzyme sein.
+
+% Lies nochmal Quelle 3 und ergänze mehr zum Reaktionsmechanismus
+
+
+
+\section{Anhang}
+
+% \cite{vasilev}
+% Last Name, Initialen: (Jahr). Titel. Titel Journal/volume, Page
+% Range. DOI + URL 
+
+\bibliographystyle{plain}
+\begin{thebibliography}{9}
+
+\bibitem{vasilev}
+    Vasil'ev, R.F.: (1970). Chemiluminescence Excitation Mechanisms.
+    \textit{Russian Chemical Reviews}, 39(6), S.\,529.
+    DOI: 10.1070/RC1970v039n06ABEH002004,
+    URL: \url{https://chooser.crossref.org/?doi=10.1070/RC1970v039n06ABEH002004}
+    [Stand: 19.08.2026].
+
+\bibitem{merényi}
+    Merényi', et al.: (1990). Luminol Chemiluminescence : Chemistry,
+Excitation, Emitter. \textit{Journal of bioluminescence and Chemiluminescence
+5(1), 53–56.} URL: \url{https://pubmed.ncbi.nlm.nih.gov/2156408/}
+[Stand: 19.08.2026].
+
+\bibitem{tzani}
+    Tzani, et al.: (2021). Direct and Indirect Chemiluminescence: Reactions,
+    Mechanisms and Challenges. \textit{MDPI: Molecules, 21(24), S.1.}
+    URL: \url{https://www.mdpi.com/1420-3049/26/24/7664} [Stand: 19.08.2026].
+
+\bibitem{herlitze}
+    Herlitze, et al.:(2026, August). Biolumineszenz und Fluoreszenzproteine. \textit{AZNB 
+    Ruhr Universität Bochum.} URL: \url{https://www.ruhr-uni-bochum.de/neurobiol/forschungsinteressen/biolumineszenz.html.de}
+    [Stand: 20.08.2026].
+
+\bibitem{schramm}
+    Schramm, S., Weiß, D.:(2024). Bioluminescence - The Vibrant Glow of Nature and its
+    Chemical Mechanisms. \textit{ChemBioChem(25) Wiley-VCH GmbH, S.1.}
+    URL: \url{https://chemistry-europe.onlinelibrary.wiley.com/doi/10.1002/cbic.202400106}
+    [Stand: 20.08.2026].
+
+\bibitem{close}
+    Close, et al.:(2009, November). Reporter Proteins in Whole-Cell Optical Bioreporter Detection
+    Systems, Biosensor Integrations, and Biosensing Applications. \textit{MDPI journal Sensors, 9(11), S.9148.}
+    URL: \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC3260636/}
+    [Stand: 20.08.2026].
+
+\bibitem{baker}
+    Baker, et al.:(1992, Januar). Bacterial Bioluminescence:
+    Applications in Food Microbiology. \textit{Journal of Food Protection, Vol.55 No.1, S.62.}
+    URL: \url{https://pubmed.ncbi.nlm.nih.gov/31071800/}
+    [Stand: 20.08.2026].
+
+\bibitem{widder}
+    Widder, E. A.:(2010). Bioluminescence in the Ocean: Origins of Biological,
+    Chemical, and Ecological Diversity. \textit{American Association for the Advancement
+    of Science: Science 328, 704.} URL: 
+    \url{https://www.researchgate.net/profile/Edith-Widder-2/publication/44578600_Bioluminescence_in_the_Ocean_Origins_of_Biological_Chemical_and_Ecological_Diversity/links/00b7d533983d3456ab000000/Bioluminescence-in-the-Ocean-Origins-of-Biological-Chemical-and-Ecological-Diversity.pdf}
+    [Stand: 03.09.2026].
+
+\bibitem{cronin}
+    Cronin et al.:(2016). Bioluminescence as an ecological
+    factor during high Arctic polar night. \textit{Nature, Scientific Reports.} 
+    URL: \url{https://www.nature.com/articles/srep36374.pdf}
+    [Stand: 03.09.2026].
+
+\bibitem{nealson}
+    Nealson et al.:(1979). Bacterial Bioluminescence: Its Control and Ecological
+    Significance. \textit{Micorbiological Reviews, Band.43(4) S.496.}
+    URL: \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC281490/pdf/microrev00008-0058.pdf}
+    [Stand: 03.09.2026].
+
+\bibitem{tanet}
+    Tanet et al.:(2020). Reviews and syntheses: Bacterial bioluminescence – ecology and
+    2 impact in the biological carbon pump. \textit{European Geosciences Union, Band.17(14).} 
+    URL: \url{https://bg.copernicus.org/preprints/bg-2020-64/bg-2020-64.pdf}
+    [Stand:03.09.2026].
+
+\bibitem{muller}
+    Muller et al.:(2024). Bacterial bioluminescence is an important regulator
+    of multitrophic interactions in the soil. \textit{Cell Reports 43(114817).}
+    URL: \url{https://www.cell.com/cell-reports/pdfExtended/S2211-1247(24)01168-9}
+    [Stand: 03.09.2026].
+
+\bibitem{zarubin}
+    Zarubin et al.:(2011). Bacterial bioluminescence as a lure for marine
+    zooplankton and fish.  \textit{Proc Natl Acad Sci USA, 2012;109(3) S.853-857.} 
+    URL: \url{https://www.pnas.org/doi/pdf/10.1073/pnas.1116683109}
+    [Stand: 03.09.2026].
+
+\bibitem{yadav}
+    Yadav et al.:(2025). Bioluminescence in Aquatic Ecosystems: Mechanisms, Roles, and Ecological
+    Consequences. \textit{INTERNATIONAL JOURNAL OF AGRIWORLD [IJAW], Band.7(1), S.30.} URL: 
+    \url{https://www.researchgate.net/profile/Dr-Ruby-Yadav/publication/408462424_Bioluminescence_in_Aquatic_Ecosystems_Mechanisms_Roles_and_Ecological_Consequences/links/6a493b8bd4da0457569c5f11/Bioluminescence-in-Aquatic-Ecosystems-Mechanisms-Roles-and-Ecological-Consequences.pdf}
+    [Stand: 03.09.2026].
+
+\bibitem{herring}
+Herring, P. J. (2000). Species Abundance, Sexual Encounter and Bioluminescent 
+Signalling in the Deep Sea. \textit{Philosophical Transactions: Biological Sciences, 
+355(1401), 1273–1276.} URL: \url{https://pmc.ncbi.nlm.nih.gov/articles/PMC1692854/pdf/11079413.pdf}
+[Stand: 24.10.2026].
+
+\bibitem{novum}
+Novum Analytik, URL: \url{https://novum-analytik.de/mikrobiologische-untersuchung-lebensmittel/}
+
+\bibitem{simmons}
+Simmons, H.: (2025).  
+ATP Bioluminescence Bioburden Testing: Rapid Microbial Detection for Pharmaceutical and Clinical Applications.
+\textit{microbe insights}, URL: \url{https://www.microbiosci.com/posts/atp-bioluminescence-bioburden-testing-rapid-microbial-detection-for-pharmaceutical-and-clinical-applications}
+[Stand: 24.10.2026].
+
+\bibitem{meile}
+Meile, S., Sarbach, A., Du, J., Schuppler, M., Saez, C., Loessner, M. J., \& Kilcher, S. (2020). 
+Engineered Reporter Phages for Rapid Bioluminescence-Based Detection and Differentiation of Viable Listeria Cells. 
+\textit{Applied and environmental microbiology, 86(11), e00442-20.} URL: \url{https://doi.org/10.1128/AEM.00442-20}
+[Stand: 24.10.2026]
+
+\bibitem{bund}
+Gesund Bund, URL: \url{https://gesund.bund.de/listeriose#auf-einen-blick} [Stand: 24.10.2026].
+
+\bibitem{kozak}
+Kozak, S., Alcaine, S. D. (2020). Phage-based forensic tool for spatial visualization of bacterial contaminants in cheese. 
+\textit{Journal of dairy science, 103(7), 5964–5971.} URL: \url{https://doi.org/10.3168/jds.2019-17807} [Stand: 24.10.2026].
+
+\bibitem{kotsiou}
+Kotsiou, O. S., Gouta, E., Natsaridis, N., Papageorgiou, G., Daniil, Z., Gourgoulianis, K. I. (2026). The role of ATP bioluminescence 
+in monitoring surface hygiene in hospital settings: a comprehensive review. \textit{Antimicrobial resistance and infection control, 15(1), 44.}
+ URL: \url{https://doi.org/10.1186/s13756-026-01698-8} [Stand: 24.10.2026].
+
+\bibitem{close}
+Close, D. M., Ripp, S., Sayler, G. S. (2009). Reporter proteins in whole-cell optical bioreporter detection systems, 
+biosensor integrations, and biosensing applications. \textit{Sensors (Basel, Switzerland), 9(11), 9147–9174.} 
+URL: \url{https://doi.org/10.3390/s91109147} [Stand: 24.10.2026].
+
+\bibitem{kanada}
+Electromagnetic spectrum, Government of Canada, URL: \url{https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/electromagnetic-spectrum}
+[Stand: 24.10.2026].
+
+\bibitem{syed}
+Syed, A. J., Anderson, J. C., (2021). Applications of bioluminescence in biotechnology and beyond. \textit{Chemical Society reviews, 
+50(9), 5668–5705.} URL: \url{https://doi.org/10.1039/d0cs01492c} [Stand: 24.10.2026].
+
+\bibitem{yu}
+Yu, X., Wang, T., Kong, C. and Du, H. (2025), Engineering autonomously luminescent plants using the fungal bioluminescence pathway. 
+\textit{New Phytol, 248: 2251-2261.} URL: \url{https://doi.org/10.1111/nph.70601} [Stand: 24.10.2026].
+
+\bibitem{berovic}
+Berovic, N., Parker, D. J., Smith, M. D. (2009). An investigation of the reaction kinetics of luciferase and the effect of 
+ionizing radiation on the reaction rate. \textit{European biophysics journal : EBJ, 38(4), 427–435.} URL: \url{https://doi.org/10.1007/s00249-008-0387-8}
+[Stand: 24.10.2026].
+
+\bibitem{luker}
+Luker, K. E., \& Luker, G. D. (2008). Applications of bioluminescence imaging to antiviral research and therapy: multiple luciferase enzymes and quantitation. 
+\textit{Antiviral research, 78(3), 179–187.} URL: \url{https://doi.org/10.1016/j.antiviral.2008.01.158} [Stand: 24.10.2026].
+
+\bibitem{söling}
+Söling, A., \& Rainov, N. G. (2003). Bioluminescence imaging in vivo - application to cancer research. \textit{Expert opinion on biological therapy,
+ 3(7), 1163–1172.} URL: \url{https://doi.org/10.1517/14712598.3.7.1163} [Stand: 24.10.2026].
+
+\bibitem{promegaweb}
+Promega Luciferase-Kit Website, \url{https://www.promega.de/en/products/luciferase-assays/reporter-assays/one-glo-ex-luciferase-assay-system/?tabset0=0} [Stand:24.10.2026].
+
+\bibitem{promegaanl}
+Promega Luciferase-Kit Anleitung,
+URL: \url{https://www.promega.de/-/media/files/resources/protocols/technical-manuals/101/one-glo-ex-luciferase-assay-system-protocol.pdf?rev=bcd6ed595e4c40f284f763a71dcd12d8&sc_lang=en}
+[Stand: 24.10.2026].
+
+\end{thebibliography}
+
+% Ionisierung https://www.pismin.com/10.1007/s00249-008-0387-8 
+
+\newpage 
+\subsubsection{Quellcode für Auswertungsprogramme}
+
+\begin{lstlisting}[language=Java]
+import java.awt.image.*;
+import javax.imageio.*;
+import java.io.*;
+
+public class eval {
+    public static void main(String[] args) {
+    
+    String fil = " <File path> ";
+    File file = new File(fil);
+    BufferedImage img = null;
+    try { img = ImageIO.read(file) }
+    catch (IOException e) {
+      e.printStackTrace(System.out); 
+    }
+
+    // Als Array
+
+    int[][] bild = new int[img.getWidth()][img.getHeight()];
+
+    for (int i = 0; i < img.getWidth(); i++){
+        for(int j = 0; j < img.getHeight(); j++){
+            bild[i][j]= img.getRGB(i,j);
+
+        }
+    }
+
+    float maxBrightness = 0; 
+
+    // Brightness + direkt vergleich : 
+
+    for (int i = 0; i < img.getWidth(); i++){
+        for(int j = 0; j < img.getHeight(); j++){
+        int colour = bild[i][j];
+
+        // Farbkomponente extrahieren: 
+
+        int red = (colour >>> 16) & 0xFF;
+        int green = (colour >>> 8) & 0xFF;
+        int blue = (colour >>> 0) & 0xFF;
+
+        // Helligkeit berechnen/Greyscale Konversion 
+
+        float brightness = (red * 0.2126f + green * 0.7152f + blue * 0.0722f) / 255 ;
+
+        maxBrightness = Math.max(brightness, maxBrightness);
+    }
+}
+System.out.println( maxBrightness );
+    }
+}
+\end{lstlisting}
+
+\newpage 
+
+\subsubsection{Eingabe Datein zur Auswertung}
+
+\begin{figure}
+\centering
+\begin{subfigure}{.5\textwidth}
+  \centering
+  \includegraphics{Pictures_BL/image0.jpeg}
+  \caption{Beginn des Experiments}
+  \label{su}
+\end{subfigure}%
+\begin{subfigure}{.5\textwidth}
+  \centering
+  \includegraphics{Pictures_BL/image1.jpeg}
+  \caption{Verlauf des Experiments}
+  \label{fiub}
+\end{subfigure}
+\caption{Energiefreisetzung basierend auf der Reaktionsthermie$^{[1]}$}
+\label{fig:ts}
+\end{figure}
+
+\begin{figure}
+\centering
+\begin{subfigure}{.5\textwidth}
+  \centering
+  \includegraphics{Pictures_BL/image3.jpeg}
+  \caption{Beginn des Experiments}
+  \label{f}
+\end{subfigure}%
+\begin{subfigure}{.5\textwidth}
+  \centering
+  \includegraphics{Pictures_BL/image4.jpeg}
+  \caption{Verlauf des Experiments}
+  \label{fi:sub}
+\end{subfigure}
+\caption{Energiefreisetzung basierend auf der Reaktionsthermie$^{[1]}$}
+\label{:tes}
+\end{figure}
+
+\begin{figure}
+\centering
+\begin{subfigure}{.5\textwidth}
+  \centering
+  \includegraphics{Pictures_BL/image5.jpeg}
+  \caption{Beginn des Experiments}
+  \label{fig}
+\end{subfigure}%
+\begin{subfigure}{.5\textwidth}
+  \centering
+  \includegraphics{Pictures_BL/image6.jpeg}
+  \caption{Verlauf des Experiments}
+  \label{fig:sb}
+\end{subfigure}
+\caption{Energiefreisetzung basierend auf der Reaktionsthermie$^{[1]}$}
+\label{fites}
+\end{figure}
+
+
+\subsubsection{Selbstständigkeitserklärung}
+Hiermit versichere ich, dass ich die vorliegende Arbeit in allen Teilen selbständig angefertigt habe, keine anderen als die in der Arbeit 
+angegebenen Quellen und Hilfsmittel benutzt und KI nicht ungekennzeichnet eingesetzt habe. Insbesondere versichere ich, dass ich alle wörtlichen und sinngemäßen 
+Übernahmen aus anderen Werken als solche kenntlich gemacht habe. \newline
+KI wurde lediglich zur (Syntax-)fehlerfindung beim schreiben des Auswertungsprogrammes und für den richtigen 
+LaTeX Syntax für Formel- und Abbildungsenvironments, so wie der Formatierung des LaTeX Preambles verwendet.
+
+\end{document}
