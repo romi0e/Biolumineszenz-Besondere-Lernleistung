@@ -49,6 +49,8 @@
 \usepackage{caption}
 \usepackage{subcaption}
 \usepackage{xcolor}
+\usepackage{placeins}
+\usepackage{float}
 
 % --- Plots ---
 \usepackage{pgfplots}
@@ -68,7 +70,7 @@
     stringstyle=\color{codepurple},
     columns=fullflexible,           % removes the stretched letter spacing
     keepspaces=true,                % keeps indentation intact
-    lineskip=-1pt,                  % tighter lines (try -0.5pt to -2pt)
+    lineskip=2pt,                  % tighter lines (try -0.5pt to -2pt)
     showstringspaces=false,
     breaklines=true,
     breakatwhitespace=true,
@@ -136,134 +138,195 @@ Forschung und Industrien. Zur Unterstützung wurden außerdem Nachstellversuche
 durchgeführt die die Wirksamkeit und Eigenschaften der involvierten Enzyme und Organismen
 untersuchen. 
 
-\section{2. Chemilumineszenz}
+\section{Chemilumineszenz}
 
-Hinter der Biolumineszenz steckt der chemische Prozess der Chemilumeszenz(CL), die 
-dadurch definiert ist, dass im Rahmen einer chemischen Reaktion eines der 
-reagierenden Moleküle angeregt wird, was in der Freisetzung elektromagenetischer 
-Strahlung resultiert.$^{[1]}$
+Hinter der Biolumineszenz steckt der chemische Prozess der Chemilumineszenz, die 
+dadurch definiert ist, dass im Rahmen einer chemischen Reaktion eines der Elektronen
+der reagierenden Moleküle angeregt wird. Dies resultiert in der Freisetzung elektromagnetischer 
+Strahlung, die als sichtbares Licht wahrgenommen werden kann \cite{vasilev}.
 \newline 
 \newline 
 Chemilumineszenz lässt sich in zwei Kategorien einteilen. Bei der direkten
-CL wird im Laufe einer chemischen Reaktion einer der Reaktionspartner energetisch
+Chemilumineszenz wird im Laufe einer chemischen Reaktion einer der Reaktionspartner energetisch
 angeregt, woraufhin er diese Energie direkt über die Emission eines Photons los wird. 
-Bei der indirekten CL wird die energie stattdessen durch einen chemilumineszenten 
-ressonanz energietranfer (CRET) von einem Molekül an ein anderes weitergegeben, welches
-den angeregten Zustand durch die emission von Licht aufheben kann.$^{[3]}$
+Bei der indirekten Chemilumineszenz wird die Energie stattdessen durch einen
+\enquote{Chemiluminescence resonance energy transfer}(CRET) von einem Molekül an ein anderes 
+weitergegeben, welches den angeregten Zustand durch die emission von Licht aufheben kann \cite{tzani}.
+\newline 
+Dies kann durch folgende generalisierte chemische Reaktion differenziert werden: 
 
 \begin{align*}
-  &\text{(a) direkt} \ce{A + B} \ce{-> C + D\text{*}} \ce{-> C + D + hv(\text{von D})} \\
-  &\text{(b) indirekt} \ce{A + B} \ce{-> C + D\text{*}} \ce{-> C\text{*} + D} 
-  \ce{-> C + D + hv(\text{von C})}
+  &\text{(a) direkt  } \ce{A + B} \ce{-> C + D\text{*}} \ce{-> C + D + h\nu \ \ (\text{Lichtemission von D})} \\
+  &\text{(b) indirekt  } \ce{A + B} \ce{-> C + D\text{*}} \ce{-> C\text{*} + D} 
+  \ce{-> C + D + h\nu \ \ (\text{Lichtemission von C})}
 \end{align*}
 
-Dass ein Molekül energetisch angeregt ist, was als chemiexcited intermediate(CEI) 
+\noindent Dabei kennzeichnet N* ein Molekül, das energetisch angeregt ist und $h\nu$ ein Photon 
+mit der Frequenz $\nu$. Der einzige Unterschied in beiden Prozessen ist, dass vor der 
+Emission des Photons, Energie zwischen Molekülen ausgetauscht wird. Deshalb bleibt der
+Kernprozess der Emission in beiden Fällen identisch. 
+Ein energetisch angeregtes Molekül, wird als \enquote{chemiexcited intermediate}, abgekürzt CEI,
 bezeichnet wird, wird durch ein Sternchen am für das Molekül stehenden Buchstabens
-angezeig. Entsprechend statt Molekül A, angeregtes Molekül A*. Ist ein Molekül
-energetisch angeregt, stellt dies einen instabilen Zustand für das Molekül dar, den es möglichst schnell auflösen wird. In
-Phase 2 wird diese Energie in Form eines Photons freigesetzt, welches dann 
-unter anderem als sichtbares Licht verschiedener Farben von Menschen 
-wahrgenommen werden kann. Im gegensatz zur Fluoreszenz nimmt das Molekül 
-dabei vorher kein Photon auf, um ein angeregtes elektron zu erhalten, sondern
+bezeichnet. Ist ein Molekül energetisch angeregt, stellt dies einen instabilen 
+Zustand für das Molekül dar, den es möglichst schnell auflösen wird. Nach Bildung 
+des CEI wird diese Energie in Form eines Photons freigesetzt, welches dann 
+unter anderem als sichtbares Licht verschiedener Wellenlängen von Menschen 
+wahrgenommen werden kann. Im Gegensatz zur Fluoreszenz nimmt das Molekül 
+dabei vorher kein Photon auf, um ein angeregtes Elektron zu erhalten, sondern
 erhält die nötige Energie durch die Interaktion und Veränderung durch einen
-Reaktionspartner.$^{[1]}$ 
+Reaktionspartner innerhalb einer chemischen Reaktion \cite{vasilev}.
 
-\subsection{2.1. Bedingungen der Chemilumeszenz }
-\subsubsection{2.1.1. Reaktionsthermie}
+\subsection{Reaktionsbedingungen der Chemilumineszenz}
+\subsubsection{Reaktionsthermie}
 
 Chemilumineszenz ist nicht durch die Thermie der Reaktion bedingt, da sowohl in 
-endo- als auch exothermen Reaktion Energie frei wird, wie in Folgender Abbildung 
+endo- als auch exothermen Reaktion Energie frei wird, wie in Abbildung 1 
 veranschaulicht wird.
 
-% Subfigures 
-\begin{figure}
+\begin{figure}[H]
 \centering
-\begin{subfigure}{.5\textwidth}
+\begin{subfigure}{.45\textwidth}
   \centering
-  \includegraphics[width=.6\linewidth]{Exo_RK.png}
+  \includegraphics[width=.6\linewidth]{endothermeCL.png}
   \caption{Endotherm}
   \label{fig:sub1}
-\end{subfigure}%
+\end{subfigure}
 \begin{subfigure}{.5\textwidth}
   \centering
-  \includegraphics[width=.6\linewidth]{endo_RK.png}
+  \includegraphics[width=.6\linewidth]{exothermeCL.png}
   \caption{Exotherm}
   \label{fig:sub2}
 \end{subfigure}
-\caption{Energiefreisetzung basierend auf der Reaktionsthermie$^{[1]}$}
+\caption{Energiefreisetzung basierend auf der Reaktionsthermie \cite{vasilev}}
 \label{fig:test}
 \end{figure}
 
-In beiden Fällen wird im Verlauf der Reaktion an einem Punkt Energie frei, die 
-auch in beiden Fällen in Form von elektromagnetischer Stahlung erfolgen kann.
+\noindent In sowohl Abbildung 1a, als auch 1b gibt es im Verlauf der Reaktion einen Punkt,
+nachdem die Aktivierungsenergie erreicht wurde, bei dem Energie frei wird. Dies passiert
+in jeder Reaktion unabhängig von dem Energiebetrag zu Beginn und Ende der Reaktion.
+\newline \newline 
+Die Energie des freigesetzten Photons muss kleiner sein als 
+die Differenz aus der Reaktionsenthalpie $\Delta H$ und der Aktivierungsenergie $E_a$, damit 
+die Energieerhaltung eingehalten werden kann.
+ Entsprechend gilt \cite{vasilev}:
 
-\subsubsection{2.1.2. Photonenenergie}
-Die resultierende Energie der Photonen darf dabei nicht kleiner sein als 
-die Summe aus Reaktionsenthalpie und Aktivierungsenergie sein, entsprechend gilt: 
 $$hf < E_a - \Delta H$$
-mit % später bitte nach links
+
+mit 
+
 \begin{align*}
     h &- \text{Planks Konstante} \\
-    f &- \text{Frequenz der Emitterten Strahlung} \\
+    f &- \text{Frequenz der emittierten Strahlung} \\
     E_a &- \text{Aktivierungsenergie der Reaktion} \\
-    \Delta H &- \text{Reaktionsenthalpie(Betrag)} \\
+    \Delta H &- \text{Reaktionsenthalpie(Betrag) in } kcal \cdot mol^{-1} \\
 \end{align*}
 
-\subsubsection{2.1.3. Reaktionsbedingungen}
+\newpage 
 
-Eine Frage die sich dabei stellt, ist wann Chemilumineszenz tatsächlich eintritt, da
-überschüssige Energie ja auch über alternative Methoden freigesetzt werden kann.
+Alternativ kann man diese Formel nach ihrer Wellenlänge umformen \cite{vasilev}:
+
+$$\lambda > \frac{28,6}{E_a - \Delta H}$$
+
+mit: $\lambda - \text{Wellenlänge in } \mu m$
+
+\subsubsection{Reaktionsgang}
+
+Da Chemilumineszenz nicht der einzige Weg ist Energie aus
+einem Molekül freizusetzen ist eine wichtige Frage, die sich stellt, ist was eine chemische Reaktion für 
+Chemilumineszenz qualifiziert.
 Für chemische Reaktionen gilt, dass mindestens eines der Edukte zu beginn bereits
 ein hohes energetisches Potential vorweisen muss, welches im Laufe der Reaktion
-dafür sorgt, dass ein energetisch angeregtes Intermediär Produkt P* entsteht. Dieses
-möchte diese Energie nun los werden und als Produkt P aus der Reaktion hervorgehen.
-P* hat die Möglichkeit die Energie durch die Emission eines Photons freizusetzten, sollte
-dies durch das vorherige Kriterium erlaubt sein, oder die Energie an andere 
-Moleküle weiterzugeben, in dem diese reagieren oder regulär durch Kollisionen 
-kinetische Energie austauschen. Emission ist dabei der schnellste Weg, um von P* zu
-P zu gelangen. Es kann außerdem zu Kombinationen aus Physikalischen 
+dafür sorgt, dass ein energetisch angeregtes Intermediärprodukt P* entstehen kann. Dieses
+möchte diese Energie freigeben und als Produkt P aus der Reaktion hervorgehen.
+P* hat verschiedene Möglichkeiten zu P zu werden. Es kann ein Photon emittieren, eine
+neue chemische Reaktion eingehen oder durch die Kollision mit anderen Teilchen Energie als 
+kinetische Energie weitergeben. Es kann außerdem zu Kombinationen aus physikalischen 
 Energietransferprozessen und der Emission kommen, wo ein Teil der Energie das 
-System als elektromagnetiche Strahlung verlässt, während der Rest im System als 
-kinetische- oder Folgeaktivierungsenergie der moleküle verbleibt.$^{[1]}$ 
+System als elektromagnetische Strahlung verlässt, während der Rest im System als 
+kinetische- oder Folgeaktivierungsenergie der Moleküle verbleibt. Emission von 
+elektromagnetischer Strahlung ist dabei der schnellste Weg, um von P* zu
+P zu gelangen \cite{vasilev}.
 
-\subsection{2.2. Chemilumineszenz am Beispiel von Luminol}
+\subsection{Chemilumineszenz am Beispiel von Luminol}
 
-Luminol ist der bekannteste Vertreter chemilumineszenter Reaktionen und wird 
-häufig als Schülerexperiment genutzt. Die Reaktion kann dadurch zusammengefasst werden,
-dass der Ausgangsstoff während der Reaktion zu einem angeregten Intermediärstoff 
-reagiert, der dann diesen Zustand wieder loswerden will.
-Liegt ausreichend Wasserstoffperoxid als Oxidationsmittel und der richtige pH-Wert
-in lösung vor, entsteht der Intermediärstoff
-LHOOH beziehungsweise das freie Luminol Radikal. Basierend darauf wie die 
-Konzentrationen der Reaktionspartner und lösungsbedingungen gehalten werden 
-unterschiedet sich auch die Lichtausbeute. charakteristisch für Luminol ist eine 
-gemessene Wellenlänge von $\lambda = 425$nm , was einem Türkis-Blau entspricht.$^{[3]}$
-Der Intermediärstoff wird nach dem Schema von Abbildung 2 wieder abgebaut.$^{[2]}$:
+Luminol ist ein bekannter chemilumineszenter Stoff, mit charakteristischer blauer Leuchtfarbe, an dessen
+Beispiel sich der Mechanismus zunächst ohne biologischen Bezug darstellen lässt. 
+Die Gesamtreaktion kann in zwei Phasen aufgeteilt werden. Die erste umfasst die Oxidation
+von Luminol(Abb. 2a), die zum Zwischenprodukt alpha-hydroxy-hydroperoxid(\ce{LHOOH}, Abb. 2b) führt, welches in der 
+zweiten Phase wieder abgebaut wird, wobei Licht freisetzt wird \cite{merényi}.
 
-\begin{figure}
+\begin{figure}[H]
+\centering
+\begin{subfigure}{.45\textwidth}
   \centering
-  \includegraphics[width=1\linewidth]{Luminol_reaktion.png}
-  \caption{Abbau von Luminol zu sichtbarem Licht$^{[3]}$}
-  \label{fig:l}
+  \includegraphics[width=.6\linewidth]{Luminol.png}
+  \caption{Luminol}
+  \label{usfsfb1}
+\end{subfigure}
+\begin{subfigure}{.5\textwidth}
+  \centering
+  \includegraphics[width=.6\linewidth]{LHOOH.png}
+  \caption{LHOOH}
+  \label{fig:ssf2}
+\end{subfigure}
+\caption{Ausgangs- und Schlüsselstoff der Chemilumineszenz von Luminol \cite{tzani}}
+\label{figst}
 \end{figure}
 
-In Abbildung 2 sieht man zunächst wie das luminol Molekül zu LHOOH oxidiert wird 
-und im nächsten Schritt in den angeregten Zustand gebracht wird. Im letztens Schritt
-wird das Verlassen dieses Zustandes gezeigt, wobei das Licht frei wird.
+\subsubsection{Entstehung des CEI}
 
-An diesem Beispiel kann man sehen, dass der Prozess bei dem messbares Licht
-aus einer chemischen Reaktion hervorgeht an viele Bedingungnen geknüpft, und ich 
+Die erste Phase ist stark abhängig von den Reaktionskonditionen der Lösung, da bei unterschiedlichen 
+Konditionen unterschiedliche Zwischenprodukte entstehen, die nicht alle zur Chemilumineszenz führen \cite{merényi}.
+Im klassischen Versuch reagiert Luminol mit \ce{H_2O_2} und \ce{OH^-} aus einem basischen Milieu zum
+Zwischenprodukt LHOOH, was in Abbildung 2 dargestellt wird \cite{tzani}. Bevor LHOOH entsteht, reagiert Luminol 
+zunächst unter der Bildung von \ce{O_2^-} zu einem sogenannten freien Luminolradikal \ce{LH $\cdot$}, welches dann 
+durch mehrfache Oxidation zu \ce{LHOOH} reagiert. Abbildung 3 zeigt die verschiedenen Möglichkeiten 
+von Luminol(\ce{LH^-}) zu \ce{LHOOH} zu reagieren \cite{merényi}.
+Die Lichtausbeute und ob ein
+chemilumineszentes Zwischenprodukt entsteht hängt gleichzeitig von den Eduktkonzentrationen als auch 
+vom pH-Wert der Lösung ab, da das Luminolmolekül basierend auf den Reaktionsbedingungen zu unterschiedlichen
+Stoffen reagiert. Abbildung 3 zeigt dabei nur einen der erfolgreichen Wege, dies zu erreichen.
+
+
+\begin{figure}[t]
+    \centering
+    \includegraphics[width=.55\linewidth]{LHOOHcomposition.png}
+    \caption{Enstehung von \ce{LHOOH} aus \ce{LH^-} \cite{merényi}}
+\end{figure}
+
+\subsubsection{Abbau des Hydroperoxid(\ce{LHOOH}, \ce{L^-OOH})}
+
+Die Lichtausbeute des Abbaus eines LHOOH Moleküls hängt ebenfalls vom pH-Wert der Lösung ab. 
+Lichtausbeute für Luminol lässt sich erst ab einem pH-Wert von ungefähr 8,2 steigend messen \cite{merényi}.
+Der konkrete Abbau von LHOOH wird in Abbildung 4 gezeigt \cite{merényi}. Während des Abbaus reagiert \ce{L^-OOH}
+durch den nukleophilen Angriff mit \ce{OH^-}, \ce{N_3^-} zu \enquote{L}, welches Acyldiazen genannt wird. 
+Im letzten Schritt der Reaktion die in Abbildung 3 gezeigt wird, ist die Doppelbindung der Aldehyd-Gruppe als die 
+angeregte Stelle des Molekül, die im letzten Schritt zu Emission führt, markiert. Diese 
+emittiert das nun messbare Licht. 
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=.5\linewidth]{LHOOHdecomposition.png}
+  \caption{LHOOH Zwischenprodukt Abbau \cite{merényi}}
+\end{figure}
+
+
+\noindent charakteristisch für Luminol ist eine 
+gemessene Wellenlänge von $\lambda = 425$nm , was einem Türkis-Blau entspricht \cite{tzani}.
+\newline \newline
+An diesem Beispiel kann man zeigen, dass der Prozess bei dem messbares Licht
+aus einer chemischen Reaktion hervorgeht an viele Bedingungen geknüpft, und in komplexe 
 Reaktionsketten eingebettet sein kann. Zusätzlich lässt sich feststellen, dass
 die gleiche Reaktion basierend auf den Bedingungen unterschiedliche 
 Lichtausbeuten bieten kann. Luminol fällt durch seinen letzten Schritt in die 
-Kategorie der direkten CL, da die Anregung nicht zuvor noch
-an andere Stellen verlagert wird. \newline \newline 
+Kategorie der direkten Chemilumineszenz, da die Anregung nicht zuvor noch
+an andere Moleküle verlagert wird. \newline 
 
-Chemilumineszenz alleine hat bereits viele Anwendungen aber der Fokus im 
-Folgenden wird die Umsetzung in biologischen Systemen durch die biolumineszenz-
-Enzyme sein.
+\noindent Chemilumineszenz tritt nicht nur im Labor unter kontrollierten Bedingungen hervor, sondern
+auch als verbreitete Naturerscheinung in Form der Biolumineszenz. Im Folgenden wird dessen 
+biologische Umsetzung konkretisiert.
 
-% Lies nochmal Quelle 3 und ergänze mehr zum Reaktionsmechanismus
+\section{mmmmh meow}
 
 
 
@@ -281,7 +344,7 @@ Enzyme sein.
     \textit{Russian Chemical Reviews}, 39(6), S.\,529.
     DOI: 10.1070/RC1970v039n06ABEH002004,
     URL: \url{https://chooser.crossref.org/?doi=10.1070/RC1970v039n06ABEH002004}
-    [Stand: 19.08.2026].
+    [Stand: 26.10.2026].
 
 \bibitem{merényi}
     Merényi', et al.: (1990). Luminol Chemiluminescence : Chemistry,
@@ -292,7 +355,7 @@ Excitation, Emitter. \textit{Journal of bioluminescence and Chemiluminescence
 \bibitem{tzani}
     Tzani, et al.: (2021). Direct and Indirect Chemiluminescence: Reactions,
     Mechanisms and Challenges. \textit{MDPI: Molecules, 21(24), S.1.}
-    URL: \url{https://www.mdpi.com/1420-3049/26/24/7664} [Stand: 19.08.2026].
+    URL: \url{https://www.mdpi.com/1420-3049/26/24/7664} [Stand: 26.10.2026].
 
 \bibitem{herlitze}
     Herlitze, et al.:(2026, August). Biolumineszenz und Fluoreszenzproteine. \textit{AZNB 
@@ -446,47 +509,49 @@ import java.io.*;
 public class eval {
     public static void main(String[] args) {
     
-    String fil = " <File path> ";
-    File file = new File(fil);
-    BufferedImage img = null;
-    try { img = ImageIO.read(file) }
-    catch (IOException e) {
-      e.printStackTrace(System.out); 
-    }
+      File file = new File( <file path image> );
+      BufferedImage img = null;
 
-    // Als Array
+      try { img = ImageIO.read(file) }
 
-    int[][] bild = new int[img.getWidth()][img.getHeight()];
+      catch (IOException e) {
+        e.printStackTrace(System.out); 
+      }
 
-    for (int i = 0; i < img.getWidth(); i++){
-        for(int j = 0; j < img.getHeight(); j++){
-            bild[i][j]= img.getRGB(i,j);
+      // Als 2D-Array einlesen
 
-        }
-    }
+      int[][] bild = new int[img.getWidth()][img.getHeight()];
 
-    float maxBrightness = 0; 
+      for (int i = 0; i < img.getWidth(); i++){
+          for(int j = 0; j < img.getHeight(); j++){
+              bild[i][j]= img.getRGB(i,j);
+          }
+      }
 
-    // Brightness + direkt vergleich : 
+      float maxBrightness = 0; 
 
-    for (int i = 0; i < img.getWidth(); i++){
-        for(int j = 0; j < img.getHeight(); j++){
-        int colour = bild[i][j];
+      // Brightness + comparison between pixels : 
 
-        // Farbkomponente extrahieren: 
+      for (int i = 0; i < img.getWidth(); i++){
+          for(int j = 0; j < img.getHeight(); j++){
+            int colour = bild[i][j];
 
-        int red = (colour >>> 16) & 0xFF;
-        int green = (colour >>> 8) & 0xFF;
-        int blue = (colour >>> 0) & 0xFF;
+          // Farbkomponente extrahieren: 
 
-        // Helligkeit berechnen/Greyscale Konversion 
+          int red = (colour >>> 16) & 0xFF;
+          int green = (colour >>> 8) & 0xFF;
+          int blue = (colour >>> 0) & 0xFF;
 
-        float brightness = (red * 0.2126f + green * 0.7152f + blue * 0.0722f) / 255 ;
+          // Helligkeit berechnen/Greyscale Konversion 
 
-        maxBrightness = Math.max(brightness, maxBrightness);
-    }
-}
-System.out.println( maxBrightness );
+          float brightness = (red * 0.2126f + green * 0.7152f + blue * 0.0722f) / 255 ;
+
+          maxBrightness = Math.max(brightness, maxBrightness);
+          }
+      }
+
+      System.out.println( maxBrightness );
+
     }
 }
 \end{lstlisting}
@@ -550,7 +615,9 @@ System.out.println( maxBrightness );
 \end{figure}
 
 
-\subsubsection{Selbstständigkeitserklärung}
+\subsubsection{Anmerkungen und Selbstständigkeitserklärung}
+Quelle [1] und [2] des Literaturverzeichnis sind nicht frei zugänglich. 
+\newline \newline
 Hiermit versichere ich, dass ich die vorliegende Arbeit in allen Teilen selbständig angefertigt habe, keine anderen als die in der Arbeit 
 angegebenen Quellen und Hilfsmittel benutzt und KI nicht ungekennzeichnet eingesetzt habe. Insbesondere versichere ich, dass ich alle wörtlichen und sinngemäßen 
 Übernahmen aus anderen Werken als solche kenntlich gemacht habe. \newline
