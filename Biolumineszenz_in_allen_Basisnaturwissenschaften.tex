@@ -326,7 +326,208 @@ an andere Moleküle verlagert wird. \newline
 auch als verbreitete Naturerscheinung in Form der Biolumineszenz. Im Folgenden wird dessen 
 biologische Umsetzung konkretisiert.
 
-\section{mmmmh meow}
+\section{Chemikalische Ausprägung der Biolumineszenz}
+
+\subsection{Reaktionsmechanismus der Biolumineszenz}
+
+Biolumineszenz beschreibt die Chemilumineszenz, die durch Organismen selbst erzeugt
+wird \cite{herlitze}. Diese Chemilumineszenz wird durch die Reaktion spezialisierter Enzyme,
+die Luciferasen genannt werden, mit ihren Substraten, den Luciferinen, umgesetzt.
+Obwohl die Ausprägungen des Enzyms und der jeweiligen Substrate sich in jeder Spezies unterscheiden
+ist das Reaktionsschema übergreifend das gleiche. Das Luciferin wird durch die Luciferase
+oxidiert. Dabei entstehen sogenannte \enquote{High-energy-intermediate}(HEI) Moleküle, die 
+zu einem CEI, welches Oxyluciferin heißt, reagieren und danach ihre Energie in 
+Form von elektromagnetischer Strahlung abgeben. Standardmäßig lassen sich alle 
+Biolumineszenzreaktionen mit folgendem Schema zusammenfassen \cite{schramm}:
+
+$$\ce{
+Luciferin \\ 
+->[\text{Luciferase + O}_2]
+\\  High-Energy Intermediate (HEI)
+}$$
+$$
+\ce{
+HEI \\ ->[\text{Abbau}] \\ \text{Angeregtes Oxyluciferin} \\
+->[-h\nu] \\ 
+Oxyluziferin
+}$$
+
+Chemisch lässt sich dieser Prozess ebenfalls generalisieren, da trotz des sich unterscheidenden 
+Aufbaus der unterschiedlichen Luciferin und Luciferase Moleküle, immer die gleichen funktionalen
+Gruppen für die Emission zuständig sind.
+Abbildung 5 stellt den energetischen Verlauf der relevanten Bauteile dar. Das erste 
+Molekül ist ein Luciferin, welches zu Beginn im Grundzustand $E=s_0$ eine Peroxy- oder auch 
+Sauerstoffbindung vorweist. Im Verlauf der Reaktion wird diese Bindung durch die Oxidation 
+des Moleküls destabilisiert, wodurch das HEI mit $E=s_1$ entsteht. Dieser Zustand wird dann
+auch als \enquote{transitional state} bezeichnet, da das Molekül durch die erzwungene
+Instabilität weiter zum CEI P* reagiert. Dieses besitzt nun eine Keton-Gruppe,
+die sich im energetisch angeregten Zustand befindet. Dieses Molekül ist nun 
+in der Lage die Energie durch die Emission eines Photons frei zu setzten. 
+Somit wird das instabile Oxyluciferin P* zu P. Die Wellenlänge
+des emittierten Lichtes korrespondiert dabei mit der Energiedifferenz zwischen P*
+und P \cite{schramm}.
+
+\begin{figure}
+  \centering
+  \includegraphics[width=.4\linewidth]{Biolumineszente_Reaktion.png}
+  \caption{Energie der Beteiligten Moleküle einer Luciferinoxidation \cite{schramm}}
+\end{figure}
+
+In biologischen Systemen ist diese Reaktionskette signifikant effizienter als 
+künstliche Lichterzeugung wie durch Glühbirnen, weshalb wenig wärme durch diese 
+Reaktionskette entsteht. Glühwürmchen zeigen zum Beispiel eine Effizienz von 
+ungefähr 0.41 Einstein pro Mol$^{[5]}$ auf, wobei Einstein eine Einheit für Photonen pro Mol 
+ist. Zum vergleich, eine Glühbirne %% hier fehlt was
+
+\subsection{Biochemische Ausprägungen des Biolumineszenz 
+Mechanismus in ausgewählten Arten}
+
+In Organismen gibt es viele Unterschiede in der Umsetzung dieses Reaktionsmechanismus, 
+welche im Folgenden an verschiedenen Beispielen vorgestellt werden.
+
+\subsubsection{Glühwürmchen als Vertreter der Käfer und Insekten}
+
+Glühwürmchen sind der bekanntesten Vertreter der Biolumineszenz und dadurch
+auch, der Vertreter, dessen Reaktionswege am meisten erforscht worden
+sind. Spezifisch das Luciferase-Luciferin System des Glühwürmchen Photinus Pyralis ist
+gut aufbereitet und wird in Abbildung 6 dargestellt. Die Leuchtreaktion findet hier im 
+Unterleib des Glühwürmchens statt und spiegelt das bereits bekannte Muster wider. 
+
+
+\begin{figure}
+  \centering
+  \includegraphics[width=.5\linewidth]{Firefly_Luzicyklus.png}
+  \caption{Luciferasezyklus eines Glühwürmchens \cite{schramm}}
+\end{figure}
+
+Das besondere an Glühwürmchen ist, dass sie keine Nahrung mehr zu sich nehmen, nachdem sie
+ausgewachsen sind, weshalb die Produkte des Luciferase-Luciferin-Systems wieder recycelt werden müssen. 
+Das glühwürmcheneigene Luciferin bindet sich in Schritt $i$ an das aktive Zentrum seiner Luciferase
+während ATP und \ce{Mg^{2+}} als Kofaktoren agieren, wobei es phosphoryliert wird.
+Im aktiven Zentrum wird das Luciferin in Schritt $ii$ reduziert und in Schritt $iii$ dephosphoryliert
+, wonach es die charakteristische Peroxy Gruppe aufweißt. Somit entsteht hier ein 
+HEI, welches in Schritt $iv$ zum CEI mit Ketogruppe reagiert. in Schritt $v$ wird 
+das Molekül unter der Abgabe eines Photons oxidiert.
+In Schritt $vi$ wird das originale Luciferin wieder regeneriert.
+
+\subsubsection{Vertreter der Fungi}
+
+Obwohl mehr als 125 biolumineszente Fungi bekannt sind, lies sich nachweisen,
+dass sie untereinander die gleiche Reaktionskette, die in Abbildung 7 gezeigt wird, teilen. Deshalb weisen sie auch 
+oft die gleiche grünliche Leuchtfarbe um 530nm vor. Fungi nutzen einen 
+Luciferin Vorläufer, der Hispidin heißt und in Schritt $i$ zu 3-Hydroxyhispidin reagiert.
+ 3-Hydroxyhispidin ist in der Lage, durch die fungale Luciferase, was in Schritt $ii$ gezeigt wird,
+die gleiche Kette von HEI ($i-ii$) zu CEI ($ii-iii$) zu durchzulaufen. Auch bei Fungi wird das 
+letztendliche Produkt wieder zum Ausgangsluciferin recycelt, was in Schritt $iv-v$ gezeigt wird. \cite{schramm}.
+\newline 
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=.45\linewidth]{Fungal_Biol.png}
+  \caption{fungale Biolumineszenz Reaktionskette \cite{schramm}}
+\end{figure}
+
+\noindent Das besondere an fungaler Biolumineszenz ist, dass der Vorläufer caffeic-acid in
+vielen Pflanzen vorkommt, was die genetische Modifikation von nicht lumineszenten 
+Pflanzen zu autolumineszenten Pflanzen durch das Einbauen der nötigen Stoffwechselwege
+leichter macht als bei anderen Biolumineszenzsystemen.
+
+\subsubsection{Vertreter der Quallen}
+
+Für marine Organismen wird biolumineszenz zunehmend komplexer. 
+Die Reaktionskette, die sich zum Beispiel in vielen biolumineszenten Quallenarten findet, 
+fügt dem bekannten Mechanismus verschiedene Proteine hinzu. Abbildung 8 zeigt 
+zunächst die primäre Reaktionskette.
+
+\begin{figure}
+  \centering
+  \includegraphics[width=.65\linewidth]{Quallen_biol.png}
+  \caption{Quallen Biolumineszenz Reaktionskette \cite{schramm}}
+\end{figure}
+
+Obwohl die genauen Mechanismen an den Molekülen noch nicht vollständig
+erforscht sind, weißt man, dass die Reaktionskette zunächst analog
+zu den bereits bekannten Reaktionsketten verläuft. Der Stoff Coelenterazin
+wird ebenfalls zunächst oxidiert, sodass eine Peroxygruppe entsteht, die in Folgeschritten
+zu einem Keton abgebaut wird, wodurch ein angeregtes Produkt P* entsteht.
+Dafür wird das luciferase Enzym Aequorin eingesetzt. Anders als bei den 
+vorherigen Reaktionsketten formt die Peroxygruppe jedoch ein metastabiles Addukt 
+mit dem Luciferase Enzym. Das bedeutet, dass das Substrat einen chemischen Komplex
+mit dem Enzym bildet, der durch große Klammern in Abbildung 8 dargestellt wird.
+DieserKomplex wird auch Photoprotein genannt. Ebenfalls in der Abbildung dargestellt,
+ist dass in diesem Stadium Calcium-Ionen als Kofaktoren an den Komplex andocken 
+können. Dieses Zusammenspiel von Substrat, Enzym und Calcium unterschiedet die Biolumineszenz
+der Qualle von den zuvor betrachteten Arten. \newline
+Zusätzlich implementieren Quallen ein weiteres Protein, welches als GFP für \enquote{green 
+fluorescent protein} bezeichnet wird. Dieses Protein sorgt für die grüne
+Farbe von biolumineszenten Quallen und für den sogenannten \enquote{Förster resonance energy
+transfer}(FRET), bei dem die Energie des Oxyluciferin CEI absorbiert wird. Dabei wird das 
+GFP selbst angeregt, was ein Beispiel für indirekte Chemilumineszenz ist. 
+Da die Energie die beim Abbau des CEI frei wird
+größer ist, als die Energie, die es für die Anregung des GFPs braucht, entsteht eine feste
+charakteristische grüne Farbe \cite{schramm}.
+
+\subsubsection{Vertreter der Cypridinae}
+
+Cypridinae sind Krebstiere, die ebenfalls Besonderheiten bezüglich ihres
+Biolumineszenzmechanismus aufweisen. Ihr Luciferase ist das stabilste, was bekannt 
+ist und ist in der Lage, in über Dekaden getrockneten Cypridinae noch zu reagieren.
+Das liegt, daran dass Luciferin und Luciferase kompartmentalisiert im Organismus gelagert werden
+und dadurch nicht bei erster Gelegenheit miteinander reagieren können. Zusätzlich braucht
+dieser Reaktionsmechanismus keine weiteren Kofaktoren wie ATP oder andere Stoffe.
+Das macht die Reaktion unkompliziert, da Substrat und Enzym nur zusammentreffen müssen,
+um die gesamte Reaktion auszulösen. In Cypridina hilgendorfii reicht die Anwesenheit
+von Sauerstoff und einem niedrigen pH-Wert, um die gesamte Reaktionskette durchzulaufen, 
+die in Abbildung 9 dargestellt wird \cite{schramm.}. Wie bei anderen Arten wird zunächst das
+cypridinaeigene Luciferin durch seine Luciferase reduziert und im Anschluss mit einer 
+Peroxygruppe ergänzt. Das resultierende Molekül ist ein CEI, welches durch die
+Emission von Licht wieder in einen stabileren Zustand gerät.
+
+\begin{figure}
+  \centering
+  \includegraphics[width=.65\linewidth]{Krebstiere_biol.png}
+  \caption{Biolumineszenzreaktion von Cypridinae \cite{schramm}}
+\end{figure}
+
+\subsubsection{Dinoflagellaten als Vertreter der Algen}
+
+Die Besonderheit an biolumineszenten Dinoflagellaten ist, dass sie ihre biolumineszente 
+Aktivität an ihren Tagesrhythmus angepasst haben, denn sie leuchten nur in der Nacht.
+Zusätzlich ist ihre biolumineszente Aktivität mechanisch bedingt und wird durch mechanische
+Stimulation ausgelöst. Der bekannteste Vertreter, die Noctiluca scintillans hat kompartmentalisierte
+Lumineszenzaktivität, die jedoch noch nicht vollständig verstanden ist \cite{schramm}.
+
+% HIer noch ergänzen mit zusätzlichen Quellen
+
+\subsubsection{Bakterien}
+
+Biolumineszente Bakterien sind sowohl in symbiotischen Beziehungen mit anderen Organismen, als auch autonom,
+aktiv, was ihre Isolierung und Erforschung erschwert. 
+Interessant ist jedoch, dass dadurch, dass die Bakterien dauerhaft leuchten, ihre Wirte
+kreative Lösungen dafür finden müssen, um das Leuchten der Bakterien zu steuern und 
+zu regulieren.
+
+% hier ergänzen 
+
+\subsubsection{Fische}
+
+Trotz erschwerter Forschungslage, weiß man von vielen tief lebenden Fisch Arten, die 
+Biolumineszenz vorweisen. Die meisten von ihnen wie Anglerfische oder der Taschenlampenfisch
+haben Bereiche an und in ihrem Körper, die mit biolumineszenten Bakterien gefüllt sind, um die
+gewünschte Leuchtleistung zu erreichen. Somit weisen sie keine eigenen Reaktionswege
+ hervor \cite{schramm.}
+
+\subsubsection{Erkenntnisse}
+
+An den ausgewählten Beispielen der Biolumineszenz erkennt man viele Gemeinsamkeiten
+in weit und nah verwandten Arten. Das zeigt, dass spezifisch die Oxidation einer
+Peroxygruppe zu einem Keton ein Effektiver Weg ist, um CEI zu erzeugen, die zur
+Emission von Licht führen. Verglichen mit anderen Stoffwechselwegen in Organismen sind 
+die biolumineszenz Reaktionsketten außerdem relativ simpel, was ihre artenübergreifende
+implementation erklären könnte.
+
+% Es gibt noch mehr Quellen auf dem Quellen Sheet
+
 
 
 
