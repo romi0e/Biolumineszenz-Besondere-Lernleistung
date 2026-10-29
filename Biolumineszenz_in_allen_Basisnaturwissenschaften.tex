@@ -606,6 +606,308 @@ auf Organismen verschiedener Arten ist, ist dadurch stark erschwert.
 %% Evolutions Teil noch schreiben 
 
 
+
+\section{Experimentelle Ergänzung [bessere Überschrift einfügen]}
+
+Was im vorherigen Teil bereits vorgestellt wurde, lässt sich auch experimentell aufarbeiten. Dafür wurde
+sowohl ein in Vivo als auch mehrere in Vitro Versuche, die verschiedene Glühwürmchen Luciferasen inkludieren 
+durchgeführt. \newline
+Für alle In Vitro Versuche wurde das ONE-Glo$^{tm}$ EX Luciferase Assay System Kit von 
+Promega$^{[n]}$ verwendet, welches ein Luciferase Essay Puffer und Substratlösung enthält.
+
+
+%% nachher abbilungsverweise und die Quelle von dem Kit hinzufügen 
+
+\subsection{6.1. Methodik}
+
+%% Versuche [1] und [3] wurden bei Raumtemperatur der Edukte durchgeführt
+
+  In Versuch [1] wurden 10 $\mu l$ Enzymlösung mit 20 $\mu l$ Substratlösung in einem Reagenzglas vermischt und in den in Abb x angegebenen Zeitabständen 
+  gemessen, indem mit einem Iphone 2020 SE Kamerabilder gemacht wurden. Im Zuge des Versuchs wurden 6 Bilder aufgenommen die durch ein Programm 
+  ausgewertet wurden. Das Programm nimmt eine jpeg an und konvertiert diese zu einem greyscale 2D Pixelarray, woraus dann der Pixel mit dem 
+  höchsten Helligkeitswert gesucht und Ausgegeben wird. Der Quellcode ist im Literaturverzeichnis beigeleget. \newline 
+  In Verscuh [2] wurde zunächst ein Ansatz mit 20 $\mu l$ : 20 $\mu l$ Enzymlösung und Puffer in einem Reagenzglas vermischt und in einem 
+  Eisbad auf 10°C heruntergekühlt. Der Ansatz wurde daraufhin in einem Wasserbad auf einer Heizplatte stetig erhitzt, wobei die Wassertemperatur 
+  mit einem Termometer gemessen wurde. Das Wasser wurde bis auf 80°C erhitzt und das Reagenzglas im Anschluss wieder abgekühlt. In einem 
+  separaten Reagenzglas wurde ein gleicher Ansatz auf 50°C erhitzt und wieder abgekühlt. \newline 
+  In Versucht [3] wurde zunächst geprüft welchen pH-Wert die Lösung hat, indem ein 10 $\mu l$ : 40 $\mu l$ , Enzym : Substrat in einem Reagenzglas
+  vermischt wurde und 2 Tropfen Universalindikator hinzugefügt wurden. Nach Feststellung des pH-wertes wurden verschiedene Ansätze im 
+  gleichen Mischeverhäktnis angesetzt denen dann jeweils Tropfenweise 0,1 M NaOH und 0,1 M HCl zugegeben wurde und die resultierende 
+  Leuchtintesitätsveränderung festgehalten wurde. \newline 
+  In Versuch [4] wurde ein lebendes weibliches Glühwürmchen der Art Lamprohiza splendidula in einem Becherglas mit einem äußeren Wasserbad erhitzt. 
+  Im Wasser des Wasserbades befand sich ein Thermometer. Das Wasserbad wurde von 10°C auf 40°C Grad erhitzt, während das Glühwürmchen auf dem Boden 
+  des Becherglasses saß. \newline
+
+  
+  
+
+  \subsection{6.2. Ergebnisse}
+
+  
+\subsubsection{6.2.1. In Vitro: Kontrollversuch[1] }
+
+% Diagram [1]
+Die Auswertung ergab folgende Werte: 
+
+\begin{figure}
+  \centering
+  \begin{subfigure}{0.48\textwidth}
+\begin{tikzpicture}
+\begin{axis}[
+    ymin=0,
+    ymax=100,
+    xlabel={Zeit $t$ (min)},
+]
+    \addplot+ [
+        smooth,
+    ] coordinates {
+        (0,37.95) (41,24.68) (56,27.64) (82,22.41) (88,22.04) (99, 18.24)
+    };
+\end{axis}
+\end{tikzpicture}
+\caption{Hellster Pixel (0-100)}
+\end{subfigure}
+% Diagramm [1] Aber in % 
+\begin{subfigure}{0.48\textwidth}
+\begin{tikzpicture}
+\begin{axis}[
+    ymin=0,
+    ymax=100,
+    xlabel={Zeit $t$ (min)},
+]
+    \addplot+ [
+        smooth,
+    ] coordinates {
+        (0,100) (41,65) (56,73) (82,59) (88,58) (99, 48)
+    };
+\end{axis}
+\end{tikzpicture}
+\caption{Helligkeit relativ zum 1. Messwert (\%)}
+\end{subfigure}
+\end{figure}
+\hfill \break 
+\hfill \break 
+
+\subsubsection{6.2.2. In Vitro: Temperaturabhängigkeit der Luciferase[2]}
+%% [2]
+\begin{array}{c | cc}
+  \text{Temperatur in °C} & \text{Veränderung der Leuchtintensität} \\
+  \hline 
+  10 & \text{leichtes Leuchten} \\
+  \hline
+  20 & \text{Anstieg} \\
+  \hline
+  22 & \text{Anstieg} \\
+  \hline
+  36 & \text{Maximum} \\
+  \hline
+  40 & \text{Abfall} \\
+  \hline
+  53   & \text{Kein sichtbares Leuchten} \\
+  \hline
+  80   & \text{Kein sichtbares Leuchten} \\
+  \hline
+\end{array}
+
+Nachdem die Lösung sich wieder auf Raumtemperatur heruntergekühlt hatte, war 
+weiterhin kein Leuchten zu sehen. \newline
+
+Zusätzlich konnte beobachtet werden, dass sich die Farbe des Leuchtens von dem grünlich gelben Ton in Abb. 
+im Verlauf der Erhitzung zu einem Orangefarbenen Ton verändert hat, was man in Abb. sieht
+
+\begin{figure}
+\centering
+\begin{subfigure}{.5\textwidth}
+  \centering
+  \includegraphics[width=.65\linewidth]{Screenshot 2026-09-24 155024.png}
+  \caption{Beginn des Experiments}
+  \label{fig:su}
+\end{subfigure}%
+\begin{subfigure}{.5\textwidth}
+  \centering
+  \includegraphics[width=.65\linewidth]{Screenshot 2026-09-24 155104.png}
+  \caption{Verlauf des Experiments}
+  \label{fig:sub}
+\end{subfigure}
+\caption{Energiefreisetzung basierend auf der Reaktionsthermie$^{[1]}$}
+\label{fig:tes}
+\end{figure}
+
+Im zweiten Testversuch, der auf nur 50 °C erhitzt wurde, begann die Lösung nach kurzer Abkühlzeit 
+wieder zu Leuchten, jedoch vermindert verglichen mit der Leuchtintensität 
+vor der Erhitzung.
+\hfill \break 
+\hfill \break 
+
+\subsubsection{6.2.3. In Vitro: pH-Wertabhängigkeit der Luciferase[3]}
+
+\hfill \break 
+Die Substratpuffer und Enzymlösung ohne Zusätze liegt im sauren bereich. \newline 
+Beim mischen der Lösung mit anderen Lösungen ergaben sich Folgende beobachtungen: 
+\hfill \break 
+
+\begin{array}{c | cc}
+    \text{Hinzugefügte Lösung} & \text{Menge} & \text{Einfluss auf die Leuchtintensität} \\
+    \hline 
+    0,1 \ M \ \text{NaOH} & 1 \ \text{Tropfen} & \text{Keine Veränderung} \\
+    \hline 
+    0,1 \ M \ \text{NaOH} & 2 \ \text{Tropfen} & \text{Keine Veränderung} \\
+    \hline 
+    0,1 \ M \ \text{NaOH} & 3 \ \text{Tropfen} & \text{Signifikante Verminderung} \\
+    \hline 
+    0,1 \ M \ \text{NaOH} & 4 \ \text{Tropfen} & \text{Kein Leuchten} \\
+    \hline 
+    0,1 \ M \ \text{HCl} & 1 \ \text{Tropfen} & \text{Halbierung} \\
+    \hline  
+    0,1 \ M \ \text{HCl} & 2 \  \text{Tropfen} & \text{Verminderung} \\
+    \hline 
+    0,1 \ M \ \text{HCl} & 3 \ \text{Tropfen} & \text{Verminderung} \\
+    \hline 
+    0,1 \ M \ \text{HCl} & 5 \ \text{Tropfen} & \text{Kein Leuchten} \\
+    \hline 
+\end{array}
+\hfill \break 
+\hfill \break
+
+Annäherendes pH-Optimum: 
+
+%% Herr Ebel damit nerven wie sich der puffer bei zugabe von Tropfen starker Base verhält um den pH Wert zu schätzen
+%% Diagramm später fixen 
+\begin{figure}
+  \begin{tikzpicture}
+\begin{axis}[
+    ymin=0,
+    ymax=110,
+    xmin=0,
+    xmax=14,
+    xlabel={Annäherungsweise: pH-Wert der lösung},
+    ylabel={realive Leuchtintensität},
+]
+    \addplot+ [
+        smooth,
+    ] coordinates {
+        (1,0)(2,50) (3,100) (4,98) (5,90) (6,60) (7,30)(8,10)(9,0)
+    };
+\end{axis}
+\end{tikzpicture}
+\end{figure}
+
+
+\subsubsection{6.2.4. In Vivo: Temperaturabhängigkeit in einem Glühwürmchen[4]}
+
+\hfill \break 
+Die Beobachtung des Glühwürmchens ergab Folgendes Temperaturoptimum:
+\hfill \break 
+
+\begin{tikzpicture}
+\begin{axis}[
+    ymin=0,
+    ymax=110,
+    xlabel={Temperatur am Boden des Glases T(°C)},
+    ylabel={Relative Leuchtintensität(\%)},
+]
+    \addplot+ [
+        smooth,
+        mark=none, 
+    ] coordinates {
+        (11,45)(12,45)(14,50)(17,55)(19,60)(20,65)(21,70)(22,75)(23,80)(24,90)
+        (25,100)(26,100)(28,95)(29,90)(30,80)(31,70)(32,60)(33,50)(34,40)(35,25)
+        (36,15)(38,10)(39,5)(40,0)
+    };
+\end{axis}
+\end{tikzpicture}
+\hfill \break 
+\hfill \break 
+
+\subsection{6.3. Auswertung}
+
+Im Folgenden werden alle Versuche unabhängig voneinander evaluiert und Messfehler benannt. 
+
+%vorwissen über Enzymatik belegen und die Halbwertszeit berechnen 
+Versuch [1] zeigt den Abfall der Enzymaktivität. Berovic et al.(2009) beschreibt den Abfall der der
+Leuchtintensität als exponentiell, was sich auch durch die Daten zeigen lässt.$^{[25]}$
+Betrachtet man den Messwert (56,27.64)
+ als Ausreißer kann man die resultierende Kurve durch [vorwissen über Enzymatik] als Exponentiellen Verfall 
+ modellieren. Daraus ergeben sich aus den Messwerten eine Halbwertszeit von ungefähr $t=109 min \ \ (\equiv 1:49 h )$  
+ . Dass die Intensität exponentiell sinkt erklärt Berovic et al.(2009) durch die Endproduktrückkopplung
+ des Enzymsystems bei dem das Produkt Oxyluciferin die Enzymaktivität hemmt und die fallende
+ Substratkonzentration, durch den Luciferinabbau. Diese Hemmung
+ ist nach Versuchen nicht Substrat oder Cofaktorcompetitiv, weshalb das Hinzufügen von 
+ mehr Substrat nach Verlangsammung, die Enzymaktivität nicht wieder erhöhen kann.$^{[25]}$
+ Der gemessene Leuchtverfall liegt nah an der vom Enzymkit angegebenen Halbwertszeit von $t=115 min \ \ (\equiv 1:55 h)$.
+ Eine Fehlerquelle, die die Berechnung beeinflussen könnte, 
+ sind die aufgenommenen Messdaten selbst, da die Fotos von einem Mobilgerät mit Leistungsschwacher 
+ Kamera aufgenommen und nicht adequat genormt wurden. Die Zeitabstände sind ebenfalls nicht einheitlich, 
+ was den Aufbau der Kurve verfällscht. Mit mehr Messdaten hätte sich eine aussagekräftigere Kurve ergeben.
+ Das Auswertungsprogramm, welches benutzt wurde misst außerdem zusätzlich den hellsten Pixel jeder
+ JPEG, weshalb zufälliges Rauschen und hellere Stellen durch Reflexionen zum Beispiel zum Ausreißerwert 
+ geführt haben könnten. Um dieses Problem zu minimieren wurden die Auszuwertenden Bilder, die im Anhang angebeben
+ sind auf den Boden des Reagenzglases zugeschnitten. 
+\newline 
+Trotzdem zeigen die Diagramme einen regelmäßigen Abfall der Leuchtintensität, der als Referenz genutzt 
+werden kann, um die anderen Versuche zu kontextualisieren. \newline \newline 
+%% restliche daten von der website vergleichen
+
+%% das technical manual gibt optimum temp + vergleich mit dem in der Natur und dass sich die unterscheiden
+Versuch [1] zeigt zunächst, dass das festgestellte Temperaturmaximum nicht perfekt mit dem Literaturwert von %% 
+korreliert und auch das theoretische Maximum des One-Glow kits nicht erfüllt. Das kann daran liegen, dass
+die Temperatur der Lösung selbst nicht gemessen wurde, sondern die des Wassers im Wasserbad. Somit kann man 
+davon ausgehen, dass die Temperatur der lösung verglichen mit der des Wassers leicht verzögert ist. Ein weiterer
+Faktor ist dass die Messung hier im Augenmaß stattgefunden hat und keinen qualitativen Wert zeigt, weshalb das
+Streumaß erhöht ist. 
+%% Farbveränderung :
+\newline 
+%%Quelle für Wellenlängen
+Ebenfalls war zu beobachten, dass sich die emmittierte Wellenlänge im Verlauf des Erhitzungsprozesses 
+verändert hat. sie ging vom gelblich grünlichen Bereich(~600nm) zum organenen Bereich(~650nm)$^{[22]}$, was zeigt, dass die 
+emittierte Wellenlänge sich vergrößert hat und die augestoßene Energie somit verringert.
+
+
+Versuch [2] enthält zwei Versuchsansätze. Der zweite der auf nur 50°C erhitzt wurde und nach dem Abkühlen 
+wieder begann zu leuchten, tat dieses Schwächer als er es vor dem Erhitzungsprozess tat. Dies lässt sich dadurch 
+erklären, dass Ansatz 1 zeigt, dass die Leuchtintensität ab 40°C beginnt zu fallen, was zeigt, dass der 
+denatuierungsprozess erst ab dort beginnt und entsprechend bei 50°C noch nicht graviernd genug ist, um alle 
+Enzyme irreversibel zu denaturieren. Bei Ansatz 1 erliegt das Leuchten außerdem erst bei 53°C, was zeigt, dass 
+es bis 50°C noch stabil genug ist, um überhaupt zu leuchten, weshalb sich ein Teil der Leuchtkraft wahrscheinlich 
+wiederherstellen konnte, weil nicht alle Enzyme denaturiert sind. Ansatz 1 wurde jedoch auf 80°C weiter
+erhitzt wodurch alle Enzyme und Luciferine wahrscheinlich denaturiert sind und entsprechend auch nach dem 
+abkühlungsprozess nicht erneut leuchten konnten. \newline \newline 
+
+%% nach oben verschieben zur Temperaturabhängigkeit 
+Auch Versuch [4] ist lediglich im Augenmaß vermessen, weshalb die Temperaturabhängigkeitskurve nicht 
+absolut aussagekräftig ist. Auch ist die Temperaturabhängigkeitsmessung abhängig vom Überleben des
+Glühwürmchens was nach einer Erhitzung von 40°C nicht mehr gegeben war. Jedoch lässt sich trotzdem im 
+Verglich mit den zuvor gezeigten Temperaturoptima eine klare korrelation in vivo zeigen. Hier liegt das 
+Optimum dabei näher am Literaturwert.
+
+Versuch [3] der die pH-Abhängigkeit des Enzym-Substrat Systems aufzeigt ergab, dass das Enzym natürlicherweise
+in einem leicht sauren Puffer arbeitet. Das pH-Spektrum kann annähernd modelliert werden, ist jedoch auch 
+nur eine Schätzung aus Augenmaß, weshalb auch hier ein großes Streumaß vorliegt. Das Enzym zeigt dabei eine kleine 
+Toleranz für pH-Wertänderungen, was innerhalb biologischer Systeme kein großes Problem darstellt, da
+Zellen generell adäquat kompartmentalisiert sind und somit wenig pH-Wertänderungen stattfinden. Zusätzlich 
+hilft der Puffer des Kits dabei, dass der pH-Wet trotz zugabe von starken Säuren und Basen nicht zu weit
+vom Urspungswert abweicht. Das spricht im zweifelsfall sogar für eine niedrigere pH-änderungstoleranz. 
+Die relative Empfindlichkeit des Enzyms wirft dabei fragen bezüglich %% evo ?? 
+\newline \newline 
+
+
+\section{6. Conclusion}
+
+Insgesamt zeigt diese Arbeit, dass Biolumeszenz eine Nische der Natur besetzt, die sowohl durch 
+eine Vielzahl an Organismen als auch durch viele Bereiche in menschlichen Industrien und Forschung verwendet
+werden kann. Biolumineszenz selbst ist eine biochemische spezifizierung der chemilumineszenz und lässt sich 
+darauf runter reduzieren, dass Hochenergetische Intermediärstoffe entstehen, die dann abgebaut werden können, 
+wobei die frei werdende Energie in Form elektromagnetischer Strahlung frei wird. Diese Spezifizierung 
+ist zwar in jeder Spezies unterschiedlich ausgeprägt, jedoch bleibt der Mechanismus der gleiche. 
+
+
+großens Potential weil günstig, schnell, zuverlässig, nicht von spezialisten anzuwenden 
+
+Durch eigene Versuche ließen sich verschiedene Eigenschaften und Verhaltensweisen dieses Enzym-Substrat-Komplexes 
+nachstellen. Selbst mit hohem maß an Streuung der Messwerte kann man die zuvor beschriebenen Eigenschaften 
+wiedererkennen, was auch zeigt warum dieser Mechanismus für viele Bereiche ein leicht verwendbares W
+
+
 \section{Anhang}
 
 % \cite{vasilev}
