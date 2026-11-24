@@ -1,0 +1,49 @@
+\babel@toc {ngerman}{}\relax 
+\contentsline {section}{\numberline {1}Einleitung}{4}{}%
+\contentsline {section}{\numberline {2}Chemilumineszenz}{4}{}%
+\contentsline {subsection}{\numberline {2.1}Reaktionseigenschaften der Chemilumineszenz}{5}{}%
+\contentsline {subsubsection}{\numberline {2.1.1}Reaktionsthermie}{5}{}%
+\contentsline {subsubsection}{\numberline {2.1.2}Reaktionsgang}{6}{}%
+\contentsline {subsection}{\numberline {2.2}Chemilumineszenz am Beispiel von Luminol}{6}{}%
+\contentsline {subsubsection}{\numberline {2.2.1}Phase 1: Oxidation von Luminol}{7}{}%
+\contentsline {subsubsection}{\numberline {2.2.2}Phase 2: Entstehung von \ce {3AP^{-2}*} als CEI}{7}{}%
+\contentsline {subsubsection}{\numberline {2.2.3}Zusätzliche Faktoren der Luminolreaktion}{7}{}%
+\contentsline {section}{\numberline {3}Chemikalische Ausprägung der Biolumineszenz}{9}{}%
+\contentsline {subsection}{\numberline {3.1}Reaktionsmechanismus der Biolumineszenz}{9}{}%
+\contentsline {subsection}{\numberline {3.2}Biochemische Ausprägungen des Biolumineszenz Mechanismus in ausgewählten Arten}{11}{}%
+\contentsline {subsubsection}{\numberline {3.2.1}Glühwürmchen als Vertreter der Käfer und Insekten}{11}{}%
+\contentsline {subsubsection}{\numberline {3.2.2}Vertreter der Fungi}{11}{}%
+\contentsline {subsubsection}{\numberline {3.2.3}Vertreter der Quallen}{12}{}%
+\contentsline {subsubsection}{\numberline {3.2.4}Vertreter der Cypridinae}{13}{}%
+\contentsline {subsubsection}{\numberline {3.2.5}Dinoflagellaten als Vertreter der Algen}{13}{}%
+\contentsline {subsubsection}{\numberline {3.2.6}Bakterien}{14}{}%
+\contentsline {subsubsection}{\numberline {3.2.7}Fische}{14}{}%
+\contentsline {subsubsection}{\numberline {3.2.8}Erkenntnisse aus Differenzen der Luciferin-Luciferase-Systems}{14}{}%
+\contentsline {section}{\numberline {4}Funktion von Biolumineszenz in Ökosystemen}{14}{}%
+\contentsline {subsubsection}{\numberline {4.0.1}Verbreitung unterwasser}{15}{}%
+\contentsline {subsection}{\numberline {4.1}Evolution von Biolumineszenz}{15}{}%
+\contentsline {subsubsection}{\numberline {4.1.1}Enzym- versus Substratfokus Hypothese der Evolution von biolumineszenz}{15}{}%
+\contentsline {subsection}{\numberline {4.2}Räuber und Beute Beziehungen}{16}{}%
+\contentsline {subsubsection}{\numberline {4.2.1}Biolumineszenz als Mittel der Populationsverbreitung}{16}{}%
+\contentsline {subsection}{\numberline {4.3}Paarung und Kommunikation}{17}{}%
+\contentsline {section}{\numberline {5}Biolumineszenz in Technik, Industrie und Forschung}{18}{}%
+\contentsline {subsection}{\numberline {5.1}Hygiene- und Lebensmittelindustrie}{18}{}%
+\contentsline {subsection}{\numberline {5.2}Landwirtschaft}{19}{}%
+\contentsline {subsection}{\numberline {5.3}BBIC Biosensoren}{20}{}%
+\contentsline {subsection}{\numberline {5.4}Medizinforschung}{21}{}%
+\contentsline {subsection}{\numberline {5.5}Luminol in der forensic}{22}{}%
+\contentsline {section}{\numberline {6}Experimentelle Ergänzung}{24}{}%
+\contentsline {subsection}{\numberline {6.1}Methodik}{24}{}%
+\contentsline {subsection}{\numberline {6.2}Ergebnisse}{25}{}%
+\contentsline {subsubsection}{\numberline {6.2.1}Versuch 1}{25}{}%
+\contentsline {subsubsection}{\numberline {6.2.2}Versuch 2}{26}{}%
+\contentsline {subsubsection}{\numberline {6.2.3}Versuch 3}{26}{}%
+\contentsline {subsubsection}{\numberline {6.2.4}Versuch 4}{27}{}%
+\contentsline {subsection}{\numberline {6.3}Auswertung}{27}{}%
+\contentsline {section}{\numberline {7}Conclusion}{29}{}%
+\contentsline {section}{\numberline {8}Anhang}{30}{}%
+\contentsline {subsubsection}{\numberline {8.0.1}Anmerkungen}{33}{}%
+\contentsline {subsubsection}{\numberline {8.0.2}Quellcode für Auswertungsprogramme}{34}{}%
+\contentsline {subsubsection}{\numberline {8.0.3}Eingabe Datein zur Auswertung}{35}{}%
+\contentsline {subsection}{\numberline {8.1}Selbstständigkeitserklärung und Werkzeuge}{36}{}%
+\providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 
