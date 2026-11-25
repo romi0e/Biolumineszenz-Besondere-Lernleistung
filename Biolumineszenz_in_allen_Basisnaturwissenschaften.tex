@@ -5,7 +5,8 @@
 
 % --- Language and quotes ---
 \usepackage{babel}              % uses "ngerman" from the class options
-\usepackage{csquotes}           % German quotation marks with \enquote
+\usepackage{csquotes}
+\usepackage{footnote}           % German quotation marks with \enquote
 
 % --- Fonts ---
 \ifPDFTeX
@@ -145,13 +146,49 @@ Dies kann durch folgende generalisierte chemische Reaktion dargestellt werden we
 
 \noindent Dabei kennzeichnet N* ein Molekül, das energetisch angeregt ist und $h\nu$ ein Photon mit der Frequenz $\nu$. Der einzige Unterschied in beiden Prozessen ist, dass vor der Emission des Photons, Energie zwischen Molekülen ausgetauscht wird. Deshalb bleibt der Kernprozess der Emission in beiden Fällen identisch. 
 
-Ein energetisch angeregtes Molekül, wird als \enquote{chemiexcited intermediate}, abgekürzt CEI, bezeichnet und durch ein Sternchen am Molekülkürzel gekennzeichnet. \ref{CEI_Strukturen} zeigt drei mögliche CEI, die in vielen chemilumineszenten Reaktionsketten angeregte Elektronen ausbilden. Ist ein Molekül energetisch angeregt, stellt dies einen instabilen Zustand für das Molekül dar, den es möglichst schnell auflösen will. Nach Bildung des CEI wird diese Energie in Form eines Photons freigesetzt, welches dann unter anderem als sichtbares Licht verschiedener Wellenlängen von Menschen wahrgenommen werden kann. Im Gegensatz zur  Fluoreszenz nimmt das Molekül dabei vorher kein Photon auf, um ein angeregtes Elektron zu erhalten, sondern erhält die nötige Energie durch die Interaktion und Veränderung durch einen Reaktionspartner innerhalb einer chemischen Reaktion \cite{vasilev}. 
+Ein energetisch angeregtes Molekül, wird als \enquote{chemiexcited intermediate}, abgekürzt CEI, bezeichnet und durch ein Sternchen am Molekülkürzel gekennzeichnet. Sie entstehen nachdem ein Molekül eine Reaktion durchlaufen hat, bei der ein \enquote{High Energy Intermediate} oder auch HEI als Zwischenprodukt entstanden ist. \ref{CEI_Strukturen} zeigt drei mögliche HEI, die in vielen chemilumineszenten Reaktionsketten angeregte Elektronen erzeugen können. Ist ein Molekül energetisch angeregt, stellt dies einen instabilen Zustand für das Molekül dar, den es möglichst schnell auflösen will. Nach Bildung des HEI wird diese Energie in Form eines Photons freigesetzt, welches dann unter anderem als sichtbares Licht verschiedener Wellenlängen von Menschen wahrgenommen werden kann. Im Gegensatz zur Fluoreszenz nimmt das Molekül dabei vorher kein Photon auf, um ein angeregtes Elektron zu erhalten, sondern erhält die nötige Energie durch die Interaktion und Veränderung durch einen Reaktionspartner innerhalb einer chemischen Reaktion \cite{vasilev}. 
 
 \begin{figure}
   \includegraphics{CEI_Cabello.png}
   \caption{\cite{Cabello}}
   \label{CEI_Strukturen}
 \end{figure}
+
+\subsection{Generalisierte Chemiexitationsmechanismen}
+
+Im Folgenden werden die möglichen Anregungsmechansimen durch Moleküle mit Peroxy Gruppen als Motor der Reaktion veranschaulicht. \ref{Reaktionsmechanismen} zeigt mögliche Reaktionsverläufe \cite{Cabello}.
+
+\begin{figure}
+  \includegraphics{Reaktionsmechanismus_Cabello.png}
+  \caption{Reaktionsmechanismen organischer Chemilumineszenz. (a) HIer titel der subsubs  (b) \cite{Cabello}}
+  \label{Reaktionsmechanismen}
+\end{figure}
+
+\subsubsection{Thermale Unimolekularer Abbau}
+
+Der thermale Unimolekulare Abbau eines HEIs wird in \ref{Reaktionsmechanismen}(a) dargestellt. In diesem Fall reagiert Das HEI mit einer Peroxy-Gruppe durch die Zugabe von Energie in Form von Wärme zu mindestens einem Keton, der einen CEI bildet. Dieses emittiert in Folge ein Photon, um in den $S_0$ Zustand zurückzukehren \cite{Cabello}.
+
+Für die Erklärung, warum die Peroxid-Bindung sich zu Ketonen aufspaltet, gibt es zwei Wege, die in \ref{Peroxydecomb} dargestellt werden. Rechts wird postulliert, dass der Abbau ein Biradikal als Zwischenprodukt involviert, dessen Instabilität, die Reaktion vollendet. Links wird postulliert, dass eine symmetry-forbidden retro-[2+2]-cycloaddition stattfindet. Sollte dies der Fall sein, sollte die Reaktion nach den Woodward-Hoffmann Regeln in der Formation von Ketonen enden\footnote{Die Woodward-Hoffmann Regeln werden hier nicht genauer erläutert, da sie den Umfang der Arbeit übersteigen und nicht relevant zum Thema beitragen würden.}. Die Mitte stellt eine mögliche Kombination beider Vermutungen dar. Die Mischhypothese wird durch experimentelle Daten unterstützt \cite{Cabello}.
+
+\begin{figure}
+  \includegraphics{Decomb_Cabello.png}
+  \caption{Abbau der peroxy Bindung \cite{Cabello}}
+  \label{Peroxydecomb}
+\end{figure}
+
+\subsubsection{Katalysierter Peroxid Abbau}
+
+In \ref{Reaktionsmechanismen}(b) wird das HEI durch einen Elektronentransfer mit einem \ce{ACT} zu einem CEI. \ce{ACT} steht dabei für activator und übernimmt die Rolle eines Katalysators, indem er Elektronen des HEI annimmt. In diesem Fall, übernimmt das jeweilige ACT Molekül zusätzlich die Lichtemission, da es als Beispiel einer indirekten Chemilumineszenz die Energie des HEI durch einen Energietransfer übernimmt \cite{Cabello}.
+
+Dieser Mechanismus wird auch \enquote{Chemically Initiated Electron Exchange Luminescence} oder CIEEL Mechanismus genannt. Während der Reaktion, die in \ref{ACT_Decomb} gezeigt wird, reagiert ACT zu einem Kation-Radikal und der HEI zu einem Anion-Radikal, wobei die Peroxy-Bindung gebrochen wird($k_{k_{ET}}$). Das HEI und das ACT Molekül sind während der Reaktion durch den Käfigeffekt isoliert. Innerhalb dieses Käffigs, wird eine C-C Bindung des HEIs gebrochen, wodurch das Keton und ein Kohlendioxid Molekül entstehen($k_{ESC}$). Während des letzten Schrittes kann es stattdessen auch zu einem Elektronenrücktransfer zwischen dem Abgetrennten Zwischenprodukt HEI und ACT kommen($k_{CLEAV}$), wobei das ACT Molekül ein Elektron annimmt. Dieses befindet sich innerhalb des ACT Moleküls nun im angeregten Energiezustand $S_1$. Dieser kann nun durch die Emission eines Photons aufgehoben werden. Diese Reaktion erfordert ein ACT mit niedrigem Oxidationspotential und hoher Quantenausbeute, um die Lumineszenz zu maximieren. Dieser Lumineszenzmechanismus hat eine höhere Effizienz als die direkte CL \cite{Cabello}.
+
+\begin{figure}
+  \includegraphics{ACT_Bioluminescence_Cabello.png}
+  \caption{\cite{Cabello}}
+  \label{ACT_Decomb}
+\end{figure}
+
+Zusätzlich zu den vorgestellten Mechanismen gibt es noch weitere, die den vorgestellten ähnlich sind, weshalb hier nicht alle möglichen Optionen vorgestellt werden. Außerhalb von generalisierten Mechnismen gibt es außerdem viele komplexe individuelle CL Systeme, die für die Ausarbeitung der Biolumineszenz nicht relevant sind, weshalb sie ebenfall ausgelassen werden \cite{Cabello}.
 
 \subsection{Reaktionseigenschaften der Chemilumineszenz}
 
@@ -201,6 +238,12 @@ Alternativ kann man diese Formel nach ihrer Wellenlänge umformen \cite{vasilev}
 \]
 
 mit: $\lambda - \text{Wellenlänge in } \mu m$
+
+Die Wellenlänge hängt nicht vom genutzten chemischen Mechanismus ab, sondern vom Floureszenzspektrum des CEI. Im Falle einer CEEIL, hängt sie zum Beispiel vom ACT Molekül ab. In der direkten CL, hängt sie vom spezifischen HEI ab \cite{Cabello}.
+
+\subsubsection{Reaktionsumgebung}
+
+An dem Beispiel von CEEIL hat man bereits gesehen, dass die Reaktion in einer Lösung stattgefunden hat, die die Reaktionsumgebung durch den Käffigeffekt auf die Reagierenden Moleküle reduziert. Dies ist essenziell, da die Hochreaktiven Radikale sonst möglicherweise mit anderen Stoffen reagieren könnten \cite{Cabello}. In vielen Anwendungen lässt sich außerdem feststellen, dass der pH-Wert die Lichtausbeute stark beinflusst \cite{Giussani}.
 
 \subsubsection{Reaktionsgang}
 

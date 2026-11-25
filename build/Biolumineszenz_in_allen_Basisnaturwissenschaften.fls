@@ -52,6 +52,8 @@ INPUT C:\Users\arkro\AppData\Local\Programs\MiKTeX\tex\latex\csquotes\csquotes.d
 INPUT C:\Users\arkro\AppData\Local\Programs\MiKTeX\tex\latex\csquotes\csquotes.cfg
 INPUT C:\Users\arkro\AppData\Local\Programs\MiKTeX\tex\latex\csquotes\csquotes.cfg
 INPUT C:\Users\arkro\AppData\Local\Programs\MiKTeX\tex\latex\csquotes\csquotes.cfg
+INPUT C:\Users\arkro\AppData\Local\Programs\MiKTeX\tex\latex\mdwtools\footnote.sty
+INPUT C:\Users\arkro\AppData\Local\Programs\MiKTeX\tex\latex\mdwtools\footnote.sty
 INPUT C:\Program Files\MiKTeX\tex\latex\base\fontenc.sty
 INPUT C:\Program Files\MiKTeX\tex\latex\base\fontenc.sty
 INPUT C:\Program Files\MiKTeX\fonts\tfm\jknappen\ec\ecrm1000.tfm
@@ -476,6 +478,36 @@ INPUT .\Pictures_BL\CEI_Cabello.png
 INPUT .\Pictures_BL\CEI_Cabello.png
 INPUT .\Pictures_BL\CEI_Cabello.png
 INPUT .\Pictures_BL\CEI_Cabello.png
+INPUT .\Pictures_BL\Reaktionsmechanismus_Cabello.png
+INPUT .\Pictures_BL\Reaktionsmechanismus_Cabello.png
+INPUT .\Pictures_BL\Reaktionsmechanismus_Cabello.png
+INPUT .\Pictures_BL\Reaktionsmechanismus_Cabello.png
+INPUT .\Pictures_BL\Reaktionsmechanismus_Cabello.png
+INPUT .\Pictures_BL\Reaktionsmechanismus_Cabello.png
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmr8.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\rm-lmr8.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\rm-lmr6.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmmi8.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmmi6.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy8.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy6.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam10.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam7.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm7.tfm
+INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmr6.tfm
+INPUT .\Pictures_BL\Decomb_Cabello.png
+INPUT .\Pictures_BL\Decomb_Cabello.png
+INPUT .\Pictures_BL\Decomb_Cabello.png
+INPUT .\Pictures_BL\Decomb_Cabello.png
+INPUT .\Pictures_BL\Decomb_Cabello.png
+INPUT .\Pictures_BL\Decomb_Cabello.png
+INPUT .\Pictures_BL\ACT_Bioluminescence_Cabello.png
+INPUT .\Pictures_BL\ACT_Bioluminescence_Cabello.png
+INPUT .\Pictures_BL\ACT_Bioluminescence_Cabello.png
+INPUT .\Pictures_BL\ACT_Bioluminescence_Cabello.png
+INPUT .\Pictures_BL\ACT_Bioluminescence_Cabello.png
+INPUT .\Pictures_BL\ACT_Bioluminescence_Cabello.png
 INPUT .\Pictures_BL\endothermeCL.png
 INPUT .\Pictures_BL\endothermeCL.png
 INPUT .\Pictures_BL\endothermeCL.png
@@ -519,18 +551,6 @@ INPUT .\Pictures_BL\DAQOxidation_Giussani.png
 INPUT .\Pictures_BL\DAQOxidation_Giussani.png
 INPUT .\Pictures_BL\DAQOxidation_Giussani.png
 INPUT .\Pictures_BL\DAQOxidation_Giussani.png
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmr8.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\rm-lmr8.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\rm-lmr6.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmmi8.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmmi6.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy8.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\lmsy6.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam10.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msam7.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm10.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\amsfonts\symbols\msbm7.tfm
-INPUT C:\Program Files\MiKTeX\fonts\tfm\public\lm\ec-lmr6.tfm
 INPUT C:\Program Files\MiKTeX\fonts\enc\dvips\lm\lm-ts1.enc
 INPUT .\Pictures_BL\Biolumineszente_Reaktion.png
 INPUT .\Pictures_BL\Biolumineszente_Reaktion.png
@@ -645,6 +665,8 @@ INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmbx7.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmbx7.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmmi10.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmmi10.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmmi5.pfb
+INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmmi5.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmmi7.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmmi7.pfb
 INPUT C:\Program Files\MiKTeX\fonts\type1\public\lm\lmr10.pfb
