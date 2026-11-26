@@ -9,8 +9,9 @@ public class eval {
             System.err.println("no passed filepath");
             return;
         }
-        
-        File file = new File(fil);
+
+        String filepath = args[0];
+        File file = new File(filepath);
         BufferedImage img = null;
 
         try { img = ImageIO.read(file);}
