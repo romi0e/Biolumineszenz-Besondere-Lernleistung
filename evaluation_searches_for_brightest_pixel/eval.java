@@ -4,14 +4,17 @@ import java.io.*;
 
 public class eval {
     public static void main(String[] args) {
-    
-        String fil = "C:\\Users\\arkro\\OneDrive\\Documents\\Java Projekte\\BL_Greyscale_Eval\\image6.jpeg";
+
+        if (args == null || args.length == 0) {
+            System.err.println("no passed filepath");
+            return;
+        }
+        
         File file = new File(fil);
         BufferedImage img = null;
 
         try { img = ImageIO.read(file);}
         catch (IOException e) {e.printStackTrace(System.out); }
-
 
         // Als Array
         int[][] bild = new int[img.getWidth()][img.getHeight()];
