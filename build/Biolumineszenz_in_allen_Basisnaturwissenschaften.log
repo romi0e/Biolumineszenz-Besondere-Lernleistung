@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.8.13)  27 NOV 2026 09:15
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.8.13)  27 NOV 2026 09:32
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -887,21 +887,21 @@ Overfull \hbox (147.15149pt too wide) in paragraph at lines 186--187
 [][] 
  []
 
-<Pictures_BL/endothermeCL.png, id=43, 320.397pt x 245.11575pt>
-File: Pictures_BL/endothermeCL.png Graphic file (type png)
-<use Pictures_BL/endothermeCL.png>
-Package pdftex.def Info: Pictures_BL/endothermeCL.png  used on input line 203.
+<Pictures_BL/endothermeCL_Vasilev.png, id=43, 320.397pt x 245.11575pt>
+File: Pictures_BL/endothermeCL_Vasilev.png Graphic file (type png)
+<use Pictures_BL/endothermeCL_Vasilev.png>
+Package pdftex.def Info: Pictures_BL/endothermeCL_Vasilev.png  used on input line 203.
 (pdftex.def)             Requested size: 115.23404pt x 88.15932pt.
-<Pictures_BL/exothermeCL.png, id=44, 332.442pt x 224.037pt>
-File: Pictures_BL/exothermeCL.png Graphic file (type png)
-<use Pictures_BL/exothermeCL.png>
-Package pdftex.def Info: Pictures_BL/exothermeCL.png  used on input line 209.
+<Pictures_BL/exothermeCL_Vasilev.png, id=44, 332.442pt x 224.037pt>
+File: Pictures_BL/exothermeCL_Vasilev.png Graphic file (type png)
+<use Pictures_BL/exothermeCL_Vasilev.png>
+Package pdftex.def Info: Pictures_BL/exothermeCL_Vasilev.png  used on input line 209.
 (pdftex.def)             Requested size: 128.0387pt x 86.28697pt.
-[7 <./Pictures_BL/Decomb_Cabello.png>] [8 <./Pictures_BL/ACT_Bioluminescence_Cabello.png> <./Pictures_BL/endothermeCL.png> <./Pictures_BL/exothermeCL.png>] [9]
-<Pictures_BL/Luminol.png, id=63, 263.18324pt x 320.99925pt>
-File: Pictures_BL/Luminol.png Graphic file (type png)
-<use Pictures_BL/Luminol.png>
-Package pdftex.def Info: Pictures_BL/Luminol.png  used on input line 259.
+[7 <./Pictures_BL/Decomb_Cabello.png>] [8 <./Pictures_BL/ACT_Bioluminescence_Cabello.png> <./Pictures_BL/endothermeCL_Vasilev.png> <./Pictures_BL/exothermeCL_Vasilev.png>] [9]
+<Pictures_BL/Luminol_MolekÃ¼l_Tzani.png, id=63, 263.18324pt x 320.99925pt>
+File: Pictures_BL/Luminol_MolekÃ¼l_Tzani.png Graphic file (type png)
+<use Pictures_BL/Luminol_MolekÃ¼l_Tzani.png>
+Package pdftex.def Info: Pictures_BL/Luminol_MolekÃ¼l_Tzani.png  used on input line 259.
 (pdftex.def)             Requested size: 115.23404pt x 140.54947pt.
 <Pictures_BL/Luminoldecomp_Giussani.png, id=64, 437.2335pt x 127.677pt>
 File: Pictures_BL/Luminoldecomp_Giussani.png Graphic file (type png)
@@ -911,7 +911,7 @@ Package pdftex.def Info: Pictures_BL/Luminoldecomp_Giussani.png  used on input l
 LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 276.
  (C:\Program Files\MiKTeX\tex/latex/lm\ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-) [10 <./Pictures_BL/Luminol.png> <./Pictures_BL/Luminoldecomp_Giussani.png>]
+) [10 <./Pictures_BL/Luminol_MolekÃ¼l_Tzani.png> <./Pictures_BL/Luminoldecomp_Giussani.png>]
 <Pictures_BL/LuminolOxidation_Giussani.png, id=71, 342.078pt x 77.088pt>
 File: Pictures_BL/LuminolOxidation_Giussani.png Graphic file (type png)
 <use Pictures_BL/LuminolOxidation_Giussani.png>
@@ -933,138 +933,138 @@ Overfull \hbox (223.49669pt too wide) in paragraph at lines 286--287
  []
 
 [11{C:/Program Files/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc} <./Pictures_BL/LuminolOxidation_Giussani.png> <./Pictures_BL/DAQOxidation_Giussani.png>] [12]
-<Pictures_BL/Biolumineszente_Reaktion.png, id=82, 525.162pt x 417.35925pt>
-File: Pictures_BL/Biolumineszente_Reaktion.png Graphic file (type png)
-<use Pictures_BL/Biolumineszente_Reaktion.png>
-Package pdftex.def Info: Pictures_BL/Biolumineszente_Reaktion.png  used on input line 331.
+<Pictures_BL/Biolumineszente_Reaktion_Schramm.png, id=82, 525.162pt x 417.35925pt>
+File: Pictures_BL/Biolumineszente_Reaktion_Schramm.png Graphic file (type png)
+<use Pictures_BL/Biolumineszente_Reaktion_Schramm.png>
+Package pdftex.def Info: Pictures_BL/Biolumineszente_Reaktion_Schramm.png  used on input line 331.
 (pdftex.def)             Requested size: 170.71393pt x 135.66562pt.
- [13 <./Pictures_BL/Biolumineszente_Reaktion.png>] [14]
-<Pictures_BL/Firefly_Luzicyklus.png, id=92, 463.7325pt x 395.67825pt>
-File: Pictures_BL/Firefly_Luzicyklus.png Graphic file (type png)
-<use Pictures_BL/Firefly_Luzicyklus.png>
-Package pdftex.def Info: Pictures_BL/Firefly_Luzicyklus.png  used on input line 352.
+ [13 <./Pictures_BL/Biolumineszente_Reaktion_Schramm.png>] [14]
+<Pictures_BL/Firefly_BLZyklus_Schramm.png, id=92, 463.7325pt x 395.67825pt>
+File: Pictures_BL/Firefly_BLZyklus_Schramm.png Graphic file (type png)
+<use Pictures_BL/Firefly_BLZyklus_Schramm.png>
+Package pdftex.def Info: Pictures_BL/Firefly_BLZyklus_Schramm.png  used on input line 353.
 (pdftex.def)             Requested size: 213.39568pt x 182.08061pt.
- [15 <./Pictures_BL/Firefly_Luzicyklus.png>]
-<Pictures_BL/Fungal_Biol.png, id=97, 412.54124pt x 379.4175pt>
-File: Pictures_BL/Fungal_Biol.png Graphic file (type png)
-<use Pictures_BL/Fungal_Biol.png>
-Package pdftex.def Info: Pictures_BL/Fungal_Biol.png  used on input line 366.
+ [15 <./Pictures_BL/Firefly_BLZyklus_Schramm.png>]
+<Pictures_BL/Fungal_BLZyklus_Schramm.png, id=97, 412.54124pt x 379.4175pt>
+File: Pictures_BL/Fungal_BLZyklus_Schramm.png Graphic file (type png)
+<use Pictures_BL/Fungal_BLZyklus_Schramm.png>
+Package pdftex.def Info: Pictures_BL/Fungal_BLZyklus_Schramm.png  used on input line 368.
 (pdftex.def)             Requested size: 211.26144pt x 194.2993pt.
 
-Overfull \hbox (19.20665pt too wide) in paragraph at lines 366--367
-[][] 
+Overfull \hbox (19.20665pt too wide) in paragraph at lines 368--370
+[][]
  []
 
-<Pictures_BL/Quallen_biol.png, id=98, 533.5935pt x 337.26pt>
-File: Pictures_BL/Quallen_biol.png Graphic file (type png)
-<use Pictures_BL/Quallen_biol.png>
-Package pdftex.def Info: Pictures_BL/Quallen_biol.png  used on input line 370.
+<Pictures_BL/Quallen_BLZyklus_Schramm.png, id=98, 533.5935pt x 337.26pt>
+File: Pictures_BL/Quallen_BLZyklus_Schramm.png Graphic file (type png)
+<use Pictures_BL/Quallen_BLZyklus_Schramm.png>
+Package pdftex.def Info: Pictures_BL/Quallen_BLZyklus_Schramm.png  used on input line 373.
 (pdftex.def)             Requested size: 249.67181pt x 157.80719pt.
 
-Overfull \hbox (57.61702pt too wide) in paragraph at lines 370--371
-[][] 
+Overfull \hbox (57.61702pt too wide) in paragraph at lines 373--375
+[][]
  []
 
-[16 <./Pictures_BL/Fungal_Biol.png> <./Pictures_BL/Quallen_biol.png>]
-<Pictures_BL/Krebstiere_biol.png, id=104, 540.8205pt x 215.6055pt>
-File: Pictures_BL/Krebstiere_biol.png Graphic file (type png)
-<use Pictures_BL/Krebstiere_biol.png>
-Package pdftex.def Info: Pictures_BL/Krebstiere_biol.png  used on input line 392.
+[16 <./Pictures_BL/Fungal_BLZyklus_Schramm.png> <./Pictures_BL/Quallen_BLZyklus_Schramm.png>]
+<Pictures_BL/Krebstiere_BLZyklus.png, id=104, 540.8205pt x 215.6055pt>
+File: Pictures_BL/Krebstiere_BLZyklus.png Graphic file (type png)
+<use Pictures_BL/Krebstiere_BLZyklus.png>
+Package pdftex.def Info: Pictures_BL/Krebstiere_BLZyklus.png  used on input line 396.
 (pdftex.def)             Requested size: 277.41176pt x 110.59229pt.
- [17 <./Pictures_BL/Krebstiere_biol.png>] [18] [19] [20] [21]
-Overfull \hbox (14.01254pt too wide) in paragraph at lines 474--475
+ [17 <./Pictures_BL/Krebstiere_BLZyklus.png>] [18] [19] [20] [21]
+Overfull \hbox (14.01254pt too wide) in paragraph at lines 479--480
 []\T1/lmr/m/n/10 Um die-ses Pro-blem zu lö-sen, hat sich in der Le-bens-mit-tel-in-dus-trie, die ^^R  Rapid-Bioluminescencebased
  []
 
 [22] [23] [24]
-<Pictures_BL/BBCI.png.png, id=131, 507.0945pt x 334.851pt>
-File: Pictures_BL/BBCI.png.png Graphic file (type png)
-<use Pictures_BL/BBCI.png.png>
-Package pdftex.def Info: Pictures_BL/BBCI.png.png  used on input line 501.
+<Pictures_BL/BBCI_Syed.png, id=131, 507.0945pt x 334.851pt>
+File: Pictures_BL/BBCI_Syed.png Graphic file (type png)
+<use Pictures_BL/BBCI_Syed.png>
+Package pdftex.def Info: Pictures_BL/BBCI_Syed.png  used on input line 506.
 (pdftex.def)             Requested size: 256.07741pt x 169.10608pt.
- [25 <./Pictures_BL/BBCI.png.png>]
-<Pictures_BL/Maus_BLI.png, id=137, 242.70676pt x 190.91325pt>
-File: Pictures_BL/Maus_BLI.png Graphic file (type png)
-<use Pictures_BL/Maus_BLI.png>
-Package pdftex.def Info: Pictures_BL/Maus_BLI.png  used on input line 516.
+ [25 <./Pictures_BL/BBCI_Syed.png>]
+<Pictures_BL/Maus_BLI_Luker.png, id=137, 242.70676pt x 190.91325pt>
+File: Pictures_BL/Maus_BLI_Luker.png Graphic file (type png)
+<use Pictures_BL/Maus_BLI_Luker.png>
+Package pdftex.def Info: Pictures_BL/Maus_BLI_Luker.png  used on input line 521.
 (pdftex.def)             Requested size: 242.70615pt x 190.91278pt.
- [26 <./Pictures_BL/Maus_BLI.png>] [27] [28]
-Underfull \hbox (badness 10000) in paragraph at lines 620--621
+ [26 <./Pictures_BL/Maus_BLI_Luker.png>] [27] [28]
+Underfull \hbox (badness 10000) in paragraph at lines 626--627
 
  []
 
-<Pictures_BL/Screenshot 2026-09-24 155024.png, id=148, 301.125pt x 355.3275pt>
-File: Pictures_BL/Screenshot 2026-09-24 155024.png Graphic file (type png)
-<use Pictures_BL/Screenshot 2026-09-24 155024.png>
-Package pdftex.def Info: Pictures_BL/Screenshot 2026-09-24 155024.png  used on input line 632.
+<Pictures_BL/Luciferase_preHeat.png, id=148, 301.125pt x 355.3275pt>
+File: Pictures_BL/Luciferase_preHeat.png Graphic file (type png)
+<use Pictures_BL/Luciferase_preHeat.png>
+Package pdftex.def Info: Pictures_BL/Luciferase_preHeat.png  used on input line 638.
 (pdftex.def)             Requested size: 138.70587pt x 163.68034pt.
-<Pictures_BL/Screenshot 2026-09-24 155104.png, id=149, 325.81725pt x 334.24875pt>
-File: Pictures_BL/Screenshot 2026-09-24 155104.png Graphic file (type png)
-<use Pictures_BL/Screenshot 2026-09-24 155104.png>
-Package pdftex.def Info: Pictures_BL/Screenshot 2026-09-24 155104.png  used on input line 638.
+<Pictures_BL/Luciferase_postHeat.png, id=149, 325.81725pt x 334.24875pt>
+File: Pictures_BL/Luciferase_postHeat.png Graphic file (type png)
+<use Pictures_BL/Luciferase_postHeat.png>
+Package pdftex.def Info: Pictures_BL/Luciferase_postHeat.png  used on input line 644.
 (pdftex.def)             Requested size: 138.70587pt x 142.2961pt.
 
-Underfull \hbox (badness 10000) in paragraph at lines 650--652
+Underfull \hbox (badness 10000) in paragraph at lines 656--658
 
  []
 
-[29 <./Pictures_BL/Screenshot 2026-09-24 155024.png> <./Pictures_BL/Screenshot 2026-09-24 155104.png>]
-Underfull \hbox (badness 10000) in paragraph at lines 675--676
+[29 <./Pictures_BL/Luciferase_preHeat.png> <./Pictures_BL/Luciferase_postHeat.png>]
+Underfull \hbox (badness 10000) in paragraph at lines 681--682
 
  []
 
 
-Overfull \hbox (11.42996pt too wide) in paragraph at lines 677--678
+Overfull \hbox (11.42996pt too wide) in paragraph at lines 683--684
 \T1/lmr/m/n/10 Diagramm a zeigt ei-ne An-nä-he-rung an die Ver-än-de-rung des pH-Wertes ba-sie-rend auf der Säure/Basen-
  []
 
 
-Overfull \hbox (10.35751pt too wide) in paragraph at lines 700--701
+Overfull \hbox (10.35751pt too wide) in paragraph at lines 706--707
 [][] 
  []
 
 
-Overfull \hbox (15.85054pt too wide) in paragraph at lines 721--722
+Overfull \hbox (15.85054pt too wide) in paragraph at lines 727--728
 [][] 
  []
 
 [30] [31] [32]
-LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 756.
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 762.
  (C:\Program Files\MiKTeX\tex/latex/lm\t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 ) [33] [34] [35] [36]
 LaTeX Font Info:    Font shape `T1/lmtt/bx/n' in size <9> not available
-(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 885.
+(Font)              Font shape `T1/lmtt/b/n' tried instead on input line 891.
  [37]
 <Pictures_BL/image0.jpeg, id=186, 307.1475pt x 344.28625pt>
 File: Pictures_BL/image0.jpeg Graphic file (type jpg)
 <use Pictures_BL/image0.jpeg>
-Package pdftex.def Info: Pictures_BL/image0.jpeg  used on input line 950.
+Package pdftex.def Info: Pictures_BL/image0.jpeg  used on input line 956.
 (pdftex.def)             Requested size: 170.71718pt x 191.35954pt.
 <Pictures_BL/image1.jpeg, id=187, 410.53375pt x 342.27875pt>
 File: Pictures_BL/image1.jpeg Graphic file (type jpg)
 <use Pictures_BL/image1.jpeg>
-Package pdftex.def Info: Pictures_BL/image1.jpeg  used on input line 956.
+Package pdftex.def Info: Pictures_BL/image1.jpeg  used on input line 962.
 (pdftex.def)             Requested size: 170.71718pt x 142.33028pt.
 <Pictures_BL/image3.jpeg, id=188, 376.40625pt x 188.705pt>
 File: Pictures_BL/image3.jpeg Graphic file (type jpg)
 <use Pictures_BL/image3.jpeg>
-Package pdftex.def Info: Pictures_BL/image3.jpeg  used on input line 968.
+Package pdftex.def Info: Pictures_BL/image3.jpeg  used on input line 974.
 (pdftex.def)             Requested size: 192.0548pt x 96.28722pt.
 <Pictures_BL/image4.jpeg, id=189, 424.58624pt x 210.7875pt>
 File: Pictures_BL/image4.jpeg Graphic file (type jpg)
 <use Pictures_BL/image4.jpeg>
-Package pdftex.def Info: Pictures_BL/image4.jpeg  used on input line 974.
+Package pdftex.def Info: Pictures_BL/image4.jpeg  used on input line 980.
 (pdftex.def)             Requested size: 192.0548pt x 95.3456pt.
 <Pictures_BL/image5.jpeg, id=190, 385.44pt x 210.7875pt>
 File: Pictures_BL/image5.jpeg Graphic file (type jpg)
 <use Pictures_BL/image5.jpeg>
-Package pdftex.def Info: Pictures_BL/image5.jpeg  used on input line 986.
+Package pdftex.def Info: Pictures_BL/image5.jpeg  used on input line 992.
 (pdftex.def)             Requested size: 192.0548pt x 105.03004pt.
 <Pictures_BL/image6.jpeg, id=191, 382.42876pt x 191.71625pt>
 File: Pictures_BL/image6.jpeg Graphic file (type jpg)
 <use Pictures_BL/image6.jpeg>
-Package pdftex.def Info: Pictures_BL/image6.jpeg  used on input line 992.
+Package pdftex.def Info: Pictures_BL/image6.jpeg  used on input line 998.
 (pdftex.def)             Requested size: 192.0548pt x 96.27913pt.
  [38 <./Pictures_BL/image0.jpeg> <./Pictures_BL/image1.jpeg> <./Pictures_BL/image3.jpeg> <./Pictures_BL/image4.jpeg> <./Pictures_BL/image5.jpeg> <./Pictures_BL/image6.jpeg>] [39] (c:\Users\arkro\OneDrive\Documents\Schreibprojekte\Biolumineszenz_BLernleistung\Biolumineszenz-Besondere-Lernleistung\build\Biolumineszenz_in_allen_Basisnaturwissenschaften.aux)
  ***********
@@ -1077,15 +1077,15 @@ LaTeX Warning: There were multiply-defined labels.
 
  ) 
 Here is how much of TeX's memory you used:
- 35378 strings out of 467501
- 854727 string characters out of 5418659
+ 35386 strings out of 467501
+ 855357 string characters out of 5418659
  1792198 words of memory out of 5000000
- 64070 multiletter control sequences out of 15000+600000
+ 64078 multiletter control sequences out of 15000+600000
  700692 words of font info for 90 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  110i,18n,109p,11368b,2239s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmbx7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi5.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmmi7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr5.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmro10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmsy7.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmtk10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmtt9.pfb><C:/Program Files/MiKTeX/fonts/type1/public/lm/lmtti10.pfb>
-Output written on c:\Users\arkro\OneDrive\Documents\Schreibprojekte\Biolumineszenz_BLernleistung\Biolumineszenz-Besondere-Lernleistung\build\Biolumineszenz_in_allen_Basisnaturwissenschaften.pdf (39 pages, 2588180 bytes).
+Output written on c:\Users\arkro\OneDrive\Documents\Schreibprojekte\Biolumineszenz_BLernleistung\Biolumineszenz-Besondere-Lernleistung\build\Biolumineszenz_in_allen_Basisnaturwissenschaften.pdf (39 pages, 2588166 bytes).
 PDF statistics:
  293 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
