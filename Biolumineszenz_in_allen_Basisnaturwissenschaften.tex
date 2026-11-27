@@ -887,52 +887,55 @@ import javax.imageio.*;
 import java.io.*;
 
 public class eval {
-    public static void main(String[] args) {
+  public static void main(String[] args) {
     
-      File file = new File( <file path image> );
-      BufferedImage img = null;
-
-      try { img = ImageIO.read(file) }
-
-      catch (IOException e) {
-        e.printStackTrace(System.out); 
-      }
-
-      // Als 2D-Array einlesen
-
-      int[][] bild = new int[img.getWidth()][img.getHeight()];
-
-      for (int i = 0; i < img.getWidth(); i++){
-          for(int j = 0; j < img.getHeight(); j++){
-              bild[i][j]= img.getRGB(i,j);
-          }
-      }
-
-      float maxBrightness = 0; 
-
-      // Brightness + comparison between pixels : 
-
-      for (int i = 0; i < img.getWidth(); i++){
-          for(int j = 0; j < img.getHeight(); j++){
-            int colour = bild[i][j];
-
-          // Farbkomponente extrahieren: 
-
-          int red = (colour >>> 16) & 0xFF;
-          int green = (colour >>> 8) & 0xFF;
-          int blue = (colour >>> 0) & 0xFF;
-
-          // Helligkeit berechnen/Greyscale Konversion 
-
-          float brightness = (red * 0.2126f + green * 0.7152f + blue * 0.0722f) / 255 ;
-
-          maxBrightness = Math.max(brightness, maxBrightness);
-          }
-      }
-
-      System.out.println( maxBrightness );
-
+    if (args == null || args.length == 0) {
+      System.err.println("no passed filepath");
+      return;
     }
+
+    String filepath = args[0];
+    File file = new File(filepath);
+    BufferedImage img = null;
+
+    catch (IOException e) {
+      e.printStackTrace(System.out); 
+    }
+
+    // Als 2D-Array einlesen
+
+    int[][] bild = new int[img.getWidth()][img.getHeight()];
+
+    for (int i = 0; i < img.getWidth(); i++){
+      for(int j = 0; j < img.getHeight(); j++){
+        bild[i][j]= img.getRGB(i,j);
+      }
+    }
+
+    float maxBrightness = 0; 
+
+    // Brightness + comparison between pixels : 
+
+    for (int i = 0; i < img.getWidth(); i++){
+      for(int j = 0; j < img.getHeight(); j++){
+        int colour = bild[i][j];
+
+        // Farbkomponente extrahieren: 
+
+        int red = (colour >>> 16) & 0xFF;
+        int green = (colour >>> 8) & 0xFF;
+        int blue = (colour >>> 0) & 0xFF;
+
+        // Helligkeit berechnen/Greyscale Konversion 
+
+        float brightness = (red * 0.2126f + green * 0.7152f + blue * 0.0722f) / 255 ;
+
+        maxBrightness = Math.max(brightness, maxBrightness);
+      }
+    }
+
+    System.out.println( maxBrightness );
+  }
 }
 \end{lstlisting}
 
@@ -999,12 +1002,6 @@ public class eval {
 
 \subsection{Selbstständigkeitserklärung und Werkzeuge}
 
-Hiermit versichere ich, dass ich die vorliegende Arbeit in allen Teilen selbständig angefertigt habe, keine anderen als die in der Arbeit 
-angegebenen Quellen und Hilfsmittel benutzt und KI nicht ungekennzeichnet eingesetzt habe. Insbesondere versichere ich, dass ich alle wörtlichen und sinngemäßen 
-Übernahmen aus anderen Werken als solche kenntlich gemacht habe. \newline
-Weitere Werkezuge, die zur Erstellung der Arbeit genutzt wurden, sind Visual Studio Code, in dem \LaTeX \ und Java mit entsprechenden
-Erweiterungen genutzt worden sind. Die Erstellung einer Regressionsfunktion für Versuch 1 ist in GeoGebra geschehen.
-KI wurde lediglich zur (Syntax-)fehlerfindung beim schreiben des Auswertungsprogrammes und für den richtigen 
-\LaTeX \ Syntax für Formel- und Abbildungsenvironments, so wie der Formatierung des \LaTeX \  Preambles verwendet.\newline
+Hiermit versichere ich, dass ich die vorliegende Arbeit in allen Teilen selbständig angefertigt habe, keine anderen als die in der Arbeit  angegebenen Quellen und Hilfsmittel benutzt und KI nicht ungekennzeichnet eingesetzt habe. Insbesondere versichere ich, dass ich alle wörtlichen und sinngemäßen Übernahmen aus anderen Werken als solche kenntlich gemacht habe. Weitere Werkezuge, die zur Erstellung der Arbeit genutzt wurden, sind Visual Studio Code, in dem \LaTeX \ und Java mit entsprechenden Erweiterungen genutzt worden sind. Die Erstellung einer Regressionsfunktion für Versuch 1 ist in GeoGebra geschehen. KI wurde lediglich zur (Syntax-)fehlerfindung beim schreiben des Auswertungsprogrammes und für den richtigen \LaTeX \ Syntax für Formel- und Abbildungsenvironments, so wie der Formatierung des \LaTeX \  Preambles verwendet.
 
 \end{document}
