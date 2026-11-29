@@ -1,23 +1,39 @@
 # Biolumineszenz-Besondere-Lernleistung
 
-This project includes an assay on chemi- and bioluminescence which is part of my A-Level evaluation.
+This project includes a voluntary assay on chemi- and bioluminescence which is part of my A-Level(NRW) evaluation.
 
 ## Repository contents
 
-The Repository includes following files:  
+The Repository includes following files and folders:  
 
-The full assay `Biolumineszenz_in_allen_Basiswissenschaften` as a `.tex`and as a `.pdf` file respectivly.  
+The full assay `Biolumineszenz_in_allen_Basiswissenschaften` as a `.tex` and as a `.pdf` file respectively.  
 
-A Folder containing `Pictures_BL` with all used images for compiling. Every image that is not taken by me personally includes the
-source at the end of it's filename. The name stated is the primary author of the original image source.
+A Folder containing `images` containing all used images for compiling. Every image that is not taken by me personally includes the source at the end of it's filename. The name stated is the primary author of the original image source. Every image used can be found using the bibliography at the end of the assay with corresponding primary author.  
 
-A Folder containing a program that evaluates a `.jpeg` to find it's brightest pixel. The same Folder also containes a Folder with
-the images evaluated for the essay.  
+A Folder `evaluation_searches_for_brightest_pixel` containing a program called `eval.java` that evaluates a `.jpeg` to find it's brightest pixel. The same Folder also contains the Folder `evaluated_images` with the images evaluated for the essay. To run the program, an up to day Java installation is needed. The program itself only uses standard java libraries.  
 
-A `.gitignore` that exlcudes LaTeX buildfiles.  
+A `.gitignore` that excludes LaTeX build files.  
 
 This `README`.
 
 ## Assay Description
 
-meow.
+Chemilumiesence and it's most well know application in nature, bioluminescence are complex chemical mechanisms. This assay reviews this chemical basis and evaluates it in an ecological and research context. In addition to the literature research, individual experiments with bioluminescent organisms and research-kits have been conducted and evaluated based on the attained knowledge to support research findings.  
+
+The Assay has following structure:
+
+> Title page  
+> Table of contents  
+>  
+> Introduction  
+> Chemiluminescence chemistry  
+> Bioluminescent specification  
+> Ecological application  
+> Research and industrial application  
+> Experimental addition  
+> Conclusion  
+>
+> Bibliography  
+> Source code for the evaluation  
+> Images used for evaluation  
+> Tools used  
