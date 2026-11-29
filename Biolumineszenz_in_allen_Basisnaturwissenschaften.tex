@@ -156,7 +156,7 @@ Ein energetisch angeregtes Molekül, wird als \enquote{chemiexcited intermediate
 
 \subsection{Generalisierte Chemiexitationsmechanismen}
 
-Im Folgenden werden die möglichen Anregungsmechansimen durch Moleküle mit Peroxy Gruppen als Motor der Reaktion veranschaulicht. \ref{Reaktionsmechanismen} zeigt mögliche Reaktionsverläufe \cite{Cabello}.
+Im Folgenden werden die möglichen Anregungsmechansimen durch Moleküle mit Peroxy Gruppen als Motor der Reaktion veranschaulicht. \ref{Reaktionsmechanismen} zeigt mögliche Reaktionsverläufe \cite{Cabello}. 
 
 \begin{figure}
   \includegraphics{Reaktionsmechanismus_Cabello.png}
@@ -168,7 +168,7 @@ Im Folgenden werden die möglichen Anregungsmechansimen durch Moleküle mit Pero
 
 Der thermale Unimolekulare Abbau eines HEIs wird in \ref{Reaktionsmechanismen}(a) dargestellt. In diesem Fall reagiert Das HEI mit einer Peroxy-Gruppe durch die Zugabe von Energie in Form von Wärme zu mindestens einem Keton, der einen CEI bildet. Dieses emittiert in Folge ein Photon, um in den $S_0$ Zustand zurückzukehren \cite{Cabello}.
 
-Für die Erklärung, warum die Peroxid-Bindung sich zu Ketonen aufspaltet, gibt es zwei Wege, die in \ref{Peroxydecomb} dargestellt werden. Rechts wird postulliert, dass der Abbau ein Biradikal als Zwischenprodukt involviert, dessen Instabilität, die Reaktion vollendet. Links wird postulliert, dass eine symmetry-forbidden retro-[2+2]-cycloaddition stattfindet. Sollte dies der Fall sein, sollte die Reaktion nach den Woodward-Hoffmann Regeln in der Formation von Ketonen enden\footnote{Die Woodward-Hoffmann Regeln werden hier nicht genauer erläutert, da sie den Umfang der Arbeit übersteigen und nicht relevant zum Thema beitragen würden.}. Die Mitte stellt eine mögliche Kombination beider Vermutungen dar. Die Mischhypothese wird durch experimentelle Daten unterstützt \cite{Cabello}.
+Für die Erklärung, warum die Peroxid-Bindung sich zu Ketonen aufspaltet, gibt es zwei Wege, die in \ref{Peroxydecomb} dargestellt werden. Rechts wird postulliert, dass der Abbau ein Biradikal als Zwischenprodukt involviert, dessen Instabilität, die Reaktion vollendet. In diesem Fall spricht man von \enquote{chemically initiated electron exchange luminescence}(CIEEL), der in der folgenden Sektion weiter erläutert wird \cite{navizet}. Links wird postulliert, dass eine symmetry-forbidden retro-[2+2]-cycloaddition stattfindet. Sollte dies der Fall sein, sollte die Reaktion nach den Woodward-Hoffmann Regeln in der Formation von Ketonen enden\footnote{Die Woodward-Hoffmann Regeln werden hier nicht genauer erläutert, da sie den Umfang der Arbeit übersteigen und nicht relevant zum Thema beitragen würden.}. Die Mitte stellt eine mögliche Kombination beider Vermutungen dar. Die Mischhypothese wird durch experimentelle Daten unterstützt \cite{Cabello}.
 
 \begin{figure}
   \includegraphics{Decomb_Cabello.png}
@@ -307,7 +307,7 @@ Chemilumineszenz tritt nicht nur im Labor unter kontrollierten Bedingungen hervo
 
 \section{Chemikalische Ausprägung der Biolumineszenz}
 
-\subsection{Reaktionsmechanismus der Biolumineszenz}
+\subsection{Biolumieszenz Reaktionsablauf}
 
 Biolumineszenz beschreibt die Chemilumineszenz, die durch Organismen selbst erzeugt wird \cite{herlitze}. Diese Chemilumineszenz wird durch die Reaktion spezialisierter Enzyme, die Luciferasen genannt werden katalysiert. Ihre Substrate, die als CEI aus der Reaktion hervorgehen, nennt man Luciferine. Obwohl die Ausprägungen des Enzyms und der jeweiligen Substrate sich in jeder Spezies unterscheiden ist das Reaktionsschema übergreifend das gleiche. Das Luciferin wird durch die Luciferase oxidiert. Dabei entstehen sogenannte \enquote{High-energy-intermediate}(HEI) Moleküle. Diese können dann zu einem CEI, welches Oxyluciferin heißt, reagieren. Danach können sie Energie in Form von elektromagnetischer Strahlung abgeben. Vereinfacht lassen sich alle Biolumineszenzreaktionen mit folgendem Schema zusammenfassen \cite{schramm}:
 
@@ -323,15 +323,39 @@ HEI \\ ->[\text{Abbaureaktion}] \\ \text{Angeregtes Oxyluciferin} \\
 Oxyluziferin
 }$$
 
-\noindent Chemisch lässt sich dieser Prozess ebenfalls generalisieren, da trotz des sich unterscheidenden Aufbaus der unterschiedlichen Luciferin und Luciferase Moleküle, immer die gleichen funktionalen Gruppen für die Emission zuständig sind.
-Abbildung 5 stellt den energetischen Verlauf der relevanten Zwischenprodukte dar. Das erste Molekül ist ein Luciferin, welches zu Beginn im Grundzustand $E=s_0$ eine Peroxy- oder auch Sauerstoffbindung vorweist. Im Verlauf der Reaktion wird diese Bindung durch die Oxidation des Moleküls destabilisiert, wodurch das HEI mit $E=s_1$ entsteht. Dieser Zustand wird dann auch als \enquote{transitional state} bezeichnet, da das Molekül durch die erzwungene Instabilität weiter zum CEI P* reagiert. Dieses besitzt nun eine Keton-Gruppe, die sich im energetisch angeregten Zustand befindet. Dieses Molekül ist nun in der Lage die Energie durch die Emission eines Photons frei zu setzten. Somit wird das instabile Oxyluciferin P* zu P. Die Wellenlänge des emittierten Lichtes korrespondiert dabei mit der Energiedifferenz zwischen P* und P \cite{schramm}.
+\subsection{Biolumineszenz am Beispiel des Glühwürmchens}
 
-\begin{figure}[b]
-  \centering
-  \includegraphics[width=.4\linewidth]{Biolumineszente_Reaktion_Schramm.png}
-  \label{Biol_Reaktion}
-  \caption{Energie der Beteiligten Moleküle einer Luciferinoxidation \cite{schramm}}
+\noindent Chemisch lässt sich dieser Prozess ebenfalls generalisieren, da trotz des sich unterscheidenden Aufbaus der unterschiedlichen Luciferin und Luciferase Moleküle die gleichen Bedingungen wie für die generell Chemilumineszenz gelten. Welcher der vorgestellten Mechanismen in vivo stattfindet, ist noch nicht belegt aber da die Formation von Radikalen in Vivo meist verhindert werden soll, geht man davon aus, dass eine CTIL Statt einem CIEEL stattfindet \cite{navizet}.
+
+\subsubsection{Substrateigenschaften}
+
+Die Erforschung der in Vivo verwendeten Moleküle gestaltet sich generell schwierig, da das Luciferin des Glühwürmchens beispielsweise sechs verschiedene Isomere und Molekülvarianten ausbildet. Der Aufbau der Isomere hängt dabei zum Beispiel von der Protonierung/Deprotonierung der relevanten Hydroxy-Gruppen und anderen Molekülen ab. Beim Beispiel des Glühwürmchen Luciferins, das in Abbildung \ref{Glüh_Luciferin} gezeigt wird, enthält das Luciferin einen benzothiazol-(Nummern mit ') und einen thiazolon(Regulären Nummern)-Bestandteil, die verschiedene Funktionen im Molekül ausführen. Der benzothiazol-Bestandteil enthält eine Hydroxy-Gruppe(10'), die den CT aus und anschalten kann, um die Reaktion zu steuer. Zusätzlich fungiert sie als aromatischer Elektronendonator für die Chemilumineszente Reaktion. Die thiazolon-Gruppe ist direkt an den Chemiluminophore gebunden, der in der Reaktion für die Anregung sorgt \cite{navizet}.
+
+
+\subsubsection{Enzymeigenschaften}
+
+Das Glühwürmchen Luciferase Enzym bietet eine wichtige Reaktionsumgebung für die Katalysierung des Luciferins. Das Enzym sorgt primär für die Bevorzugung der Reaktion zwischen Luciferin und ATP. Es ist so aufgebaut, dass es einen Tunnel durch das Enzym gibt, das das aktive Zentrum des Enzyms abbildet. Innerhalb dieses Tunnels gibt es verschiedene Bereiche mit unterschiedlichen Funktionien, die in Abbildung \ref{Luciferase} gezeigt werden. Im grünen Bereich, der auch \enquote{Benozothiazole Bestandteil} genannt wird, findet die Farbmodifikation statt, im blauen Bereich hält sich das Oxyluciferin nach der Reaktion auf und im roten Bereich liegt eine \enquote{thiazolone side pocket}, die für das Brechen der Bindungen sorgt \cite{navizet}.
+
+\begin{figure}
+  \begin{subfigure}{.45\textwidth}
+    \includegraphics{Luciferase_Bereiche_Navizet.png}
+  \caption{\cite{navizet}}
+  \label{Luciferase}
+  \end{subfigure}
+  \begin{subfigure}{.45\textwidth}
+    \includegraphics{Luciferin_Firefly_Navizet.png}
+  \caption{\cite{navizet}}
+  \label{Glüh_Luciferin}
+  \end{subfigure}
+  \caption{}
 \end{figure}
+
+Man fand ebenfalls, dass die Breite und Elastizität, so wie die Anwesenheit von Wassermolekülen des Tunnels zur Farbgebung der Reaktion beiträgt. Diese Wassermoleküle befinden sich im benzothiazone Bestandteil. Im  Da Wasser mit sich selbst Wasserstoffbrückenbindungen eingeht, könnte das Netz an Wassermolekülen im Tunnel durch ein externes elektrostatisches Potential dazu beitragen, dass Luciferin-Bestandteile in ihren Grundzuständen stabilisiert und dadurch in seiner Farbemission verändert werden. Konkret werden die $S_0$ der thiazolon und benzothiazol Ringe stabilisiert, wodurch die Energiedifferenz zwischen $S_0$ und $S_1$ wächst und die Farbe entsprechend blauverschoben wird \cite{navizet}.
+
+
+
+
+
 
 \noindent In biologischen Systemen ist diese Reaktionskette signifikant effizienter als künstliche Lichterzeugung wie durch Glühbirnen, weshalb wenig wärme durch diese  Reaktionskette entsteht. Jedoch ist die Lichtausbeute theoretisch 1 Photon pro Reaktion und in Praxis signifikant weniger als 1, da nicht jede Reaktion in Emission endet \cite{schramm}.
 
@@ -342,7 +366,7 @@ Abbildung 5 stellt den energetischen Verlauf der relevanten Zwischenprodukte dar
 \subsection{Biochemische Ausprägungen des Biolumineszenz 
 Mechanismus in ausgewählten Arten}
 
-In Organismen gibt es viele Unterschiede in der Umsetzung dieses Reaktionsmechanismus, welche im Folgenden an verschiedenen Beispielen vorgestellt werden.
+In Organismen gibt es viele Unterschiede in der Umsetzung dieses Reaktionsmechanismus, welche im Folgenden an verschiedenen Beispielen vorgestellt werden. Aufbau von Enzym und Substrat so wie Reaktionsmechanismus verlaufen dabei weiterhin Analog zum vorherig dargestellten Glühwürmchen Luciferin-Luciferase Systems.
 
 \subsubsection{Glühwürmchen als Vertreter der Käfer und Insekten}
 
