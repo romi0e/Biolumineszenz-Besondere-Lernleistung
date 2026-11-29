@@ -168,7 +168,7 @@ Alle bekannten Chemilumineszenten Stoffe, erreichten ihre Lumineszenz durch HEIs
 
 \noindent Im Folgenden werden die möglichen Anregungsmechansimen von Molekülen mit Peroxy Gruppen veranschaulicht.
 
-\subsubsection{Thermaler CEEIL Abbau}
+\subsubsection{Thermaler HEI Abbau}
 
 Der thermale unimolekulare Abbau eines HEIs wird in Abbildung \ref{HEI}(b) dargestellt. In diesem Fall reagiert Das HEI mit Peroxy-Gruppe durch die Zugabe von Energie in Form von Wärme zu mindestens einem Keton, der ein CEI bildet. Dieses emittiert in Folge ein Photon, um in den energetischen Grundzustand $S_0$ Zustand zurückzukehren \cite{Cabello}.
 
@@ -183,22 +183,24 @@ Der thermale unimolekulare Abbau eines HEIs wird in Abbildung \ref{HEI}(b) darge
   \label{Peroxydecomb}
 \end{figure}
 
-\subsubsection{Katalysierter CEEIL Abbau}
+\subsubsection{Katalysierter HEI Abbau}
 
 In  wird das HEI durch einen Elektronentransfer mit einem \ce{ACT} zu einem CEI. \ce{ACT} steht dabei für activator und übernimmt die Rolle eines Katalysators, indem er Elektronen des HEI annimmt. In diesem Fall, übernimmt das jeweilige ACT Molekül zusätzlich die Lichtemission, da es als Beispiel einer indirekten Chemilumineszenz die Energie des HEI durch einen Energietransfer übernimmt \cite{Cabello}.
 
 Dieser Mechanismus wird auch \enquote{Chemically Initiated Electron Exchange Luminescence} oder CIEEL Mechanismus genannt. Während der Reaktion, die in \ref{ACT_Decomb} gezeigt wird, reagiert ACT zu einem Kation-Radikal und der HEI zu einem Anion-Radikal, wobei die Peroxy-Bindung gebrochen wird($k_{ET}$). Das HEI und das ACT Molekül sind während der Reaktion durch den Käfigeffekt isoliert. Innerhalb dieses Käffigs, wird eine C-C Bindung des HEIs gebrochen, wodurch das Keton und ein Kohlendioxid Molekül entstehen($k_{ESC}$). Während des letzten Schrittes kann es stattdessen auch zu einem Elektronenrücktransfer zwischen dem Abgetrennten Zwischenprodukt HEI und ACT kommen($k_{CLEAV}$), wobei das ACT Molekül ein Elektron annimmt. Dieses befindet sich innerhalb des ACT Moleküls nun im angeregten Energiezustand $S_1$. Dieser kann nun durch die Emission eines Photons aufgehoben werden. Diese Reaktion erfordert ein ACT mit niedrigem Oxidationspotential und hoher Quantenausbeute, um die Lumineszenz zu maximieren. Dieser Lumineszenzmechanismus hat eine höhere Effizienz als die direkte CL \cite{Cabello}.
 
 \begin{figure}
-  \includegraphics{ACT_Bioluminescence_Cabello.png}
-  \caption{\cite{Cabello}}
+  \centering
+  \includegraphics[width=1\textwidth]{ACT_Bioluminescence_Cabello.png}
+  \caption{Beispiel eines CIEEL, der durch ein anderes Molekül katalysiert wird \cite{Cabello}.}
   \label{ACT_Decomb}
 \end{figure}
 
 Abbildung \ref{CTIL}(rechts) zeigt einen weiteren möglichen Mechanismus, der unabhängig von der Verfügbarkeit eines ACT Moleküls auftreten kann. $D$ ist dabei der aromatische Elektronendonatierende Teil des Moleküls, der die Partialladungen der Peroxy-Gruppe, durch die Aktivierung des CT-Mechanismus, bedingt. Bei dem \enquote{concerted Chargetranfer induced luminescence}(CTIL) entstehen keine Radikale wie beim CIEEL (Abbildung \ref{CTIL}(links)). Stattdessen wird die Ladung direkt wieder an den Aromatischen Ring gegeben, wobei die C-C Bindung bricht und zwei Ketone entstehen. Welcher der beiden Mechanismen von einem Molekül präferiert wird, hängt von den Umweltfaktoren ab. CTIL werden hauptsächlich in Vacuo nachgewiesen, während CIEEL hauptsächlich in Lösung stattfinden \cite{navizet}.
 
 \begin{figure}
-  \includegraphics{CTIL_CIEEL_Navizet.png}
+  \centering
+  \includegraphics[width=.5\textwidth]{CTIL_CIEEL_Navizet.png}
   \caption{\cite{navizet}}
   \label{CTIL}
 \end{figure}
@@ -211,27 +213,27 @@ Zusätzlich zu den vorgestellten Mechanismen gibt es noch weitere, die den vorge
 
 Chemilumineszenz ist nicht durch die Thermie der Reaktion bedingt, da sowohl in endo- als auch exothermen Reaktionen Energie frei wird. Dies wird in \ref{Abbildung_1} veranschaulicht.
 
-\begin{figure}[t]
-\centering
-\begin{subfigure}{.45\textwidth}
+\begin{figure}
   \centering
-  \includegraphics[width=.6\linewidth]{endothermeCL_Vasilev.png}
-  \caption{Endotherm}
-  \label{endotherm}
-\end{subfigure}
-\begin{subfigure}{.5\textwidth}
-  \centering
-  \includegraphics[width=.6\linewidth]{exothermeCL_Vasilev.png}
-  \caption{Exotherm}
-  \label{exotherm}
-\end{subfigure}
-\caption{Energiefreisetzung basierend auf der Reaktionsthermie \cite{vasilev}}
-\label{Abbildung_1}
+  \begin{subfigure}{.45\textwidth}
+    \centering
+    \includegraphics[width=.6\linewidth]{endothermeCL_Vasilev.png}
+    \caption{Endotherm}
+    \label{endotherm}
+  \end{subfigure}
+  \begin{subfigure}{.5\textwidth}
+    \centering
+    \includegraphics[width=.6\linewidth]{exothermeCL_Vasilev.png}
+    \caption{Exotherm}
+    \label{exotherm}
+  \end{subfigure}
+  \caption{Energiefreisetzung basierend auf der Reaktionsthermie \cite{vasilev}}
+  \label{Abbildung_1}
 \end{figure}
 
 \noindent In sowohl Abbildung 1a, als auch 1b, gibt es im Verlauf der Reaktion einen Punkt, nachdem die Aktivierungsenergie überschritten wurde, bei dem Energie frei wird. Dies passiert in jeder Reaktion unabhängig von dem Energiebetrag zu Beginn und Ende der Reaktion.
 
-Die Energie des freigesetzten Photons muss kleiner sein als die Differenz aus der Reaktionsenthalpie $\Delta H$ und der Aktivierungsenergie $E_a$, damit  Energieerhaltung berücksichtigt wird. Entsprechend gilt für die Energie in $kcal \cdot mol^{-1}$ \cite{vasilev}:
+\noindent Die Energie des freigesetzten Photons muss kleiner sein als die Differenz aus der Reaktionsenthalpie $\Delta H$ und der Aktivierungsenergie $E_a$, damit  Energieerhaltung berücksichtigt wird. Entsprechend gilt für die Energie in $kcal \cdot mol^{-1}$ \cite{vasilev}:
 
 \[
 h\nu < E_a - \Delta H
@@ -240,13 +242,13 @@ h\nu < E_a - \Delta H
 mit:
 
 \begin{align*}
-    h &- \text{Planks Konstante} \\
-    \nu &- \text{Frequenz der emittierten Strahlung(meistens $f$)} \\
-    E_a &- \text{Aktivierungsenergie der Reaktion} \\
-    \Delta H &- \text{Reaktionsenthalpie(Betrag)} \\
+  h &- \text{Planks Konstante} \\
+  \nu &- \text{Frequenz der emittierten Strahlung(meistens $f$)} \\
+  E_a &- \text{Aktivierungsenergie der Reaktion} \\
+  \Delta H &- \text{Reaktionsenthalpie(Betrag)} \\
 \end{align*}
 
-Alternativ kann man diese Formel nach ihrer Wellenlänge umformen \cite{vasilev}:
+\noindent Alternativ kann man diese Formel nach ihrer Wellenlänge umformen \cite{vasilev}:
 
 \[
 \lambda > \frac{28,6}{E_a - \Delta H}
@@ -260,7 +262,7 @@ Die Aktivierungsenergie einer dieser Reaktionsmechanismen liegt meist zwischen $
 
 \subsubsection{Reaktionsumgebung}
 
-An dem Beispiel von CEEIL hat man bereits gesehen, dass die Reaktion in einer Lösung stattgefunden hat, die die Reaktionsumgebung durch den Käffigeffekt auf die Reagierenden Moleküle reduziert. Dies ist essenziell, da die Hochreaktiven Radikale sonst möglicherweise mit anderen Stoffen reagieren könnten \cite{Cabello}. In vielen Anwendungen lässt sich außerdem feststellen, dass der pH-Wert die Lichtausbeute stark beinflusst \cite{Giussani}. Ebenfalls muss die Umgebene Lösung in der Lage sein, Protonen des Ausgangsstoffes zu akzeptieren, was im Folgenden an konkreten Beispielen erklärt wird \cite{navizet} \cite{Giussani}.
+An dem Beispiel von CIEEL hat man bereits gesehen, dass die Reaktion in einer Lösung stattgefunden hat, die die Reaktionsumgebung durch den Käffigeffekt auf die Reagierenden Moleküle reduziert. Dies ist essenziell, da die Hochreaktiven Radikale sonst möglicherweise mit anderen Stoffen reagieren könnten \cite{Cabello}. In vielen Anwendungen lässt sich außerdem feststellen, dass der pH-Wert die Lichtausbeute stark beinflusst \cite{Giussani}. Ebenfalls muss die Umgebene Lösung in der Lage sein, Protonen des Ausgangsstoffes zu akzeptieren, was im Folgenden an konkreten Beispielen erklärt wird \cite{navizet} \cite{Giussani}.
 
 \subsubsection{Reaktionsgang}
 
@@ -271,17 +273,18 @@ Da Chemilumineszenz nicht der einzige Weg ist Energie aus einem Molekül freizus
 Luminol oder auch 5-amino-2,3-dihydroph-thalazine-1,4-dione \cite{Giussani} ist ein bekannter chemilumineszenter Stoff, mit charakteristischer blauer Leuchtfarbe. An diesem Beispiel lässt sich der Mechanismus zunächst ohne biologischen Bezug darstellen. Dabei ist zu beachten, dass die Reaktionskette komplex und deswegen zu diesem Zeitpunkt noch nicht eindeutig bewiesen wurde. Der folgende Reaktionsweg, ist eine Hypothese bezüglich des Abbaus von Luminol bis hin zur Licht Emission. Die Gesamtreaktion kann in zwei Phasen aufgeteilt werden. Die erste umfasst die Oxidation von Luminol, das in \ref{Luminolmolekül} dargestellt wird. Die Zweite Phase ist das Generieren des CEI und des Licht emittierenden Moleküls, welche in der Freisetzung eines Photons resultiert \cite{Giussani}. In \ref{Luminolabbau_Giussani} wird die gesamte Reaktion in einem Schritt abgebildet. Das Luminolmolekül \ce{LH_2} reagiert im Laufe der Reaktion zu 3-Aminopthatlate dianion \ce{3AP^{-2}}, welches auch das Molekül ist, das angeregt wird und die Lichtemission bedingt. Ebenfalls entsteht \ce{N^2} \cite{Giussani}.
 
 \begin{figure}[b]
-\centering
-\begin{subfigure}{.45\textwidth}
-  \includegraphics[width=.6\linewidth]{Luminol_Molekül_Tzani.png}
-  \caption{Luminolmolekül \cite{tzani}}
-  \label{Luminolmolekül}
-\end{subfigure}
-\begin{subfigure}{.45\textwidth}
-\includegraphics[width=.6\linewidth]{Luminoldecomp_Giussani.png}
-\caption{Luminolabbau \cite{Giussani}}
-\label{Luminolabbau_Giussani}
-\end{subfigure}
+  \centering
+  \begin{subfigure}{.45\textwidth}
+    \includegraphics[width=.6\linewidth]{Luminol_Molekül_Tzani.png}
+    \caption{Luminolmolekül \cite{tzani}}
+    \label{Luminolmolekül}
+  \end{subfigure}
+  \begin{subfigure}{.45\textwidth}
+    \includegraphics[width=.6\linewidth]{Luminoldecomp_Giussani.png}
+    \caption{Luminolabbau \cite{Giussani}}
+    \label{Luminolabbau_Giussani}
+  \end{subfigure}
+  \caption{}
 \end{figure}
 
 \subsubsection{Phase 1: Oxidation von Luminol}
@@ -295,29 +298,29 @@ Zwischen der Oxidation von \ce{DAQ} und der Entstehung von \ce{3AP^{-2}}, werden
 \begin{figure}
   \centering
   \begin{subfigure}{.45\textwidth}
-    \includegraphics[]{LuminolOxidation_Giussani.png}
+    \includegraphics[width=.8\textwidth]{LuminolOxidation_Giussani.png}
     \caption{}
     \label{LuminolOxidation}
   \end{subfigure}
   \begin{subfigure}{.45\textwidth}
-    \includegraphics[]{DAQOxidation_Giussani.png}
+    \includegraphics[width=.9\textwidth]{DAQOxidation_Giussani.png}
     \caption{}
     \label{DAQOxidation}
   \end{subfigure}
-  \caption{\cite{Giussani}}
+  \caption{(a) . (b).\cite{Giussani}}
 \end{figure}
 
 \subsubsection{Zusätzliche Faktoren der Luminolreaktion}
 
 Die Luminol Reaktion bietet weitere ungeklärte Fragen. Zum Beispiel liegt die theoretische Energiedifferenz zwischen Grundzustand und $S_1$ des \ce{3AP^{-2}} Moleküls bei $1,57eV$, was einer Wellenlänge von $790nm$ entspricht. Experimentelle Werte zeigen jedoch, dass die Wellenlänge im Bereich von $425-500nm$ liegt \cite{tzani} \cite{Giussani}. 
 
-Die erste Phase ist stark abhängig von den Reaktionskonditionen der Lösung, da bei unterschiedlichen Konditionen unterschiedliche Zwischenprodukte entstehen, die nicht alle zur Chemilumineszenz führen \cite{merényi}. Zusätzlich lässt sich eine Blauverschiebung messen, sollte die Reaktion in einer protischen Lösung, also einer Lösung, die Wasserstoffbrücken ausbilden kann, stattfinden \cite{Giussani}. 
+\noindent Die erste Phase ist stark abhängig von den Reaktionskonditionen der Lösung, da bei unterschiedlichen Konditionen unterschiedliche Zwischenprodukte entstehen, die nicht alle zur Chemilumineszenz führen \cite{merényi}. Zusätzlich lässt sich eine Blauverschiebung messen, sollte die Reaktion in einer protischen Lösung, also einer Lösung, die Wasserstoffbrücken ausbilden kann, stattfinden \cite{Giussani}. 
 
-Chemilumineszente Reaktionen zeigen im Durchschnitt niedrige Lichtausbeuten, da der Mechanismus keine hohe Auftretwahrscheinlichkeit hat. Luminol selbst hat eine in Relation zu anderen Reaktionen, hohe Quantenausbeute der Größenordnung $10^{-2}$\footnote{Quantenausbeute wird berechnet, indem die gemessene Anzahl an Photonen durch die Menge des Stoffes, der vollständig im Laufe der Reaktion konsumiert wird, geteilt wird. Dieser bestimmt, wie oft die Reaktion ablaufen kann und wird in der absoluten Anzahl der Moleküle angegeben. Sie ist dimensionslos.} \cite{Giussani}.  Die Lichtausbeute des Abbaus eines \ce{LH_2} Moleküls hängt ebenfalls vom pH-Wert der Lösung ab. Lichtausbeute für Luminol lässt sich erst ab einem pH-Wert von ungefähr 8,2 messen \cite{merényi}. Selbst bei einem sehr hohem pH-Wert von 11 beträgt, die Ausbeute immer noch maximal 1\% der Ausgangsmenge, weshalb für eine sichtbare Reaktion große Mengen an Luminol umgesetzt werden müssen \cite{Cabello}.
+\noindent Chemilumineszente Reaktionen zeigen im Durchschnitt niedrige Lichtausbeuten, da der Mechanismus keine hohe Auftretwahrscheinlichkeit hat. Luminol selbst hat eine in Relation zu anderen Reaktionen, hohe Quantenausbeute der Größenordnung $10^{-2}$\footnote{Quantenausbeute wird berechnet, indem die gemessene Anzahl an Photonen durch die Menge des Stoffes, der vollständig im Laufe der Reaktion konsumiert wird, geteilt wird. Dieser bestimmt, wie oft die Reaktion ablaufen kann und wird in der absoluten Anzahl der Moleküle angegeben. Sie ist dimensionslos.} \cite{Giussani}.  Die Lichtausbeute des Abbaus eines \ce{LH_2} Moleküls hängt ebenfalls vom pH-Wert der Lösung ab. Lichtausbeute für Luminol lässt sich erst ab einem pH-Wert von ungefähr 8,2 messen \cite{merényi}. Selbst bei einem sehr hohem pH-Wert von 11 beträgt, die Ausbeute immer noch maximal 1\% der Ausgangsmenge, weshalb für eine sichtbare Reaktion große Mengen an Luminol umgesetzt werden müssen \cite{Cabello}.
 
-An diesem Beispiel kann man zeigen, dass der Prozess bei dem messbares Licht aus einer chemischen Reaktion hervorgeht an viele Bedingungen geknüpft, und in komplexe Reaktionsketten eingebettet sein kann. Zusätzlich lässt sich feststellen, dass die gleiche Reaktion basierend auf den Bedingungen unterschiedliche Lichtausbeuten bieten kann. Luminol fällt durch seinen letzten Schritt in die Kategorie der direkten Chemilumineszenz, da die Anregung nicht zuvor noch an andere Moleküle verlagert wird. 
+\noindent An diesem Beispiel kann man zeigen, dass der Prozess bei dem messbares Licht aus einer chemischen Reaktion hervorgeht an viele Bedingungen geknüpft, und in komplexe Reaktionsketten eingebettet sein kann. Zusätzlich lässt sich feststellen, dass die gleiche Reaktion basierend auf den Bedingungen unterschiedliche Lichtausbeuten bieten kann. Luminol fällt durch seinen letzten Schritt in die Kategorie der direkten Chemilumineszenz, da die Anregung nicht zuvor noch an andere Moleküle verlagert wird. 
 
-Chemilumineszenz tritt nicht nur im Labor unter kontrollierten Bedingungen hervor, sondern auch als verbreitete Naturerscheinung in Form der Biolumineszenz. Im Folgenden wird dessen biologische Umsetzung konkretisiert.
+\noindent Chemilumineszenz tritt nicht nur im Labor unter kontrollierten Bedingungen hervor, sondern auch als verbreitete Naturerscheinung in Form der Biolumineszenz. Im Folgenden wird dessen biologische Umsetzung konkretisiert.
 
 %% von Guissani S 12 abbildung nochmal utzen und ergänzend erklären
 \newpage
@@ -346,29 +349,28 @@ Oxyluziferin
 
 \subsubsection{Substrateigenschaften}
 
-Die Erforschung der in Vivo verwendeten Moleküle gestaltet sich generell schwierig, da das Luciferin des Glühwürmchens beispielsweise sechs verschiedene Isomere und Molekülvarianten ausbildet. Der Aufbau der Isomere hängt dabei zum Beispiel von der Protonierung/Deprotonierung der relevanten Hydroxy-Gruppen und anderen Molekülen ab. Beim Beispiel des Glühwürmchen Luciferins, das in Abbildung \ref{Glüh_Luciferin} gezeigt wird, enthält das Luciferin einen benzothiazol-(Nummern mit ') und einen thiazolon(Regulären Nummern)-Bestandteil, die verschiedene Funktionen im Molekül ausführen. Der benzothiazol-Bestandteil enthält eine Hydroxy-Gruppe(10'), die den Ladungstransfer aus und anschalten kann, um die Reaktion zu steuern. Zusätzlich fungiert sie als aromatischer Elektronendonator für die Chemilumineszente Reaktion. Die thiazolon-Gruppe ist direkt an den Chemiluminophore gebunden, der in der Reaktion für die Anregung sorgt \cite{navizet}.
+Die Erforschung der in Vivo verwendeten Moleküle gestaltet sich generell schwierig, da das Luciferin des Glühwürmchens beispielsweise sechs verschiedene Isomere und Molekülvarianten ausbildet. Der Aufbau der Isomere hängt dabei zum Beispiel von der Protonierung/Deprotonierung der relevanten Hydroxy-Gruppen und anderen Molekülen ab. Beim Beispiel des Glühwürmchen Luciferins, das in Abbildung \ref{Luciferase} gezeigt wird, enthält das Luciferin einen benzothiazol-(Nummern mit ') und einen thiazolon(Regulären Nummern)-Bestandteil, die verschiedene Funktionen im Molekül ausführen. Der benzothiazol-Bestandteil enthält eine Hydroxy-Gruppe(10'), die den Ladungstransfer aus und anschalten kann, um die Reaktion zu steuern. Zusätzlich fungiert sie als aromatischer Elektronendonator für die Chemilumineszente Reaktion. Die thiazolon-Gruppe ist direkt an den Chemiluminophore gebunden, der in der Reaktion für die Anregung sorgt \cite{navizet}.
 
 % An CT Hydroxy Gruppe die wichtigkeit eines PRotonen annehmers erklären 
 
 \subsubsection{Enzymeigenschaften}
 
-Das Glühwürmchen Luciferase Enzym bietet eine wichtige Reaktionsumgebung für die Katalysierung des Luciferins. Das Enzym sorgt primär für die Bevorzugung der Reaktion zwischen Luciferin und ATP. Es ist so aufgebaut, dass es einen Tunnel durch das Enzym gibt, das das aktive Zentrum des Enzyms abbildet. Innerhalb dieses Tunnels gibt es verschiedene Bereiche mit unterschiedlichen Funktionien, die in Abbildung \ref{Luciferase} gezeigt werden. Im grünen Bereich, der auch \enquote{Benozothiazole Bestandteil} genannt wird, findet die Farbmodifikation statt, im blauen Bereich hält sich das Oxyluciferin nach der Reaktion auf und im roten Bereich liegt eine \enquote{thiazolone side pocket}, die für das Brechen der Bindungen sorgt \cite{navizet}.
+Das Glühwürmchen Luciferase Enzym bietet eine wichtige Reaktionsumgebung für die Katalysierung des Luciferins. Das Enzym sorgt primär für die Bevorzugung der Reaktion zwischen Luciferin und ATP. Es ist so aufgebaut, dass es einen Tunnel durch das Enzym gibt, das das aktive Zentrum des Enzyms abbildet. Innerhalb dieses Tunnels gibt es verschiedene Bereiche mit unterschiedlichen Funktionien, die in Abbildung \ref{Luciferase}(b) gezeigt werden. Im grünen Bereich, der auch \enquote{Benozothiazole Bestandteil} genannt wird, findet die Farbmodifikation statt, im blauen Bereich hält sich das Oxyluciferin nach der Reaktion auf und im roten Bereich liegt eine \enquote{thiazolone side pocket}, die für das Brechen der Bindungen sorgt \cite{navizet}.
 
 \begin{figure}
   \begin{subfigure}{.45\textwidth}
-    \includegraphics{Luciferase_Bereiche_Navizet.png}
-  \caption{\cite{navizet}}
-  \label{Luciferase}
+    \includegraphics[width=.9\textwidth]{Luciferase_Bereiche_Navizet.png}
+    \caption{}
   \end{subfigure}
   \begin{subfigure}{.45\textwidth}
-    \includegraphics{Luciferin_Firefly_Navizet.png}
-  \caption{\cite{navizet}}
-  \label{Glüh_Luciferin}
+    \includegraphics[width=1\textwidth]{Luciferin_Firefly_Navizet.png}
+    \caption{}
   \end{subfigure}
-  \caption{}
+  \caption{(a) Glühwürmchen Luciferase mit farblich eingezeichneten Bereichen. (b) Variante des Glühwürmchen Luciferins. \cite{navizet}}
+  \label{Luciferase}
 \end{figure}
 
-Man fand ebenfalls, dass die Breite und Elastizität, so wie die Anwesenheit von Wassermolekülen des Tunnels zur Farbgebung der Reaktion beiträgt. Diese Wassermoleküle befinden sich im benzothiazone Bestandteil. Im  Da Wasser mit sich selbst Wasserstoffbrückenbindungen eingeht, könnte das Netz an Wassermolekülen im Tunnel durch ein externes elektrostatisches Potential dazu beitragen, dass Luciferin-Bestandteile in ihren Grundzuständen stabilisiert und dadurch in seiner Farbemission verändert werden. Konkret werden die $S_0$ der thiazolon und benzothiazol Ringe stabilisiert, wodurch die Energiedifferenz zwischen $S_0$ und $S_1$ wächst und die Farbe entsprechend blauverschoben wird \cite{navizet}.
+\noindent Man fand ebenfalls, dass die Breite und Elastizität, so wie die Anwesenheit von Wassermolekülen des Tunnels zur Farbgebung der Reaktion beiträgt. Diese Wassermoleküle befinden sich im benzothiazone Bestandteil. Im  Da Wasser mit sich selbst Wasserstoffbrückenbindungen eingeht, könnte das Netz an Wassermolekülen im Tunnel durch ein externes elektrostatisches Potential dazu beitragen, dass Luciferin-Bestandteile in ihren Grundzuständen stabilisiert und dadurch in seiner Farbemission verändert werden. Konkret werden die $S_0$ der thiazolon und benzothiazol Ringe stabilisiert, wodurch die Energiedifferenz zwischen $S_0$ und $S_1$ wächst und die Farbe entsprechend blauverschoben wird \cite{navizet}.
 
 \noindent In biologischen Systemen ist diese Reaktionskette signifikant effizienter als künstliche Lichterzeugung wie durch Glühbirnen, weshalb wenig wärme durch diese  Reaktionskette entsteht. Jedoch ist die Lichtausbeute theoretisch 1 Photon pro Reaktion und in Praxis signifikant weniger als 1, da nicht jede Reaktion in Emission endet \cite{schramm}.
 
@@ -399,17 +401,17 @@ Obwohl mehr als 125 biolumineszente Fungiarten bekannt sind, lies sich nachweise
 
 \begin{figure}[t]
   \centering
-\begin{subfigure}{.45\textwidth}
-  \includegraphics[width=1.1\linewidth]{Fungal_BLZyklus_Schramm.png}
-  \label{fungal}
-  \caption{fungi \cite{schramm}}
-\end{subfigure}
-\begin{subfigure}{.45\textwidth}
-  \includegraphics[width=1.3\linewidth]{Quallen_BLZyklus_Schramm.png}
-  \label{quallen}
-  \caption{Quallen \cite{schramm}}
-\end{subfigure}
-\caption{Biolumineszente Reaktionsketten von (a)Fungi und (b)Quallen}
+  \begin{subfigure}{.45\textwidth}
+    \includegraphics[width=1.1\linewidth]{Fungal_BLZyklus_Schramm.png}
+    \label{fungal}
+    \caption{fungi \cite{schramm}}
+  \end{subfigure}
+  \begin{subfigure}{.45\textwidth}
+    \includegraphics[width=1.3\linewidth]{Quallen_BLZyklus_Schramm.png}
+    \label{quallen}
+    \caption{Quallen \cite{schramm}}
+  \end{subfigure}
+  \caption{Biolumineszente Reaktionsketten von (a)Fungi und (b)Quallen}
 \end{figure}
 
 \noindent Das besondere an fungaler Biolumineszenz ist, dass der Vorläufer \enquote{caffeic-acid} in vielen Pflanzen vorkommt. Das gestaltet die genetische Modifikation von nicht lumineszenten Pflanzen zu autolumineszenten Pflanzen durch das Einbauen der nötigen Stoffwechselwege leichter.
@@ -420,7 +422,7 @@ Für marine Organismen wird biolumineszenz zunehmend komplexer. Die Reaktionsket
 
 \noindent Obwohl die genauen Mechanismen an den Molekülen noch nicht vollständig erforscht sind, weißt man, dass die Reaktionskette zunächst analog zu den bereits bekannten verläuft. Der Stoff Coelenterazin wird zunächst oxidiert, sodass eine Peroxygruppe entsteht, die in Folgeschritten zu einem Keton abgebaut wird, wodurch ein angeregtes Produkt P* entsteht. Dafür wird das Luciferase-Enzym Aequorin eingesetzt. Anders als bei den vorherigen Reaktionsketten formt die Peroxygruppe jedoch ein metastabiles Addukt mit dem Luciferase Enzym. Das bedeutet, dass das Substrat einen chemischen Komplex mit dem Enzym bildet, der durch die umliegenden Klammern in Abbildung 7b dargestellt wird. Dieser Komplex wird auch Photoprotein genannt. Ebenfalls in der Abbildung dargestellt, ist dass in diesem Stadium Calcium-Ionen als Kofaktoren an den Komplex andocken können. Dieses Zusammenspiel von Substrat, Enzym und Calcium unterschiedet die Biolumineszenz der Qualle von den zuvor betrachteten Arten. 
 
-Zusätzlich nutzen Quallen ein weiteres Protein, welches als GFP oder \enquote{green fluorescent protein} bezeichnet wird. Dieses Protein sorgt für die grüne Farbe von biolumineszenten Quallen und führt den sogenannten \enquote{Förster resonance energy transfer}(FRET) aus. Bei diesen wird die Energie des Oxyluciferin absorbiert. Dabei wird das  GFP selbst angeregt, was ein Beispiel für indirekte Chemilumineszenz ist. Da die Energie die beim Abbau des CEI frei wird größer ist, als die, die für die Anregung des GFPs gebraucht wird, entsteht eine feste charakteristische grüne Farbe \cite{schramm}.
+\noindent Zusätzlich nutzen Quallen ein weiteres Protein, welches als GFP oder \enquote{green fluorescent protein} bezeichnet wird. Dieses Protein sorgt für die grüne Farbe von biolumineszenten Quallen und führt den sogenannten \enquote{Förster resonance energy transfer}(FRET) aus. Bei diesen wird die Energie des Oxyluciferin absorbiert. Dabei wird das  GFP selbst angeregt, was ein Beispiel für indirekte Chemilumineszenz ist. Da die Energie die beim Abbau des CEI frei wird größer ist, als die, die für die Anregung des GFPs gebraucht wird, entsteht eine feste charakteristische grüne Farbe \cite{schramm}.
 
 \subsubsection{Vertreter der Cypridinae}
 
@@ -465,7 +467,7 @@ Die Konditionen der Umgebung Meer sind besonders interessant für die Entwicklun
 
 Für den Hintergrund der starken Verbreitung, besonders in den Meeren, gibt es für verschiedene Hypothesen, die im Folgenden vorgestellt werden. Es wird angenommen, dass sich Biolumineszenz ungefähr 40 Mal unabhängig voneinander entwickelt hat \cite{widder}, was zeigt, dass sie evolutionär sinnvolle Vorteile bietet und das Kosten zu Nutzen Verhältnis auf Seiten des Nutzen liegt. Auffällig ist, dass selbst innerhalb gleicher Spezies, verschiedene Lichtemissionssysteme verwendet werden. Darunter zum Beispiel  Anglerfische, die sowohl über sekundäre Biolumineszenz durch Bakterien als auch über autolumineszente Reaktionen verfügen. Diese sind jedoch noch nicht chemisch nachvollzogen worden \cite{widder}. 
 
-Bakterien unterscheiden sich dabei in der Hinsicht, dass alle lumineszenten Bakterien die gleiche Gensequenz, die für das Luciferasesystem codiert, enthalten \cite{widder}. Sie wird \enquote{Lux Operon} genannt.
+\noindent Bakterien unterscheiden sich dabei in der Hinsicht, dass alle lumineszenten Bakterien die gleiche Gensequenz, die für das Luciferasesystem codiert, enthalten \cite{widder}. Sie wird \enquote{Lux Operon} genannt.
 
 \subsubsection{Enzym- versus Substratfokus Hypothese der Evolution von biolumineszenz}
 
@@ -475,9 +477,9 @@ Für die Ausbildung des biolumineszenten Reaktionsweges gibt es verschiedene Hyp
 
 \noindent Da Substrat und Enzym jedoch auf gegenseitiger Kompatibilität beruhen, gibt es außerdem eine Mischhypothese. Diese geht davon aus, dass der reduzierte oxidative Stress auf die migrierten Organismen, die Antioxidantien, welche nun als Luciferine bekannt sind, als Substrat für die mutiertem Enzyme frei gestellt hat. Diese Hypothese wird dadurch unterstützt, dass es wenig in Lichtemission resultierende Substrate gibt aber viele verschiedene Versionen von Luciferase Enzymen. Das spricht für eine vergangene gemeinsame Funktion die Luciferine hatten, bevor sie für Biolumineszenz spezialisiert wurden. Auch vom GFP-Protein wird angenommen, dass es zuvor potentiell als Antioxidant für reaktiven Sauerstoff agiert haben könnte \cite{widder}.
 
-In Summe gehen also alle Hypothesen davon aus, dass alle Teile des Biolumineszenzsystems zuvor dem Schutz vor reaktivem Sauerstoff dienten. Die Unterschiede liegen lediglich darin, welche Teile sich genau verändert haben.
+\noindent In Summe gehen also alle Hypothesen davon aus, dass alle Teile des Biolumineszenzsystems zuvor dem Schutz vor reaktivem Sauerstoff dienten. Die Unterschiede liegen lediglich darin, welche Teile sich genau verändert haben.
 
-Keine der genannten Hypothesen erklären das Vorkommen von terrestrischen biolumineszenten Lebewesen, wie Fungi oder Glühwürmchen, was für die evolutionäre Entwicklung von Biolumineszenz eine offene Frage bleibt. 
+\noindent Keine der genannten Hypothesen erklären das Vorkommen von terrestrischen biolumineszenten Lebewesen, wie Fungi oder Glühwürmchen, was für die evolutionäre Entwicklung von Biolumineszenz eine offene Frage bleibt. 
 
 %% generell zur Evolution kann man noch ein bisschen was schreiben 
 
@@ -486,8 +488,8 @@ Keine der genannten Hypothesen erklären das Vorkommen von terrestrischen biolum
 \subsection{Räuber und Beute Beziehungen}
 
 Obwohl nicht alle Meereslebewesen biolumineszent sind, werden viele Interaktionen zwischen Organismen durch sie beeinflusst. Dadurch entsteht ein komplexes Zwischenspiel zwischen Räuber und Beute im Meer. Ähnlich wie durch vibrante Farben an Land, kann das biolumineszente Leuchten eine Warnung für Räuber darstellen, in anderen Fällen fungiert sie invers als Lockmittel für Räuber \cite{yadav}. Bei ausgewählten Spezies von Tintenfischen, Fischen, Schrimps und anderen Arten wird bei Gefahr ein Sekret ausgestoßen, welches leuchtet und den Räuber dadurch verwirrt oder selbst markiert, damit das Beutetier fliehen kann. Dieser Prozess dauert abhängig von der Spezies zwischen 0,1 und 2,0 Sekunden \cite{yadav}. Andere Spezies wie der Anglerfisch nutzen ihre Leuchtfähigkeit auch dazu um Beute visuell zu lokalisieren \cite{yadav}.
- 
-Biolumineszenz kann außerdem als ein Mittel der Camouflage durch die sogenannte \enquote{counter illumination} genutzt werden. Counter  Illumination dient dazu, nicht von Räubern erkannt zu werden, indem Organismen die umliegenden Lichtbedingungen wahrnehmen und kopieren. Dies ist besonders effektiv in der pelagischen  Zone, wo vertikales Licht das Wasser noch durchlaufen kann. Dabei wird in der vertikalen Dimension Licht frei gesetzt, um sich innerhalb des natürlichen Lichtes zu verstecken \cite{yadav}.
+
+\noindent Biolumineszenz kann außerdem als ein Mittel der Camouflage durch die sogenannte \enquote{counter illumination} genutzt werden. Counter  Illumination dient dazu, nicht von Räubern erkannt zu werden, indem Organismen die umliegenden Lichtbedingungen wahrnehmen und kopieren. Dies ist besonders effektiv in der pelagischen  Zone, wo vertikales Licht das Wasser noch durchlaufen kann. Dabei wird in der vertikalen Dimension Licht frei gesetzt, um sich innerhalb des natürlichen Lichtes zu verstecken \cite{yadav}.
 
 \subsubsection{Biolumineszenz als Mittel der Populationsverbreitung}
 
@@ -497,7 +499,7 @@ Biolumineszente Bakterien sind im Meer stark verbreitet. Die \enquote{Bait-Hypot
 
 Besonders in Tiefseeregionen, wo die Biomasse niedriger ist und das Licht die Organismen nicht mehr erreicht, sind alternative Wege, um Partner und Artgenossen zu finden wichtig. Bakterien, Dinoflagellaten, Ctenophoren und andere kleine Arten nutzen Biolumineszenz als Kommunikationsmittel \cite{yadav}. In vielen Fällen erfolgt dies über Leuchtsignale die durch bestimmte Zeitabstände zyklisch sind. Ein Beispiel dafür sind zum Beispiel Teile der Spezies Ostracod Vargula oder Meerleucht-Erdkrabbe, dessen männliche Vertreter periodische Leuchtimpulse über den Weibchen abgeben, was diese anlockt. Dabei ist interessant, das Vertreter der Spezies die ausschließlich männlich sind, größere Augen haben, weshalb davon ausgegangen wird, dass diese dazu da sind, die nicht leuchtenden Weibchen leichter zu erkennen \cite{yadav}. Dies ist ebenfalls ein Beispiel für die häufig vorkommenden sexuellen Dimorphismen bei biolumineszenten  Spezies. Ein anderes Beispiel dafür wäre der Anglerfisch, bei dem nur die Weibchen leuchten, während die Männchen signifikant kleiner und nichtleuchtend sind \cite{herring}.
 
-Außerhalb des Meeres dient Biolumineszenz ebenfalls als Kommunikationsmittel. Der bekannteste Vertreter ist dabei das Glühwürmchen, die durch ihre Lichtfrequenz, Antwortverspätung und Flugbahn miteinander kommunizieren. Verglichen mit Meereslebewesen sind diese Eigenschaften signifikant komplexer \cite{herring}.
+\noindent Außerhalb des Meeres dient Biolumineszenz ebenfalls als Kommunikationsmittel. Der bekannteste Vertreter ist dabei das Glühwürmchen, die durch ihre Lichtfrequenz, Antwortverspätung und Flugbahn miteinander kommunizieren. Verglichen mit Meereslebewesen sind diese Eigenschaften signifikant komplexer \cite{herring}.
 
 \noindent Grundsätzlich ist schwer abzuschätzen in wie fern biolumineszenz in ökologische Geflechte eingreift, da besonders unter Wasser die Erforschung und Beobachtung in situ selbst viele Schwierigkeiten bietet. Auch abzuschätzen wie groß der Einfluss auf Organismen verschiedener Arten ist, ist dadurch stark erschwert.
 
@@ -511,11 +513,11 @@ Biolumineszenz ist nicht nur eine nützliche Eigenschaft in Ökosystemen, sonder
 
 Unabhängig von Biolumineszenz gibt es verschiedene Methoden, um Pathogene auf Oberflächen und Lebensmitteln zu erkennen. Darunter zum Beispiel die klassische mikrobiologische Untersuchung, wobei mögliche Pathogen Kolonien von Oberflächen im Labor kultiviert werden. Diese Methode  ist jedoch zeitaufwendig, da die Kultur erst wachsen muss, was mehrere Tage dauern kann \cite{novum} \cite{meile}. Hingegen können biolumineszenzbasierte Tests schnell und eindeutig zeigen, dass Pathogene vorhanden sind.  Dafür wird sich die ATP-abhängigkeit von vielen Luciferasen zu nutze gemacht. Alle Lebensformen produzieren ATP, während das Luciferase-Luciferin-System sensibel für diesen  Kofaktor ist und dadurch direktes visuelles Feedback liefert. Die Lichtintensität die durch eine Probe emittiert wird, korreliert direkt mit der vorhandenen Menge an ATP, die mit der Menge an Mikroorganismen korreliert. Deshalb können sofort Rückschlüsse über die Kontaminationsmenge getätigt werden \cite{simmons}. Durch ATP Tests können selbst in der Luft verteilte Pathogene gefunden werden, was dabei hilft, die Herkunft eines Erregers zu finden \cite{syed}. Bei dieser Methode ist  zu beachten, dass sie nur Rückschlüsse über die Anwesenheit von Mikroorganismen ausgibt und keine spezifischen Erreger erkennt. In Kombination mit der hohen Empfindlichkeit ist ihr Einsatz somit auf Flächen begrenzt die absolut mikroorganismenfrei zu sein haben.
 
-Um dieses Problem zu lösen, hat sich in der Lebensmittelindustrie, die \enquote{Rapid-Bioluminescencebased Detection} durch bioengineerte Bakteriophagen etabliert. Durch den Einsatz von pathogenspezialisierten  Bakteriophagen lässt sich die Anwesenheit spezifischer Pathogene testen anstatt nur das Vorhandensein von ATP. Das ist besonders in der Lebensmittelindustrie, wo viele Bakterienkulturen Teil der Lebensmittelproduktion sind, wichtig. Für dieses Verfahren werden auf pathogen spezialisierte Bakteriophagen durch die CRISPR-Cas Technologie zu sogenannten Reporter Phagen umgebaut. Diese enthalten dann die Gene für ein Ausgewähltes Luciferase-Luciferin-System \cite{meile}.
+\noindent Um dieses Problem zu lösen, hat sich in der Lebensmittelindustrie, die \enquote{Rapid-Bioluminescencebased Detection} durch bioengineerte Bakteriophagen etabliert. Durch den Einsatz von pathogenspezialisierten  Bakteriophagen lässt sich die Anwesenheit spezifischer Pathogene testen anstatt nur das Vorhandensein von ATP. Das ist besonders in der Lebensmittelindustrie, wo viele Bakterienkulturen Teil der Lebensmittelproduktion sind, wichtig. Für dieses Verfahren werden auf pathogen spezialisierte Bakteriophagen durch die CRISPR-Cas Technologie zu sogenannten Reporter Phagen umgebaut. Diese enthalten dann die Gene für ein Ausgewähltes Luciferase-Luciferin-System \cite{meile}.
 
-Ein Beispiel für dieses Verfahren ist der Krankheitserreger Listeria Monocytogen, der Listeriose verursacht, die eine hohe Mortalitätsrate hat. Entsprechend muss dieser vor dem Verkauf aus Lebensmitteln wie Rohmilchkäse, Fleisch und Salaten herausgefiltert werden \cite{bund}. Schnelle Erkennung  und Eliminierung ist bei Listeriose besonders wichtig, weshalb die Pathogene vollkommen aus Lebensmitteln entfernt werden müssen, damit diese verkauft werden dürfen.  Bakteriophagen können nur lebendige Wirte infizieren und tun dies in einer kurzen Zeitspanne, weshalb sie am besten geeignet sind, um auf Bakterien wie Listeria zu testen. Wenn die Bakteriophagen  den Wirt infizieren, zwingen sie ihn, ihre Gene zu transkribieren und bringen ihn danach zur Lyse, wobei die neu hergestellten Phagen frei werden. So werden die Bakteriophagen mit CRISPR-Cas dazu umgebaut, dass sie den Wirt zwingen ein ausgewähltes Luciferin zu produzieren, welches bei der Lyse frei wird. Dieses kann nun durch einen luciferasehaltigen Test erkannt werden. Durch die weiterentwicklung dieses Verfahrens gelang es ein einziges Bakterium in 25g Milch in unter 24 Stunden zu erkennen \cite{meile}.
+\noindent Ein Beispiel für dieses Verfahren ist der Krankheitserreger Listeria Monocytogen, der Listeriose verursacht, die eine hohe Mortalitätsrate hat. Entsprechend muss dieser vor dem Verkauf aus Lebensmitteln wie Rohmilchkäse, Fleisch und Salaten herausgefiltert werden \cite{bund}. Schnelle Erkennung  und Eliminierung ist bei Listeriose besonders wichtig, weshalb die Pathogene vollkommen aus Lebensmitteln entfernt werden müssen, damit diese verkauft werden dürfen.  Bakteriophagen können nur lebendige Wirte infizieren und tun dies in einer kurzen Zeitspanne, weshalb sie am besten geeignet sind, um auf Bakterien wie Listeria zu testen. Wenn die Bakteriophagen  den Wirt infizieren, zwingen sie ihn, ihre Gene zu transkribieren und bringen ihn danach zur Lyse, wobei die neu hergestellten Phagen frei werden. So werden die Bakteriophagen mit CRISPR-Cas dazu umgebaut, dass sie den Wirt zwingen ein ausgewähltes Luciferin zu produzieren, welches bei der Lyse frei wird. Dieses kann nun durch einen luciferasehaltigen Test erkannt werden. Durch die weiterentwicklung dieses Verfahrens gelang es ein einziges Bakterium in 25g Milch in unter 24 Stunden zu erkennen \cite{meile}.
 
-Eine Schwierigkeit bei dieser Methode ist jedoch, dass Bakteriophagen spezialisiert genug sind, dass mutierte Varianten des gleichen Pathogens potentiell nicht erkannt und infiziert werden. Das birgt  die Gefahr, dass ein Sample infiziert ist, ohne dass es angezeigt wird. Deshalb sollten diese Test als Unterstützung zu klassischen Verfahren eingesetzt werden, anstatt sie vollständig zu ersetzen.  Zusätzlich kann dieses Verfahren nur auf lebende Pathogene angewandt werden, geht es um Viren oder tote Bakterien, die  weiterhin humanpathogen agieren, sind Bakteriophagen nutzlos. Gleiches gilt für den ursprünglichen ATP Test. Soll dieser auf Viren testen, die kein ATP produzieren, ist er nutzlos.
+\noindent Eine Schwierigkeit bei dieser Methode ist jedoch, dass Bakteriophagen spezialisiert genug sind, dass mutierte Varianten des gleichen Pathogens potentiell nicht erkannt und infiziert werden. Das birgt  die Gefahr, dass ein Sample infiziert ist, ohne dass es angezeigt wird. Deshalb sollten diese Test als Unterstützung zu klassischen Verfahren eingesetzt werden, anstatt sie vollständig zu ersetzen.  Zusätzlich kann dieses Verfahren nur auf lebende Pathogene angewandt werden, geht es um Viren oder tote Bakterien, die  weiterhin humanpathogen agieren, sind Bakteriophagen nutzlos. Gleiches gilt für den ursprünglichen ATP Test. Soll dieser auf Viren testen, die kein ATP produzieren, ist er nutzlos.
 
 \noindent Ein Vorteil dieser Methode gegenüber klassischen Tests ist, dass die Position der Pathogene ermittelt werden kann. In der Käseherstellung erfordern traditionelle Verfahren, dass das zu überprüfende Käsesample homogenisiert wird. Dadurch gehen Informationen über den Standort der nachgewiesenen Pathogene verloren. Durch Phagen kann auf dem Produkt selbst getestet werden, wodurch Fehler in der Produktionskette und Informationen über die Herkunft der Kontaminierung herausgestellt werden  können. Liegt die Kontaminierung innerhalb des Käses ist der Ursprung wahrscheinlich ein anderer als wenn dieser auf der Oberfläche des Käses liegt. Beispielsweise kann das Bakterium L. Monocytogenes sich auch nach Pasteurisierung innerhalb der industriellen Produktion noch auf dem Käse vermehren. Findet man das Bakterium auf der Oberseite des Käses, kann dies für eine Kontamination durch zum Beispiel Kondensattropfen oder Maschinerieoberflächen sprechen. Findet man es jedoch innerhalb des Käses lässt sich darauf schließen, dass bei der Käseproduktion selbst eine Kontaminierung besteht, statt bei der Verarbeitung. \cite{kozak}.  
 
@@ -526,9 +528,9 @@ Eine Schwierigkeit bei dieser Methode ist jedoch, dass Bakteriophagen spezialisi
 
 Eine weitere Anwendung in der Landwirtschaft, ist die Nutzung bioengineerte Bakteriophagen, die wie im Fall der Menschlichen Pathogene, mit einem biolumineszenten Signal auf die Anwesenheit von Pflanzenpathogenen, antworten. Die Pflanzenkrankheit Feuerbrand kann zum Beispiel mithilfe von biolumineszenten Bakteriophagen identifiziert werden. In diesem Fall werden Bakteriophagen zu biolumineszenten Reporterphagen gebaut, die das krankheitsauslösende Pathogen Pseudomonas Cannabina pv. alisalensis infizieren. Die Bakteriophage P. Cannabina pv. aliasalensis PBSPCA1 ist eine natürlich Vorkommende Bakteriophage die das Pathogen infizieren kann. Durch das Einsetzen von Lux Genen, können diese Bakteriophagen auch hier als sofortiger Reporter fungieren, ohne dass eine mehrtägige Kultur aufgesetzt werden muss. Die Nutzung von Bakteriophagen ermöglicht es ebenfalls  leichter zwischen Pathogenen mit ähnlichem Aussehen zu unterscheiden, da Bakteriophagen sich pathogenspezifisch verhalten \cite{schofield}. In Traditionellen Verfahren, in denen Kulturen ausgewertet werden, müssen diese von Menschen durch ihr Aussehen identifiziert werden. Bei ähnlich aussehenden Bakterien kann dies zu Fehlern führen, die es durch Bakteriophagen nicht geben kann \cite{patel}.
 
-Biolumineszenz findet durch biolumineszente Fungi weitere Anwendung in der Landwirtschaft. Mithilfe des fungalen biolumineszenz Reaktionsweges, der im Folgenden mit FBP abgekürzt wird, lassen sich autobiolumineszente Pflanzen bioengineern. Der FBP ist dabei der beste für Pflanzen, da Fungi, wie zuvor erwähnt, ihren Reaktionsweg zyklisch recyclen, wodurch kein Substrat künstlich zugesetzt werden muss \cite{schramm}. FBP nutzen außerdem Caffeic acid in seinem Reaktionsweg, welche von Pflanzen hauseigen produziert wird \cite{tong}. Diese Pflanzen können dann genutzt werden, um in Echtzeit Zellprozesse zu überwachen, ohne dass wie im Fall der Glühwürmchen Luciferase konstant Substrat injiziert werden muss. Eine konkrete Anwendung dieser Pflanzen ist die Luciferase Komplementation, bei der Gen Transkription überwacht werden kann, indem man die Transkriptionsfaktoren der Luciferase and die des zu Überwachenden Gens koppelt. Wird das Zielgen nun transkribiert, wird auch die Luciferase transkribiert und die Pflanze leuchtet entsprechend. Die Transkription der Luciferase Gene kann außerdem an chemische oder mechanische Belastungen mithilfe von Promotern, gekoppelt werden. In der Landwirtschaft wird diese Technik zum Beispiel verwendet, um die Anwesenheit von inorganen Phosphaten und Sulfaten zu überwachen \cite{tong}. Viele Nutzpflanzen müssen wegen der schlechten Löslichkeit und durch Düngungsmittel auf ihre Phosphorkonzentration überwacht werden, was mit konventionellen Mitteln destruktiv auf die Pflanzen wirkt oder nicht den aktuellen Stand der Pflanze  in vivo darstellt. Deshalb ist die autobiolumineszenz eine wertvolle Alternative \cite{chiu}.
+\noindent Biolumineszenz findet durch biolumineszente Fungi weitere Anwendung in der Landwirtschaft. Mithilfe des fungalen biolumineszenz Reaktionsweges, der im Folgenden mit FBP abgekürzt wird, lassen sich autobiolumineszente Pflanzen bioengineern. Der FBP ist dabei der beste für Pflanzen, da Fungi, wie zuvor erwähnt, ihren Reaktionsweg zyklisch recyclen, wodurch kein Substrat künstlich zugesetzt werden muss \cite{schramm}. FBP nutzen außerdem Caffeic acid in seinem Reaktionsweg, welche von Pflanzen hauseigen produziert wird \cite{tong}. Diese Pflanzen können dann genutzt werden, um in Echtzeit Zellprozesse zu überwachen, ohne dass wie im Fall der Glühwürmchen Luciferase konstant Substrat injiziert werden muss. Eine konkrete Anwendung dieser Pflanzen ist die Luciferase Komplementation, bei der Gen Transkription überwacht werden kann, indem man die Transkriptionsfaktoren der Luciferase and die des zu Überwachenden Gens koppelt. Wird das Zielgen nun transkribiert, wird auch die Luciferase transkribiert und die Pflanze leuchtet entsprechend. Die Transkription der Luciferase Gene kann außerdem an chemische oder mechanische Belastungen mithilfe von Promotern, gekoppelt werden. In der Landwirtschaft wird diese Technik zum Beispiel verwendet, um die Anwesenheit von inorganen Phosphaten und Sulfaten zu überwachen \cite{tong}. Viele Nutzpflanzen müssen wegen der schlechten Löslichkeit und durch Düngungsmittel auf ihre Phosphorkonzentration überwacht werden, was mit konventionellen Mitteln destruktiv auf die Pflanzen wirkt oder nicht den aktuellen Stand der Pflanze  in vivo darstellt. Deshalb ist die autobiolumineszenz eine wertvolle Alternative \cite{chiu}.
 
-Bei dieser Methode bieten sich in Praxis jedoch weiterhin Probleme mit dem Photonenfluss also der Ausbeute und der Bereitstellung von wichtigen Vorläufern der Reaktion. Neben der FBP Reaktion, müssten die Pflanzen auch  Energie in andere Wachstumsprozesse stecken, weshalb die Ausbeute verringert und schwankend wird. Zusätzlich bietet die  Temperaturabhängigkeit des FBP Systems ein Problem, da die Temperatur in vielen Industriebereichen nicht gleichmäßig bleibt, was die weitreichende Implementation von autolumineszenten Pflanzen schwierig gestaltet \cite{tong}.
+\noindent Bei dieser Methode bieten sich in Praxis jedoch weiterhin Probleme mit dem Photonenfluss also der Ausbeute und der Bereitstellung von wichtigen Vorläufern der Reaktion. Neben der FBP Reaktion, müssten die Pflanzen auch  Energie in andere Wachstumsprozesse stecken, weshalb die Ausbeute verringert und schwankend wird. Zusätzlich bietet die  Temperaturabhängigkeit des FBP Systems ein Problem, da die Temperatur in vielen Industriebereichen nicht gleichmäßig bleibt, was die weitreichende Implementation von autolumineszenten Pflanzen schwierig gestaltet \cite{tong}.
 
 \subsection{BBIC Biosensoren}
 
@@ -559,7 +561,7 @@ Die Anwendungsmöglichkeiten von Biolumineszenz in Medizin und Forschung sind eb
 \end{figure}
 
 
-Wie bei vielen anderen biolumineszenten Methoden sind die Instrumente und Chemikalien in Relation zu klassischen Verfahren günstig, schnell und verlässlich, was in Zukunft in Menschlicher Anwendung hilfreich sein könnte. Wenn es zum Beispiel um Epi- und Pandemien geht, kann die zugehörige Technik ohne spezielle Qualifikationen schnell ein  Ergebnis liefern. Jedoch ist auch bei dieser Methode, das Emissionsspektrum klassischer Luciferasen ein Problem. Vorallem menschliche Körper enthalten viel Melanin und Stoffe wie Hämoglobin, welche sichtbares Licht stark absorbieren. Gegenüber MRTs und CTs liefert BLI dadurch ein weniger aussagekräftiges Bild, da BLI Bilder 2 dimensional sind \cite{luker}.
+\noindent Wie bei vielen anderen biolumineszenten Methoden sind die Instrumente und Chemikalien in Relation zu klassischen Verfahren günstig, schnell und verlässlich, was in Zukunft in Menschlicher Anwendung hilfreich sein könnte. Wenn es zum Beispiel um Epi- und Pandemien geht, kann die zugehörige Technik ohne spezielle Qualifikationen schnell ein  Ergebnis liefern. Jedoch ist auch bei dieser Methode, das Emissionsspektrum klassischer Luciferasen ein Problem. Vorallem menschliche Körper enthalten viel Melanin und Stoffe wie Hämoglobin, welche sichtbares Licht stark absorbieren. Gegenüber MRTs und CTs liefert BLI dadurch ein weniger aussagekräftiges Bild, da BLI Bilder 2 dimensional sind \cite{luker}.
 
 %% BLI wird auch für die in Vivo Krebsforschung eingesetzt.
 %% $^{[27]}$ erklärt bli auch nochmal ausführlich 
@@ -568,7 +570,7 @@ Wie bei vielen anderen biolumineszenten Methoden sind die Instrumente und Chemik
 
 %% ergänzen
 
-Auch wenn man durch diese und vorherige Sektionen sah, dass es durchaus viele Bereiche gibt, in denen Biolumineszenz verwendet werden kann, gibt noch viele Bereiche in denen sie noch nicht ideal ist. Ihre Lichtausbeute ist meist niedrig und die Wellenlängen im Sichtbaren Lichtspektrum sind für viele Bereiche, in denen wir mit elektromagnetischer Strahlung arbeiten ungeeignet. Dadurch, dass es sich um Enzymkomplexe handelt sind sie außerdem sehr umgebungsspezifisch und instabil, weshalb  ihre Einsetzbarkeit leidet \cite{syed}. entsprechend bedarf es mehr Forschung in diesem Bereich. 
+\noindent Auch wenn man durch diese und vorherige Sektionen sah, dass es durchaus viele Bereiche gibt, in denen Biolumineszenz verwendet werden kann, gibt noch viele Bereiche in denen sie noch nicht ideal ist. Ihre Lichtausbeute ist meist niedrig und die Wellenlängen im Sichtbaren Lichtspektrum sind für viele Bereiche, in denen wir mit elektromagnetischer Strahlung arbeiten ungeeignet. Dadurch, dass es sich um Enzymkomplexe handelt sind sie außerdem sehr umgebungsspezifisch und instabil, weshalb  ihre Einsetzbarkeit leidet \cite{syed}. entsprechend bedarf es mehr Forschung in diesem Bereich. 
 
 \newpage
 
@@ -576,7 +578,7 @@ Auch wenn man durch diese und vorherige Sektionen sah, dass es durchaus viele Be
 
 Was im vorherigen Teil bereits theoretisch vorgestellt wurde, lässt sich experimentell nachstellen. Dafür wurde sowohl ein in vivo, als auch mehrere in vitro Versuche, die Glühwürmchen Luciferasen nutzen durchgeführt. 
 
-Für alle In vitro Versuche wurde das ONE-Glo$^{\text{tm}}$ EX Luciferase Assay System Kit von  Promega \cite{promegaweb} verwendet. Es enthält ein Luciferase Essay Puffer, die Luciferase und eine Substratlösung. Dieser Teil umfasst vier verschiedene Versuche, dessen Ergebnisse, aufgrund der niedrigen Leuchtintensität schwerpunktmäßig qualitativ festgehalten und interpretiert wurden. 
+\noindent Für alle In vitro Versuche wurde das ONE-Glo$^{\text{tm}}$ EX Luciferase Assay System Kit von  Promega \cite{promegaweb} verwendet. Es enthält ein Luciferase Essay Puffer, die Luciferase und eine Substratlösung. Dieser Teil umfasst vier verschiedene Versuche, dessen Ergebnisse, aufgrund der niedrigen Leuchtintensität schwerpunktmäßig qualitativ festgehalten und interpretiert wurden. 
 
 \subsection{Methodik}
 
@@ -769,12 +771,12 @@ Die Beobachtung des Glühwürmchens ergab näherungsweise in Diagramm annäherun
 
 Versuch 1 zeigt den exponentiellen Verfall der Enzymaktivität. Betrachtet man den Messwert (56, 27.64) als Ausreißer kann man die resultierende Kurve als exponentiellen Verfall  modellieren \cite{berovic}. Daraus ergeben sich aus den Messwerten eine Halbwertszeit von ungefähr $t=109 min \ \ (\equiv 1:49 h )$. Dass die Intensität exponentiell sinkt erklärt Berovic et al.(2009) durch die Endproduktrückkopplung des Enzymsystems bei dem das Produkt Oxyluciferin die Enzymaktivität hemmt. Gleichzeitig sinkt die Substratkonzentration, durch den Luciferinabbau. Diese Hemmung ist nach seiner Studie nicht Substrat oder Kofaktorcompetitiv, weshalb das Hinzufügen von  mehr Substrat nach Verlangsamung, die Enzymaktivität nicht wieder erhöhen kann \cite{berovic}. Der gemessene Leuchtverfall liegt nah an der vom Enzymkit angegebenen Halbwertszeit von $t=115 min \ \ (\equiv 1:55 h)$ \cite{promegaanl}. Eine Fehlerquelle, die die Abweichung erklären könnte, sind die aufgenommenen Messdaten selbst, da die Fotos von einem Mobilgerät mit Leistungsschwacher Kamera aufgenommen und nicht adäquat genormt wurden. Die Zeitabstände sind ebenfalls nicht einheitlich,  was den Aufbau der Kurve verfälscht. Mit mehr Messdaten hätte sich eine aussagekräftigere Kurve ergeben. Das Auswertungsprogramm, welches benutzt wurde misst außerdem den hellsten Pixel jeder JPEG, weshalb zufälliges Rauschen und hellere Stellen durch Reflexionen beispielsweise zum Ausreißerwert geführt haben könnten. Um dieses Problem zu minimieren wurden die Auszuwertenden Bilder, die im Anhang angegeben sind auf den Boden des Reagenzglases zugeschnitten. 
 
-Trotzdem zeigen die Diagramme einen regelmäßigen Abfall der Leuchtintensität, der als Referenz genutzt werden kann, um die anderen Versuche zu kontextualisieren. 
+\noindent Trotzdem zeigen die Diagramme einen regelmäßigen Abfall der Leuchtintensität, der als Referenz genutzt werden kann, um die anderen Versuche zu kontextualisieren. 
 
 %% vergleich mit dem in der Natur und dass sich die unterscheiden
 \noindent Versuch 2 zeigt, dass das festgestellte Temperaturmaximum nicht mit dem Literaturwert, der bei 22°C liegt \cite{promegaanl}, korreliert. Das kann daran liegen, dass die Temperatur der Lösung selbst nicht gemessen wurde, sondern die des Wassers im Wasserbad. Somit kann man davon ausgehen, dass die Temperatur der Lösung verglichen mit der des Wassers leicht verzögert ist. Ein weiterer Faktor ist, dass die Messung hier im Augenmaß stattgefunden hat und keinen qualitativen Wert zeigt, weshalb das Streumaß erhöht ist. Dass die Leuchtintensität erst bei 53°C auf 0 gesunken ist, ließe sich durch die gleichen Messfehler erklären. Zusätzlich ist zu beachten, dass die Denaturierung von Enzymen ein stochastischer Prozess ist, der in einer Lösung in Summe nicht sofortig abläuft, weshalb man davon ausgehen kann, dass die Denaturierung selbst schon began bevor, die Leuchtintensität als 0 festgehalten wurde.
 
-\noindent Ebenfalls war zu beobachten, dass sich die emittierte Wellenlänge im Verlauf des Erhitzungsprozesses verändert hat. sie ging vom gelblich grünlichen Bereich(~600nm) zum orangenen Bereich(~650nm) \cite{kanada}, was zeigt, dass die emittierte Wellenlänge sich vergrößert hat und die freigesetzte Energie somit verringert. Warum die emittierte Wellenlänge sich konkret verändert bleibt eine offene Frage.
+\noindent Ebenfalls war zu beobachten, dass sich die emittierte Wellenlänge im Verlauf des Erhitzungsprozesses verändert hat. sie ging vom gelblich grünlichen Bereich(~600nm) zum orangenen Bereich(~650nm) \cite{kanada}, was zeigt, dass die emittierte Wellenlänge sich vergrößert hat und die freigesetzte Energie somit verringert. Eine mögliche Erklärung dafür ist, die Farbmodulation des Luciferase Enzyms. Die Farbmodulation hängt unteranderen von der Stabilisierung der Luciferinbestandteile durch Wasserstoffbrückenbindungen ab. Die Stabilisierung sorgt dafür, dass eine größere Energiedifferenz zwischen $S_0$ und $S_1$ entsteht \cite{navizet}. Wird die Lösung erhitzt, werden zunehmend weniger Wasserstoffbrückenbindungen gebildet, wodurch die Stabilität und damit die Energiedifferenz sinkt. Entsprechend wird die emittierte Wellenlänge rotverschoben. Dabei ist zu beachten, dass dieser Aspekt der Farbmodulation nur ein Teil dieser ist, und anderer Faktoren wie der pH-Wert und die genaue Anordnung von Orbitalen und dessen Bindungen ebenfalls Einfluss auf die emittierte Farbe nehmen.
 
 \noindent Versuch 2 enthält zwei Versuchsansätze. Der zweite der auf nur 50°C erhitzt wurde und nach dem Abkühlen wieder begann zu leuchten, tat dieses Schwächer als er es vor dem Erhitzungsprozesses tat. Dies lässt sich dadurch  erklären, dass Ansatz 1 zeigt, dass die Leuchtintensität ab 40°C beginnt zu fallen, was zeigt, dass der Denatuierungsprozess erst ab 40°C beginnt und entsprechend bei 50°C noch nicht lange genug stattfindet, um alle Enzyme irreversibel zu denaturieren. Bei Ansatz 1 erliegt das Leuchten außerdem erst bei 53°C, was zeigt, dass es bis 50°C noch stabil genug ist, um generell zu leuchten. Deshalb konnte sich ein Teil der Leuchtkraft wahrscheinlich  wiederherstellen, da nicht alle Enzyme denaturiert sind. Ansatz 1 wurde jedoch auf 80°C weiter erhitzt wodurch alle Enzyme und Luciferine denaturiert sind und entsprechend auch nach dem  Abkühlungsprozess nicht erneut leuchten konnten. 
 
@@ -986,56 +988,56 @@ public class eval {
 
 \begin{figure}[H]
 \centering
-\begin{subfigure}{.5\textwidth}
-  \centering
-  \includegraphics[width=.8\linewidth]{Pictures_BL/image0.jpeg}
-  \caption{Beginn des Experiments}
-  \label{su}
-\end{subfigure}%
-\begin{subfigure}{.5\textwidth}
-  \centering
-  \includegraphics[width=.8\linewidth]{Pictures_BL/image1.jpeg}
-  \caption{Verlauf des Experiments}
-  \label{fiub}
-\end{subfigure}
-\caption{Energiefreisetzung basierend auf der Reaktionsthermie$^{[1]}$}
-\label{fig:ts}
+  \begin{subfigure}{.5\textwidth}
+    \centering
+    \includegraphics[width=.8\linewidth]{Pictures_BL/image0.jpeg}
+    \caption{Beginn des Experiments}
+    \label{su}
+  \end{subfigure}%
+  \begin{subfigure}{.5\textwidth}
+    \centering
+    \includegraphics[width=.8\linewidth]{Pictures_BL/image1.jpeg}
+    \caption{Verlauf des Experiments}
+    \label{fiub}
+  \end{subfigure}
+  \caption{Energiefreisetzung basierend auf der Reaktionsthermie$^{[1]}$}
+  \label{fig:ts}
 \end{figure}
 
 \begin{figure}[H]
-\centering
-\begin{subfigure}{.5\textwidth}
   \centering
-  \includegraphics[width=.9\linewidth]{Pictures_BL/image3.jpeg}
-  \caption{Beginn des Experiments}
-  \label{f}
-\end{subfigure}%
-\begin{subfigure}{.5\textwidth}
-  \centering
-  \includegraphics[width=.9\linewidth]{Pictures_BL/image4.jpeg}
-  \caption{Verlauf des Experiments}
-  \label{fi:sub}
-\end{subfigure}
-\caption{Energiefreisetzung basierend auf der Reaktionsthermie$^{[1]}$}
-\label{:tes}
+  \begin{subfigure}{.5\textwidth}
+    \centering
+    \includegraphics[width=.9\linewidth]{Pictures_BL/image3.jpeg}
+    \caption{Beginn des Experiments}
+    \label{f}
+  \end{subfigure}%
+  \begin{subfigure}{.5\textwidth}
+    \centering
+    \includegraphics[width=.9\linewidth]{Pictures_BL/image4.jpeg}
+    \caption{Verlauf des Experiments}
+    \label{fi:sub}
+  \end{subfigure}
+  \caption{Energiefreisetzung basierend auf der Reaktionsthermie$^{[1]}$}
+  \label{:tes}
 \end{figure}
 
 \begin{figure}[H]
-\centering
-\begin{subfigure}{.5\textwidth}
   \centering
-  \includegraphics[width=.9\linewidth]{Pictures_BL/image5.jpeg}
-  \caption{Beginn des Experiments}
-  \label{fig}
-\end{subfigure}%
-\begin{subfigure}{.5\textwidth}
-  \centering
-  \includegraphics[width=.9\linewidth]{Pictures_BL/image6.jpeg}
-  \caption{Verlauf des Experiments}
-  \label{fig:sb}
-\end{subfigure}
-\caption{Energiefreisetzung basierend auf der Reaktionsthermie$^{[1]}$}
-\label{fites}
+  \begin{subfigure}{.5\textwidth}
+    \centering
+    \includegraphics[width=.9\linewidth]{Pictures_BL/image5.jpeg}
+    \caption{Beginn des Experiments}
+    \label{fig}
+  \end{subfigure}%
+  \begin{subfigure}{.5\textwidth}
+    \centering
+    \includegraphics[width=.9\linewidth]{Pictures_BL/image6.jpeg}
+    \caption{Verlauf des Experiments}
+    \label{fig:sb}
+  \end{subfigure}
+  \caption{Energiefreisetzung basierend auf der Reaktionsthermie$^{[1]}$}
+  \label{fites}
 \end{figure}
 
 
