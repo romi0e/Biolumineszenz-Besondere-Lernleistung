@@ -37,7 +37,9 @@
 % --- Layout ---
 \usepackage[left=4cm, right=2cm, top=2.5cm, bottom=2cm]{geometry} % Seitenränder
 \usepackage{setspace}           % line spacing
-\usepackage{fancyhdr}           % page numbers, headers
+\usepackage{fancyhdr}     
+\usepackage{parskip}
+\setlength{\parindent}{0pt} 
 \setlength{\headheight}{14.5pt}
 
 % Tiefe für Nummerierung und Inhaltsverzeichnis
@@ -132,60 +134,78 @@ Biolumineszenz als Phänomen lässt sich in vielen verschiedenen Spezies beobach
 
 \section{Chemilumineszenz}
 
+\subsection{Definition}
+
 Hinter der Biolumineszenz steckt der chemische Prozess der Chemilumineszenz, die dadurch definiert ist, dass im Rahmen einer chemischen Reaktion eines der Elektronen der reagierenden Moleküle angeregt wird. Dies resultiert in der Freisetzung elektromagnetischer Strahlung, die als sichtbares Licht wahrgenommen werden kann \cite{vasilev}.
 
 \vspace{.5cm}
 
-\noindent Chemilumineszenz lässt sich in zwei Kategorien einteilen. Bei der direkten Chemilumineszenz wird im Laufe einer chemischen Reaktion einer der Reaktionspartner energetisch angeregt, woraufhin er diese Energie direkt über die Emission eines Photons los wird. Bei der indirekten Chemilumineszenz wird die Energie stattdessen durch einen \enquote{Chemiluminescence Resonance Energy Transfer}(CRET) von einem Molekül an ein anderes weitergegeben, welches den angeregten Zustand durch die emission von Licht aufheben kann \cite{tzani}.
+Chemilumineszenz lässt sich in zwei Kategorien einteilen. Bei der direkten Chemilumineszenz wird im Laufe einer chemischen Reaktion einer der Reaktionspartner energetisch angeregt, woraufhin er diese Energie direkt über die Emission eines Photons los wird. Bei der indirekten Chemilumineszenz wird die Energie stattdessen durch einen \enquote{Chemiluminescence Resonance Energy Transfer}(CRET) von einem Molekül an ein anderes weitergegeben, welches den angeregten Zustand durch die emission von Licht aufheben kann \cite{tzani}.
 
-\noindent Dies kann durch folgende generalisierte chemische Reaktion dargestellt werden werden:
+Dies kann durch folgende generalisierte chemische Reaktion dargestellt werden werden:
 \begin{align*}
   &\text{(a) direkt:  } \ce{A + B} \ce{-> C + D\text{*}} \ce{-> C + D + h\nu \ \ (\text{Lichtemission von D})} \\
   &\text{(b) indirekt:  } \ce{A + B} \ce{-> C + D\text{*}} \ce{-> C\text{*} + D}
   \ce{-> C + D + h\nu \ \ (\text{Lichtemission von C})}
 \end{align*}
 
-\noindent Dabei kennzeichnet N* ein Molekül, das energetisch angeregt ist und $h\nu$ ein Photon mit der Frequenz $\nu$. Der einzige Unterschied in beiden Prozessen ist, dass vor der Emission des Photons, Energie zwischen Molekülen ausgetauscht wird. Deshalb bleibt der Kernprozess der Emission in beiden Fällen identisch.  
+Dabei kennzeichnet N* ein Molekül, das energetisch angeregt ist und $h\nu$ ein Photon mit der Frequenz $\nu$. Der einzige Unterschied in beiden Prozessen ist, dass vor der Emission des Photons, Energie zwischen Molekülen ausgetauscht wird. Deshalb bleibt der Kernprozess der Emission in beiden Fällen identisch.  
 
-\noindent Ein energetisch angeregtes Molekül, wird als \enquote{chemiexcited intermediate}, abgekürzt CEI, bezeichnet und durch ein Sternchen am Molekülkürzel gekennzeichnet. Sie entstehen nachdem ein Molekül eine Reaktion durchlaufen hat, bei der ein \enquote{High Energy Intermediate} oder auch HEI als Zwischenprodukt entstanden ist. Ist ein Molekül energetisch angeregt, stellt dies einen instabilen Zustand für das Molekül dar, den es möglichst schnell auflösen will. Nach Bildung des CEI wird diese Energie in Form eines Photons freigesetzt, welches dann unter anderem als sichtbares Licht verschiedener Wellenlängen von Menschen wahrgenommen werden kann. Im Gegensatz zur Fluoreszenz nimmt das Molekül dabei vorher kein Photon auf, um ein angeregtes Elektron zu erhalten, sondern erhält die nötige Energie durch die Interaktion und Veränderung durch einen Reaktionspartner innerhalb einer chemischen Reaktion \cite{vasilev}.
+Ein energetisch angeregtes Molekül, wird als \enquote{chemiexcited intermediate}, abgekürzt CEI, bezeichnet und durch ein Sternchen am Molekülkürzel gekennzeichnet. Sie entstehen nachdem ein Molekül eine Reaktion durchlaufen hat, bei der ein \enquote{High Energy Intermediate} oder auch HEI als Zwischenprodukt entstanden ist. Ist ein Molekül energetisch angeregt, stellt dies einen instabilen Zustand für das Molekül dar, den es möglichst schnell auflösen will. Nach Bildung des CEI wird diese Energie in Form eines Photons freigesetzt, welches dann unter anderem als sichtbares Licht verschiedener Wellenlängen von Menschen wahrgenommen werden kann. Im Gegensatz zur Fluoreszenz nimmt das Molekül dabei vorher kein Photon auf, um ein angeregtes Elektron zu erhalten, sondern erhält die nötige Energie durch die Interaktion und Veränderung durch einen Reaktionspartner innerhalb einer chemischen Reaktion \cite{vasilev}.
 
 \subsection{Generalisierte Mechanismen der Chemilumineszenz}
 
-\subsubsection{Chemiluminophore}
+\subsubsection{Chemiluminophore und Molekülvorraussetzungen}
 
-Alle bekannten Chemilumineszenten Stoffe, erreichten ihre Lumineszenz durch HEIs, die mindestens eine einfache \ce{-O-O-} Peroxy-Bindung aufweisen. Abbildung \ref{HEI}(a) zeigt drei mögliche HEI dieser Struktur. In diesem Kontext werden diese Bindungen im Molekül als \enquote{Chemilumiphore} bezeichnet. Das Aufbrechen dieser Sauerstoff-Bindung führt zu einem \enquote{Transitional State}(TS), der unter den richtigen Bedingungen zu einem CEI weiter reagieren kann \cite{navizet}.
+Alle bekannten Chemilumineszenten Stoffe, erreichten ihre Lumineszenz durch Moleküle, die mindestens eine einfache \ce{-O-O-} Peroxy-Bindung aufweisen. Abbildung \ref{HEI}(a) zeigt drei mögliche Strukturen, die für Chemilumineszente Eigenschaften bekannt sind. In diesem Kontext werden diese Bindungen im Molekül als \enquote{Chemilumiphore} bezeichnet. Das Aufbrechen dieser Sauerstoff-Bindung führt zu einem \enquote{Transitional State}(TS), der unter den richtigen Bedingungen zu einem CEI weiter reagieren kann \cite{navizet}.
 
-\begin{figure}[b]
-  \begin{subfigure}{.45\textwidth}
+Ebenfalls benötigt, um Chemilumineszenz auszuüben, ist ein charakteristischer Aufbau des Molekül Restes, der in Abbildung \ref{HEI}(a) als R gekennzeichnet ist. Abbildung \ref{HEI}(b) ergänzt zwei wesentliche Bestandteile eines solchen HEIs. Eine sogenannte \enquote{CT-controlling group}\footnote{CT steht in diesem Fall für \enquote{Charge Transfer}.}, die durch \ce{Hc-} gekennzeichnet ist und einen Bestandteil $\pi$, der transferierbare Elektronen enthält. $D$ ist dabei der aromatische Elektronentransferierende Teil des Moleküls, der später Partialladungen der Peroxy-Gruppe, bedingt. Die CT-controlling group macht dies durch ihre Deprotonierung möglich \cite{navizet}.
+
+\begin{figure}
+  \begin{subfigure}{.6\textwidth}
     \includegraphics[width=0.9\textwidth]{CEI_Cabello.png}
     \caption{}
   \end{subfigure}
   \begin{subfigure}{.5\textwidth}
-    \includegraphics[width=1\textwidth]{Unkatalysierter_Abbau_Cabello.png}
+    \includegraphics[width=1\textwidth]{Rest_Rolle_Navizet.png}
     \caption{}
   \end{subfigure}
-  \caption{(a) Charakteristische Struktur möglicher HEI, die Chemilumineszenz ausführen können \cite{Cabello}. (b) Unkatalysierter CIEEL Abbau eines HEIs \cite{Cabello}. }
+  \caption{(a) Charakteristische Struktur möglicher HEI, die Chemilumineszenz ausführen können \cite{Cabello}. (b) Charge Transfer in einem HEI \cite{Cabello}. }
   \label{HEI}
 \end{figure}
 
-\noindent Im Folgenden werden die möglichen Anregungsmechansimen von Molekülen mit Peroxy Gruppen veranschaulicht.
+\subsubsection{Brechen der Peroxy-Bindung zu einer Carbonyl-Gruppe}
 
-\subsubsection{Abbau eines Chemiluminophores zur Carbonyl-Gruppe}
+In Abbildung \ref{}(b) wird der thermale unimolekulare Abbau eines HEI dargestellt. Dabei kennzeichnet $S_0$ ein Molekül im Grundzustand und $T_1$ und $S_1$ ein angeregtes Molekül. Der Unterschied zwischen der Kennzeichnung $T$ und $S$ ist der Spin des angeregten Elektrons. Beide können in diesem Fall in der Emission eines Photons enden. In diesem Fall reagiert Das HEI mit Peroxy-Gruppe durch die Zugabe von Energie in Form von Wärme, die durch $\Delta$ dargestellt wird, zu mindestens einem Molekül mit Carbonyl-Gruppe. Ein Molekül im $T_1$ oder $S_1$ Zustand kann durch die Emission von Licht zu seinem $S_0$ Zustand zurückkehren \cite{Cabello}.
 
-In Abbildung \ref{HEI}(b) wird der thermale unimolekulare Abbau eines HEI dargestellt. Dabei kennzeichnet $S_0$ ein Molekül im Grundzustand und $T_1$ und $S_1$ ein angeregtes Molekül. Der Unterschied zwischen der Kennzeichnung $T$ und $S$ ist der Spin des angeregten Elektrons. Beide können in diesem Fall in der Emission eines Photons enden. In diesem Fall reagiert Das HEI mit Peroxy-Gruppe durch die Zugabe von Energie in Form von Wärme, die durch $\Delta$ dargestellt wird, zu mindestens einem Molekül mit Carbonyl-Gruppe. Ein Molekül im $T_1$ oder $S_1$ Zustand kann durch die Emission von Licht zu seinem $S_0$ Zustand zurückkehren \cite{Cabello}.
+\begin{figure}
+  \begin{subfigure}{.5\textwidth}
+    \includegraphics[width=1\textwidth]{Unkatalysierter_Abbau_Cabello.png}
+    \caption{}
+  \end{subfigure}
+  \begin{subfigure}{.5\textwidth}
+    \includegraphics[width=1.2\textwidth]{CIEEL_Decomb_Cabello.png}
+    \caption{}
+  \end{subfigure}
+  \caption{\cite{navizet} \cite{Cabello}}
+\end{figure}
 
 \vspace{.5cm}
 
-\noindent Um den Mechanismus hinter der Spaltung der Peroxid-Bindung zu Carbonyl-Gruppen zu erklären, gibt es drei hypothetische Wege, die in Abbildung \ref{Peroxydecomb} dargestellt werden. Rechts wird postuliert, dass der Abbau ein Biradikal als Zwischenprodukt involviert, dessen Instabilität, die Reaktion durch einen Ladungsrücktransfer vollendet. In diesem Fall spricht man von \enquote{Chemically Initiated Electron Exchange Luminescence}(CIEEL), die in der folgenden Sektion weiter erläutert wird \cite{navizet}. Links wird postuliert, dass eine symmetry-forbidden Retro-[2+2]-Cycloaddition stattfindet. Sollte dies der Fall sein, sollte die Reaktion nach den Woodward-Hoffmann Regeln in der Formation von angeregten Carbonyl-Gruppen enden\footnote{Die Woodward-Hoffmann Regeln werden hier nicht genauer erläutert, da sie den Umfang der Arbeit übersteigen und nicht relevant zum Thema beitragen würden.}. In diesem Fall spricht man von einer \enquote{Concerted CT-Induced Luminescence}(CTIL)\footnote{CT steht für \enquote{charge transfer}.}. Die Mitte stellt eine mögliche Kombination beider Mechanismen dar. Die Mischhypothese wird dazu verwendet experimentelle Werte zu erklären, jedoch werden im folgenden nur die Einzelfälle betrachtet \cite{Cabello}.
+Um den Mechanismus hinter der Spaltung der Peroxid-Bindung zu Carbonyl-Gruppen zu erklären, gibt es drei hypothetische Wege, die in Abbildung \ref{} dargestellt werden. Rechts wird postuliert, dass der Abbau ein Biradikal als Zwischenprodukt involviert, dessen Instabilität, die Reaktion durch einen Ladungsrücktransfer vollendet. In diesem Fall spricht man von \enquote{Chemically Initiated Electron Exchange Luminescence}(CIEEL), die in der folgenden Sektion weiter erläutert wird \cite{navizet}. Links wird postuliert, dass eine symmetry-forbidden Retro-[2+2]-Cycloaddition stattfindet. Sollte dies der Fall sein, sollte die Reaktion nach den Woodward-Hoffmann Regeln in der Formation von angeregten Carbonyl-Gruppen enden\footnote{Die Woodward-Hoffmann Regeln werden hier nicht genauer erläutert, da sie den Umfang der Arbeit übersteigen und nicht relevant zum Thema beitragen würden.}. In diesem Fall spricht man von einer \enquote{Concerted CT-Induced Luminescence}(CTIL). Die Mitte stellt eine mögliche Kombination beider Mechanismen dar. Die Mischhypothese wird dazu verwendet experimentelle Werte zu erklären, jedoch werden im folgenden nur die Einzelfälle betrachtet \cite{Cabello}.
+
+\subsubsection{CTIL Mechanismus}
+
+Abbildung \ref{CTIL}(rechts) zeigt einen weiteren möglichen Mechanismus. Bei dem \enquote{concerted Chargetranfer induced luminescence}(CTIL) entstehen keine Radikale wie beim CIEEL (Abbildung \ref{CTIL}(links)). Stattdessen wird die Ladung direkt wieder an den Aromatischen Ring gegeben, wobei die C-C Bindung bricht und zwei Ketone entstehen. Welcher der beiden Mechanismen von einem Molekül präferiert wird, hängt von den Umweltfaktoren ab. CTIL werden hauptsächlich in Vacuo nachgewiesen, während CIEEL hauptsächlich in Lösung stattfinden \cite{navizet}.
 
 \begin{figure}
   \centering
-  \includegraphics[width=.8\textwidth]{CIEEL_Decomb_Cabello.png}
-  \caption{Mögliche Mechanismen der Spaltung einer Peroxid-Bindung mit (links) CTIL. (rechts) CIEEL. (Mitte) Kombination aus beiden Mechanismen. \cite{Cabello}}
-  \label{Peroxydecomb}
+  \includegraphics[width=.5\textwidth]{CTIL_CIEEL_Reaktion_Navizet.png}
+  \caption{\cite{navizet}}
+  \label{CTIL}
 \end{figure}
 
-\subsubsection{Abbau Mechanismen}
+\subsubsection{CIEEL Mechanismus}
 
 \noindent In Abbildung \ref{ACT_Decomb} wird das HEI durch einen Elektronentransfer mit einem \ce{ACT} zu einem CEI. \ce{ACT} steht dabei für \enquote{activator} und übernimmt die Rolle eines Katalysators, indem er Elektronen des HEI annimmt. In diesem Fall, übernimmt das jeweilige \ce{ACT} Molekül zusätzlich die Lichtemission, da es als Beispiel einer indirekten Chemilumineszenz die Energie des HEI durch einen Energietransfer übernimmt \cite{Cabello}.
 
@@ -198,15 +218,6 @@ In Abbildung \ref{HEI}(b) wird der thermale unimolekulare Abbau eines HEI darges
   \includegraphics[width=1\textwidth]{ACT_Bioluminescence_Cabello.png}
   \caption{Beispiel eines CIEEL, der durch ein Aktivator Molekül katalysiert wird \cite{Cabello}.}
   \label{ACT_Decomb}
-\end{figure}
-
-\noindent Abbildung \ref{CTIL}(rechts) zeigt einen weiteren möglichen Mechanismus. $D$ ist dabei der aromatische Elektronendonatierende Teil des Moleküls, der die Partialladungen der Peroxy-Gruppe, durch die Aktivierung des CT-Mechanismus, bedingt. Bei dem \enquote{concerted Chargetranfer induced luminescence}(CTIL) entstehen keine Radikale wie beim CIEEL (Abbildung \ref{CTIL}(links)). Stattdessen wird die Ladung direkt wieder an den Aromatischen Ring gegeben, wobei die C-C Bindung bricht und zwei Ketone entstehen. Welcher der beiden Mechanismen von einem Molekül präferiert wird, hängt von den Umweltfaktoren ab. CTIL werden hauptsächlich in Vacuo nachgewiesen, während CIEEL hauptsächlich in Lösung stattfinden \cite{navizet}.
-
-\begin{figure}
-  \centering
-  \includegraphics[width=.5\textwidth]{CTIL_CIEEL_Navizet.png}
-  \caption{\cite{navizet}}
-  \label{CTIL}
 \end{figure}
 
 Zusätzlich zu den vorgestellten Mechanismen gibt es noch weitere, die den vorgestellten ähnlich sind, weshalb hier nicht alle möglichen Optionen vorgestellt werden. Außerhalb von generalisierten Mechnismen gibt es außerdem viele komplexe individuelle CL Systeme, die für die Ausarbeitung der Biolumineszenz nicht relevant sind, weshalb sie ebenfalls ausgelassen werden \cite{Cabello}.
