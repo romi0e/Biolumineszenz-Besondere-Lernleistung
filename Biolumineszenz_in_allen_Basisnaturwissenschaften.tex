@@ -1,21 +1,21 @@
 \documentclass[a4paper,10pt,ngerman]{scrartcl}
 
-% --- Engine detection ---
+% Engine detection
 \usepackage{iftex}
 
-% --- Language and quotes ---
-\usepackage{babel}              % uses "ngerman" from the class options
+% Language and quotes
+\usepackage{babel}
 \usepackage{csquotes}
-\usepackage{footnote}           % German quotation marks with \enquote
+\usepackage{footnote}
 
-% --- Fonts ---
+% Fonts
 \ifPDFTeX
   \usepackage[T1]{fontenc}
   \usepackage[utf8]{inputenc}
-  \usepackage{textcomp}         % euro and other symbols
+  \usepackage{textcomp} 
   \usepackage{lmodern}
-\else                           % XeLaTeX / LuaLaTeX
-  \usepackage{unicode-math}     % also loads fontspec
+\else 
+  \usepackage{unicode-math}
   \defaultfontfeatures{Scale=MatchLowercase}
   \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
   \setmainfont{Latin Modern Roman}
@@ -24,13 +24,13 @@
   \setmathfont{Latin Modern Math}
 \fi
 
-% KOMA headings: serif bold instead of the default bold sans-serif
+% headings: serif bold instead of the default bold sans-serif
 \setkomafont{disposition}{\normalfont\bfseries}
 
-% --- Math and chemistry ---
-\usepackage{amsmath}            % alignment and math modes
+% Math and chemistry
+\usepackage{amsmath}       
 \ifPDFTeX
-  \usepackage{amssymb}          % unicode-math covers this under XeLaTeX/LuaLaTeX
+  \usepackage{amssymb} 
 \fi
 \usepackage[version=4]{mhchem}  % chemical equations
 
@@ -46,7 +46,7 @@
 \setcounter{secnumdepth}{4}
 \setcounter{tocdepth}{4}
 
-% --- Graphics, floats, captions ---
+% Graphiken etc.
 \usepackage{graphicx}
 \graphicspath{{Images/}}
 \usepackage{caption}
@@ -55,11 +55,11 @@
 \usepackage{placeins}
 \usepackage{float}
 
-% --- Plots ---
+% Plots
 \usepackage{pgfplots}
 \pgfplotsset{width=7cm,compat=1.18}
 
-% --- Code listings ---
+% Code listings 
 \usepackage{listings}
 
 \definecolor{codegreen}{rgb}{0,0.5,0}
@@ -71,13 +71,13 @@
     keywordstyle=\color{blue}\bfseries,
     commentstyle=\color{codegreen}\itshape,
     stringstyle=\color{codepurple},
-    columns=fullflexible,           % removes the stretched letter spacing
-    keepspaces=true,                % keeps indentation intact
-    lineskip=2pt,                  % tighter lines (try -0.5pt to -2pt)
+    columns=fullflexible,         
+    keepspaces=true,             
+    lineskip=2pt,        
     showstringspaces=false,
     breaklines=true,
     breakatwhitespace=true,
-    tabsize=2,                      % narrower indentation
+    tabsize=2,       
     aboveskip=0.6em,
     belowskip=0.6em,
     xleftmargin=0.5em,
@@ -97,6 +97,7 @@ in allen Basisnaturwissenschaften}}
 \renewcommand{\headrulewidth}{0pt}
 
 \begin{document}
+
 \maketitle
 \setstretch{1.5}
 \thispagestyle{empty} % Keine Seitenzahl
