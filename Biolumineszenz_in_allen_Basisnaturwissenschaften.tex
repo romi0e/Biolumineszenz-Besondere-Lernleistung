@@ -607,63 +607,69 @@ Auch wenn man durch diese und vorherige Sektionen sah, dass es durchaus viele An
 
 Was im vorherigen Teil bereits theoretisch vorgestellt wurde, lässt sich experimentell nachstellen. Dafür wurde sowohl ein in vivo, als auch mehrere in vitro Versuche, die Glühwürmchen Luciferasen nutzen durchgeführt. 
 
-\noindent Für alle In vitro Versuche wurde das ONE-Glo$^{\text{tm}}$ EX Luciferase Assay System Kit von  Promega \cite{promegaweb} verwendet. Es enthält ein Luciferase Essay Puffer, die Luciferase und eine Substratlösung. Dieser Teil umfasst vier verschiedene Versuche, dessen Ergebnisse, aufgrund der niedrigen Leuchtintensität schwerpunktmäßig qualitativ festgehalten und interpretiert wurden. 
+Für alle In vitro Versuche wurde das ONE-Glo$^{\text{tm}}$ EX Luciferase Assay System Kit von Promega \cite{promegaweb} verwendet. Es enthält ein Luciferase Essay Puffer, die zugehörige Luciferase und eine Substratlösung. Dieses Assay Kit verwendet eine Modizifierte Version des Glühwürmchen Luciferase Systems. Dieser Teil umfasst vier verschiedene Versuche, dessen Ergebnisse, aufgrund der niedrigen Leuchtintensität schwerpunktmäßig qualitativ festgehalten und interpretiert wurden. 
 
 \subsection{Methodik}
 
-Für Versuch 1 wurden 10 $\mu l$ Enzymlösung mit 20 $\mu l$ Substratlösung, bei Raumtemperatur und atmosphärischem Druck, in einem Reagenzglas vermischt und in den in unregelmäßigen Zeitabständen gemessen. Messungen wurden in Form von Bildaufnahmen eines iPhone 2020 SE gemacht. Im Zuge des Versuchs wurden 6 Bilder aufgenommen die durch ein Programm quantitativ ausgewertet wurden. Das Programm nimmt eine jpeg an und konvertiert diese zu einem greyscale 2D Pixelarray, woraus dann der Pixel mit dem  höchsten Helligkeitswert von 1-100 gesucht und Ausgegeben wird. Die Bilder wurden dafür zugeschnitten, so dass nur  der Boden des Reagenzglases im der Bilddatei zu sehen ist, um Fehler durch helle Reflexionen im Glas zu vermeiden. Der Quellcode befindet sich im Literaturverzeichnis. Die resultierenden Werte können außerdem genutzt werden, um eine näherungsweise Halbwertszeit der Leuchtintensität zu berechnen. Dafür kann man die Halbwertszeit der Substratumsetzung als exponentiellen Verfall mit $S(t) = S_0e^{-kt}$ modellieren \cite{berovic} \cite{nagar}, wobei $S(t)$ die Substratkonzentration und $S_0$ die Substratkonzentration zu Beginn der Reaktion darstellt. Für den Kontrollversuch reicht es aus, die Halbwertszeit aus den Messdaten zu berechnen. Diese wurde mit der vereinfachten Formel $\frac{1}{2} = q^h$, wobei $q$ der Verfallsfaktor und $h$ die Halbwertszeit  ist berechnet. $q$ und $n$ können mithilfe der Messdaten bestimmt werden. Zu bedenken ist, dass dies eine mathematische Annäherung ist,  die den komplexen Verlauf einer Enzym-Substrat Reaktion nicht genau darstellt, da diese genauer durch Differentialgleichungen modelliert werden müssten \cite{nagar}. Das Ziel dieses Versuches war es, einen Kontrollversuch für die folgenden Versuche mit gleichen Reagenzien zu haben.
-  
-\noindent Für Versuch 2 wurde zunächst ein Ansatz mit 20 $\mu l$ : 20 $\mu l$ Enzymlösung zu Substratpuffer in einem Reagenzglas vermischt und in einem  Eisbad auf 10°C heruntergekühlt. Der Ansatz wurde daraufhin im gleichen Wasserbad auf einer Heizplatte stetig erhitzt, wobei die Wassertemperatur  mit einem Thermometer gemessen wurde. Die Leuchtintensität des Ansatzes wurde qualitativ, relativ zum hellsten Wert abgeschätzt, da die Reaktionsumgebung zu hell war und der Ansatz zu dunkel, um eine quantitative Leuchtintensität zu messen. Das Wasser wurde bis auf 80°C erhitzt und das Reagenzglas im Anschluss wieder abgekühlt. In einem  separaten Reagenzglas wurde ein identischer Ansatz auf 50°C erhitzt und wieder abgekühlt. Beide Ansätze haben ungefähr 10 Sekunden auf ihrer höchsten Temperatur verbracht bevor sie aus dem Wasserbad entfernt wurden. Ziel des Versuches war es, das Verhalten des Substrat-Enzym-Komplexes und das resultierende Leuchtverhalten auf die Veränderung der Temperatur festzustellen.
+Für Versuch 1 wurden 10 $\mu l$ Enzymlösung mit 20 $\mu l$ Substratlösung, bei Raumtemperatur und atmosphärischem Druck, in einem Reagenzglas vermischt und in unregelmäßigen Zeitabständen gemessen. Messungen wurden in Form von Bildaufnahmen eines iPhone 2020 SE gemacht. Im Zuge des Versuchs wurden 6 Bilder aufgenommen die durch ein Programm quantitativ ausgewertet wurden. Das Programm nimmt eine jpeg an und konvertiert diese zu einem greyscale 2D Pixelarray, woraus dann der Pixel mit dem  höchsten Helligkeitswert von 1-100 gesucht und ausgegeben wird. Die Bilder wurden dafür zugeschnitten, so dass nur der Boden des Reagenzglases im der Bilddatei zu sehen ist, um Fehler durch helle Reflexionen im Glas zu vermeiden. Der Quellcode befindet sich im Literaturverzeichnis. Die resultierenden Werte können außerdem genutzt werden, um näherungsweise eine Halbwertszeit der Leuchtintensität zu berechnen. Dafür kann man die Halbwertszeit der Substratumsetzung als exponentiellen Verfall mit $S(t) = S_0e^{-kt}$ modellieren \cite{berovic} \cite{nagar}, wobei $S(t)$ die Substratkonzentration und $S_0$ die Substratkonzentration zu Beginn der Reaktion darstellt. Für den Kontrollversuch reicht es aus, die Halbwertszeit aus den Messdaten zu berechnen. Diese wurde mit der vereinfachten Formel $\frac{1}{2} = q^h$, wobei $q$ der Verfallsfaktor und $h$ die Halbwertszeit ist berechnet. $q$ und $n$ können mithilfe eines Regressionsgraphen der Messdaten in Geogebra bestimmt werden. Das Ziel dieses Versuches war es, einen Kontrollversuch für die folgenden Versuche mit gleichen Reagenzien zu haben.
 
-\noindent Für Versucht 3 wurde zunächst geprüft welchen pH-Wert die Lösung hat, indem ein 10 $\mu l$ : 40 $\mu l$ Enzym zu Substrat Ansatz in einem Reagenzglas vermischt wurde und 2 Tropfen Universalindikator hinzugefügt wurden. Nach Feststellung des pH-wertes wurden verschiedene Ansätze im gleichen Mischverhältnis angesetzt denen dann jeweils Tropfenweise 0,1 M \ce{NaOH} oder 0,1 M \ce{HCl} zugegeben wurde und die resultierende Leuchtintensitätsveränderung qualitativ festgehalten wurde. Dabei ist zu beachten, dass die Interpretation von Indikatorfarben zunächst nicht  genau ist und dass der Indikator nur verwendet wurde, um den pH-Wert der Originallösung zu bestimmen. In den folgenden Ansätzen wurde kein Indikator mehr beigefügt, um die Leuchtintensität nicht zu beeinflussen. Auch bei der Bestimmung des pH-Wertes durch einen  Indikator kann man nicht auf den absolut genauen pH-Wert schließen, da auch der Indikator mit dem System interagieren kann, was den pH-Wert verschieben kann. Ziel des Versuches war es, das Verhalten des Enzym-Substrat-Komplexes basierend auf dem pH-Wert zu prüfen. 
+\vspace{.5cm}
 
-\noindent Für Versuch 4 wurde ein lebendes weibliches Glühwürmchen der Art Lamprohiza splendidula in einem Becherglas mit einem äußeren Wasserbad erhitzt. Im Wasser des Wasserbades befand sich ein Thermometer. Das Wasserbad wurde ausgehend von 10°C auf 40°C Grad erhitzt, während das Glühwürmchen auf dem Boden  des Becherglasess saß. Die Leuchtintensität wurde qualitativ, ausgehend vom hellsten Zeitpunkt relativ modelliert und in einem Graphen festgehalten. Dabei ist der gesundheitliche Stand des Glühwürmchens zu Beginn des Versuches bereits nicht ideal gewesen, weshalb auch durch die niedrige Anzahl an Versuchsdurchläufen($N=1$) nur begrenzt Rückschlüsse gezogen werden können. Ziel des Versuches war es, die Reaktion eines lebenden Organismus und dessen Leuchtfähigkeit auf eine Temperaturerhöhung zu untersuchen, um diese mit den in vitro Werten abzugleichen.
+Für Versuch 2 wurde zunächst ein Ansatz mit 20 $\mu l$ : 20 $\mu l$ Enzymlösung zu Substratlösung in einem Reagenzglas vermischt und in einem Eisbad auf 10°C heruntergekühlt. Der Ansatz wurde daraufhin im gleichen Wasserbad auf einer Heizplatte stetig erhitzt, wobei die Wassertemperatur mit einem Thermometer gemessen wurde. Die Leuchtintensität des Ansatzes wurde qualitativ, relativ zum hellsten Wert abgeschätzt, da die Reaktionsumgebung zu hell war und der Ansatz zu dunkel, um eine quantitative Leuchtintensität zu messen. Das Wasser wurde bis auf 80°C erhitzt und das Reagenzglas im Anschluss wieder abgekühlt. In einem separaten Reagenzglas wurde ein identischer Ansatz auf 50°C erhitzt und wieder abgekühlt. Beide Ansätze haben ungefähr 10 Sekunden auf ihrer höchsten Temperatur verbracht bevor sie aus dem Wasserbad entfernt wurden. Ziel des Versuches war es, das Verhalten des Substrat-Enzym-Komplexes und das resultierende Leuchtverhalten auf die Veränderung der Temperatur festzustellen.
+
+\vspace{.5cm}
+
+Für Versucht 3 wurde zunächst geprüft welchen pH-Wert die Lösung hat, indem ein 20 $\mu l$ : 20 $\mu l$ Enzym zu Substrat Ansatz in einem Reagenzglas vermischt wurde und 2 Tropfen Universalindikator hinzugefügt wurden. Nach Feststellung des pH-wertes wurden verschiedene Ansätze im gleichen Mischverhältnis angesetzt denen dann jeweils Tropfenweise 0,1 M \ce{NaOH} oder 0,1 M \ce{HCl} zugegeben wurde und die resultierende Leuchtintensitätsveränderung qualitativ festgehalten wurde. Diese Ansätze enthielten keinen Indikator mehr, damit dieser nicht mit der Leuchtintensität interagieren kann. Dabei ist zu beachten, dass die Interpretation von Indikatorfarben nicht genau ist und dass der Indikator nur verwendet wurde, um den pH-Wert der Originallösung zu bestimmen. Ziel des Versuches war es, das Verhalten des Enzym-Substrat-Komplexes basierend auf dem pH-Wert zu prüfen. 
+
+\vspace{.5cm}
+
+Für Versuch 4 wurde ein lebendes weibliches Glühwürmchen der Art Lamprohiza Splendidula in einem Becherglas mit einem äußeren Wasserbad erhitzt. Im Wasser des Wasserbades befand sich ein Thermometer. Das Wasserbad wurde ausgehend von 10°C auf 40°C Grad erhitzt, während das Glühwürmchen auf dem Boden  des Becherglasess saß. Die Leuchtintensität wurde qualitativ, ausgehend vom hellsten Zeitpunkt relativ modelliert und in einem Graphen festgehalten. Ziel des Versuches war es, die Reaktion eines lebenden Organismus und dessen Leuchtfähigkeit auf eine Temperaturerhöhung zu untersuchen, um diese mit den in vitro Werten abzugleichen.
 
 \subsection{Ergebnisse}
 
 \subsubsection{Versuch 1}
 
-Diagramm a und b zeigen den Verlauf der Leuchtintensität von Versuch 1.
+Diagramm \ref{Versuch1}a und \ref{Versuch1}b zeigen den Verlauf der Leuchtintensität von Versuch 1.
 
 \begin{figure}[H]
   \centering
   \begin{subfigure}{0.45\textwidth}
-\begin{tikzpicture}
-\begin{axis}[
-    width=\linewidth,
-    height=0.2\textheight,
-    ymin=0,
-    ymax=100,
-    xlabel={Zeit $t$ (min)},
-]
-    \addplot+ [
-        smooth,
-    ] coordinates {
-        (0,37.95) (41,24.68) (56,27.64) (82,22.41) (88,22.04) (99, 18.24)
-    };
-\end{axis}
-\end{tikzpicture}
-\caption{Hellster Pixel (0-100)}
-\end{subfigure}
-% Diagramm [1] Aber in % 
-\begin{subfigure}{0.45\textwidth}
-\begin{tikzpicture}
-\begin{axis}[
-    width=\linewidth,
-    height=0.2\textheight,
-    ymin=0,
-    ymax=100,
-    xlabel={Zeit $t$ (min)},
-]
-    \addplot+ [
-        smooth,
-    ] coordinates {
-        (0,100) (41,65) (56,73) (82,59) (88,58) (99, 48)
-    };
-\end{axis}
-\end{tikzpicture}
-\caption{Helligkeit relativ zum 1. Messwert (\%)}
-\end{subfigure}
+    \begin{tikzpicture}
+      \begin{axis}[
+        width=\linewidth,
+        height=0.2\textheight,
+        ymin=0,
+        ymax=100,
+        xlabel={Zeit $t$ (min)},
+        ]
+        \addplot+ [
+          smooth,
+        ] coordinates {
+          (0,37.95) (41,24.68) (56,27.64) (82,22.41) (88,22.04) (99, 18.24)
+        };
+      \end{axis}
+    \end{tikzpicture}
+    \caption{Hellster Pixel (0-100)}
+  \end{subfigure} 
+  \begin{subfigure}{0.45\textwidth}
+    \begin{tikzpicture}
+      \begin{axis}[
+        width=\linewidth,
+        height=0.2\textheight,
+        ymin=0,
+        ymax=100,
+        xlabel={Zeit $t$ (min)},
+        ]
+        \addplot+ [
+          smooth,
+        ] coordinates {
+          (0,100) (41,65) (56,73) (82,59) (88,58) (99, 48)
+        };
+      \end{axis}
+    \end{tikzpicture}
+  \caption{Helligkeit relativ zum 1. Messwert (\%)}
+  \end{subfigure}
+  \label{Versuch1}
 \end{figure}
 
 \subsubsection{Versuch 2}
@@ -691,35 +697,35 @@ Veränderung der Leuchtintensität basierend auf der Temperatur des Wasserbades:
 \end{center}
 \hfill \break 
 
-\noindent Nachdem die Lösung sich wieder auf Raumtemperatur heruntergekühlt hatte, war für Ansatz 1, der auf 80°C erhitzt wurde kein erneutes Leuchten festzustellen. 
+Nachdem die Lösung sich wieder auf Raumtemperatur heruntergekühlt hatte, war für Ansatz 1, der auf 80°C erhitzt wurde kein erneutes Leuchten festzustellen. 
 
-\noindent In Ansatz 2, der auf nur 50 °C erhitzt wurde, begann die Lösung nach kurzer Abkühlzeit  wieder zu Leuchten, jedoch ungefähr um die Hälfte vermindert, verglichen mit der Leuchtintensität vor der Erhitzung.
- 
-\noindent Zusätzlich konnte beobachtet werden, dass sich die Farbe des Leuchtens von dem grünlich gelben Ton in Abbildung 12a im Verlauf des Erhitzens zu einem orangefarbenen Ton verändert hat, was man in Abbildung 12b sieht.
+In Ansatz 2, der auf nur 50 °C erhitzt wurde, begann die Lösung nach kurzer Abkühlzeit wieder zu Leuchten, jedoch ungefähr um die Hälfte vermindert, verglichen mit der Leuchtintensität vor der Erhitzung.
 
-\begin{figure}[t]
-\centering
-\begin{subfigure}{.5\textwidth}
+Zusätzlich konnte beobachtet werden, dass sich die Farbe des Leuchtens von dem grünlich gelben Ton in Abbildung \ref{preVersuch} im Verlauf des Erhitzens zu einem orangefarbenen Ton verändert hat, was man in Abbildung \ref{postVersuch} sieht.
+
+\begin{figure}
   \centering
-  \includegraphics[width=.65\linewidth]{Luciferase_preHeat.png}
-  \caption{Beginn des Experiments}
-  \label{fig:su}
-\end{subfigure}%
-\begin{subfigure}{.5\textwidth}
-  \centering
-  \includegraphics[width=.65\linewidth]{Luciferase_postHeat.png}
-  \caption{Verlauf des Experiments}
-  \label{fig:sub}
-\end{subfigure}
-\caption{Energiefreisetzung basierend auf der Reaktionsthermie}
-\label{fig:tes}
+    \begin{subfigure}{.5\textwidth}
+    \centering
+    \includegraphics[width=.65\linewidth]{Luciferase_preHeat.png}
+    \caption{Beginn des Experiments}
+    \label{preVersuch}
+  \end{subfigure}%
+  \begin{subfigure}{.5\textwidth}
+    \centering
+    \includegraphics[width=.65\linewidth]{Luciferase_postHeat.png}
+    \caption{Verlauf des Experiments}
+    \label{postVersuch}
+  \end{subfigure}
+  \caption{Energiefreisetzung basierend auf der Reaktionsthermie}
+  \label{Farbveränderung}
 \end{figure}
 
 \subsubsection{Versuch 3}
 
 Die Substratpuffer und Enzymlösung ohne Zusätze liegt laut Indikator mit orange-gelber Farbe im mittleren sauren Bereich. Das Mischen von Indikator und leuchtender Substrat-Enzym-Lösung sorgte dafür, dass das Leuchten sofort aufhörte.
 
-\noindent Beim mischen der Lösung mit entweder \ce{HCl}(saurer) oder \ce{NaOH}(alkalischer) ergaben sich Folgende Beobachtungen: 
+Beim mischen der Lösung mit entweder \ce{HCl}(saurer) oder \ce{NaOH}(alkalischer) ergaben sich Folgende Beobachtungen: 
 \hfill \break 
 
 \begin{center}
@@ -746,72 +752,72 @@ Die Substratpuffer und Enzymlösung ohne Zusätze liegt laut Indikator mit orang
 \end{center}
 \hfill \break 
 
-\noindent Diagramm a zeigt eine Annäherung an die Veränderung des pH-Wertes basierend auf der Säure/Basen-Stärke.
+Diagramm \ref{Versuch3} zeigt eine Annäherung an die Veränderung des pH-Wertes basierend auf der Säure/Basen-Stärke und des anfänglichen pH-Wertes des Puffers.
 
 \subsubsection{Versuch 4}
 
-Die Beobachtung des Glühwürmchens ergab näherungsweise in Diagramm annäherungsweise Diagramm (b)
-
-\begin{figure}[H]
+Die Beobachtung des Glühwürmchens ergab näherungsweise einen Leuchtintensitätsverlauf, der in Diagramm \ref{Versuch4} dargestellt wird.
+\begin{figure}
   \begin{subfigure}{0.45\textwidth}
-  \begin{tikzpicture}
-\begin{axis}[
-    ymin=0,
-    ymax=110,
-    xmin=0,
-    xmax=14,
-    xlabel={Annäherungsweise: pH-Wert der lösung},
-    ylabel={realive Leuchtintensität},
-]
-    \addplot+ [
-        smooth,
-    ] coordinates {
-        (1,0)(2,50) (3,100) (4,98) (5,90) (6,60) (7,30)(8,10)(9,0)
-    };
-\end{axis}
-\end{tikzpicture}
-\caption{Diagramm Versuch 3}
-\end{subfigure}
-\begin{subfigure}{0.45\textwidth}
-  \begin{tikzpicture}
-  
-\begin{axis}[
-    ymin=0,
-    ymax=110,
-    xlabel={Temperatur am Boden des Glases T(°C)},
-    ylabel={Relative Leuchtintensität(\%)},
-]
-    \addplot+ [
-        smooth,
-        mark=none, 
-    ] coordinates {
-        (11,45)(12,45)(14,50)(17,55)(19,60)(20,65)(21,70)(22,75)(23,80)(24,90)
-        (25,100)(26,100)(28,95)(29,90)(30,80)(31,70)(32,60)(33,50)(34,40)(35,25)
-        (36,15)(38,10)(39,5)(40,0)
-    };
-\end{axis}
-\end{tikzpicture}
-\caption{Diagramm Versuch 4}
-\end{subfigure}
+    \begin{tikzpicture}
+      \begin{axis}[
+        ymin=0,
+        ymax=110,
+        xmin=0,
+        xmax=14,
+        xlabel={Annäherungsweise: pH-Wert der lösung},
+        ylabel={realive Leuchtintensität},
+        ]
+        \addplot+ [
+          smooth,
+        ] coordinates {
+          (1,0)(2,50) (3,100) (4,98) (5,90) (6,60) (7,30)(8,10)(9,0)
+        };
+        \end{axis}
+      \end{tikzpicture}
+    \caption{Diagramm Versuch 3}
+    \label{Versuch3}
+  \end{subfigure}
+  \begin{subfigure}{0.45\textwidth}
+    \begin{tikzpicture}
+      \begin{axis}[
+        ymin=0,
+        ymax=110,
+        xlabel={Temperatur am Boden des Glases T(°C)},
+        ylabel={Relative Leuchtintensität(\%)},
+        ]
+        \addplot+ [
+          smooth,
+          mark=none, 
+        ] coordinates {
+          (11,45)(12,45)(14,50)(17,55)(19,60)(20,65)(21,70)(22,75)(23,80)(24,90)
+          (25,100)(26,100)(28,95)(29,90)(30,80)(31,70)(32,60)(33,50)(34,40)(35,25)
+          (36,15)(38,10)(39,5)(40,0)
+        };
+      \end{axis}
+    \end{tikzpicture}
+    \caption{Diagramm Versuch 4}
+    \label{Versuch4}
+  \end{subfigure}
 \end{figure}
-
 
 \subsection{Auswertung} 
 
-Versuch 1 zeigt den exponentiellen Verfall der Enzymaktivität. Betrachtet man den Messwert (56, 27.64) als Ausreißer kann man die resultierende Kurve als exponentiellen Verfall  modellieren \cite{berovic}. Daraus ergeben sich aus den Messwerten eine Halbwertszeit von ungefähr $t=109 min \ \ (\equiv 1:49 h )$. Dass die Intensität exponentiell sinkt erklärt Berovic et al.(2009) durch die Endproduktrückkopplung des Enzymsystems bei dem das Produkt Oxyluciferin die Enzymaktivität hemmt. Gleichzeitig sinkt die Substratkonzentration, durch den Luciferinabbau. Diese Hemmung ist nach seiner Studie nicht Substrat oder Kofaktorcompetitiv, weshalb das Hinzufügen von  mehr Substrat nach Verlangsamung, die Enzymaktivität nicht wieder erhöhen kann \cite{berovic}. Der gemessene Leuchtverfall liegt nah an der vom Enzymkit angegebenen Halbwertszeit von $t=115 min \ \ (\equiv 1:55 h)$ \cite{promegaanl}. Eine Fehlerquelle, die die Abweichung erklären könnte, sind die aufgenommenen Messdaten selbst, da die Fotos von einem Mobilgerät mit Leistungsschwacher Kamera aufgenommen und nicht adäquat genormt wurden. Die Zeitabstände sind ebenfalls nicht einheitlich,  was den Aufbau der Kurve verfälscht. Mit mehr Messdaten hätte sich eine aussagekräftigere Kurve ergeben. Das Auswertungsprogramm, welches benutzt wurde misst außerdem den hellsten Pixel jeder JPEG, weshalb zufälliges Rauschen und hellere Stellen durch Reflexionen beispielsweise zum Ausreißerwert geführt haben könnten. Um dieses Problem zu minimieren wurden die Auszuwertenden Bilder, die im Anhang angegeben sind auf den Boden des Reagenzglases zugeschnitten. 
+Versuch 1 zeigt den Abfall der Enzymaktivität. Betrachtet man den Messwert (56, 27.64) als Ausreißer kann man die resultierende Kurve als exponentiellen Verfall  modellieren \cite{berovic}. Daraus ergeben sich aus den Messwerten eine Halbwertszeit von ungefähr $t=109 min \ \ (\equiv 1:49 h )$. Dass die Intensität exponentiell sinkt erklärt Berovic et al.(2009) durch die Endproduktrückkopplung des Enzymsystems bei dem das Produkt Oxyluciferin die Enzymaktivität hemmt. Gleichzeitig sinkt die Substratkonzentration, durch den Luciferinabbau. Diese Hemmung ist nach dieser Studie nicht Substrat oder Kofaktorcompetitiv, weshalb das Hinzufügen von mehr Substrat nach Verlangsamung, die Enzymaktivität nicht wieder erhöhen kann \cite{berovic}. Der gemessene Leuchtverfall liegt nah an der vom Enzymkit angegebenen Halbwertszeit von $t=115 min \ \ (\equiv 1:55 h)$ \cite{promegaanl}. Eine Fehlerquelle, die die Abweichung erklären könnte, sind die aufgenommenen Messdaten selbst, da die Fotos von einem Mobilgerät mit Leistungsschwacher Kamera aufgenommen und nicht adäquat genormt wurden. Die Zeitabstände sind ebenfalls nicht einheitlich, was den Aufbau der Kurve verfälscht. Mit mehr Messdaten hätte sich eine aussagekräftigere Kurve ergeben. Das Auswertungsprogramm, welches benutzt wurde misst außerdem den hellsten Pixel jeder JPEG, weshalb zufälliges Rauschen und hellere Stellen durch Reflexionen beispielsweise zum Ausreißerwert geführt haben könnten. Um dieses Problem zu minimieren wurden die Auszuwertenden Bilder, die im Anhang angegeben sind auf den Boden des Reagenzglases zugeschnitten. Ebenfalls zu bedenken ist, dass die genannte Berechnungsmethodik eine mathematische Annäherung ist, die den komplexen Verlauf einer Enzym-Substrat Reaktion nicht genau darstellt, da diese genauer durch Differentialgleichungen modelliert werden müssten \cite{nagar}. 
 
-\noindent Trotzdem zeigen die Diagramme einen regelmäßigen Abfall der Leuchtintensität, der als Referenz genutzt werden kann, um die anderen Versuche zu kontextualisieren. 
+Trotzdem zeigen die Diagramme einen regelmäßigen Abfall der Leuchtintensität, der als Referenz genutzt werden kann, um die anderen Versuche zu kontextualisieren. 
 
-%% vergleich mit dem in der Natur und dass sich die unterscheiden
-\noindent Versuch 2 zeigt, dass das festgestellte Temperaturmaximum nicht mit dem Literaturwert, der bei 22°C liegt \cite{promegaanl}, korreliert. Das kann daran liegen, dass die Temperatur der Lösung selbst nicht gemessen wurde, sondern die des Wassers im Wasserbad. Somit kann man davon ausgehen, dass die Temperatur der Lösung verglichen mit der des Wassers leicht verzögert ist. Ein weiterer Faktor ist, dass die Messung hier im Augenmaß stattgefunden hat und keinen qualitativen Wert zeigt, weshalb das Streumaß erhöht ist. Dass die Leuchtintensität erst bei 53°C auf 0 gesunken ist, ließe sich durch die gleichen Messfehler erklären. Zusätzlich ist zu beachten, dass die Denaturierung von Enzymen ein stochastischer Prozess ist, der in einer Lösung in Summe nicht sofortig abläuft, weshalb man davon ausgehen kann, dass die Denaturierung selbst schon began bevor, die Leuchtintensität als 0 festgehalten wurde.
+Versuch 2 zeigt, dass das festgestellte Temperaturmaximum nicht mit dem Literaturwert, der bei 22°C liegt \cite{promegaanl}, korreliert. Das kann daran liegen, dass die Temperatur der Lösung selbst nicht gemessen wurde, sondern die des Wassers im Wasserbad. Somit kann man davon ausgehen, dass die Temperatur der Lösung verglichen mit der des Wassers leicht verzögert ist. Ein weiterer Faktor ist, dass die Messung hier im Augenmaß stattgefunden hat und keinen qualitativen Wert zeigt, weshalb das Streumaß erhöht ist. Dass die Leuchtintensität erst bei 53°C auf 0 gesunken ist, ließe sich durch die gleichen Messfehler erklären. Zusätzlich ist zu beachten, dass die Denaturierung von Enzymen ein stochastischer Prozess ist, der in einer Lösung in Summe nicht sofortig abläuft, weshalb man davon ausgehen kann, dass die Denaturierung selbst schon began bevor, die Leuchtintensität als 0 festgehalten wurde.
 
-\noindent Ebenfalls war zu beobachten, dass sich die emittierte Wellenlänge im Verlauf des Erhitzungsprozesses verändert hat. sie ging vom gelblich grünlichen Bereich(~600nm) zum orangenen Bereich(~650nm) \cite{kanada}, was zeigt, dass die emittierte Wellenlänge sich vergrößert hat und die freigesetzte Energie somit verringert. Eine mögliche Erklärung dafür ist, die Farbmodulation des Luciferase Enzyms. Die Farbmodulation hängt unteranderen von der Stabilisierung der Luciferinbestandteile durch Wasserstoffbrückenbindungen ab. Die Stabilisierung sorgt dafür, dass eine größere Energiedifferenz zwischen $S_0$ und $S_1$ entsteht \cite{navizet}. Wird die Lösung erhitzt, werden zunehmend weniger Wasserstoffbrückenbindungen gebildet, wodurch die Stabilität und damit die Energiedifferenz sinkt. Entsprechend wird die emittierte Wellenlänge rotverschoben. Dabei ist zu beachten, dass dieser Aspekt der Farbmodulation nur ein Teil dieser ist, und anderer Faktoren wie der pH-Wert und die genaue Anordnung von Orbitalen und dessen Bindungen ebenfalls Einfluss auf die emittierte Farbe nehmen.
+Ebenfalls war zu beobachten, dass sich die emittierte Wellenlänge im Verlauf des Erhitzungsprozesses verändert hat. sie ging vom gelblich grünlichen Bereich(~600nm) zum orangenen Bereich(~650nm) \cite{kanada}, was zeigt, dass die emittierte Wellenlänge sich vergrößert hat und die freigesetzte Energie somit verringert. Eine mögliche Erklärung dafür ist, die Farbmodulation des Luciferase Enzyms. Die Farbmodulation hängt unteranderen von der Stabilisierung der Luciferinbestandteile durch Wasserstoffbrückenbindungen ab. Die Stabilisierung sorgt dafür, dass eine größere Energiedifferenz zwischen $S_0$ und $S_1$ entsteht \cite{navizet}. Wird die Lösung erhitzt, werden zunehmend weniger Wasserstoffbrückenbindungen gebildet, wodurch die Stabilität und damit die Energiedifferenz sinkt. Entsprechend wird die emittierte Wellenlänge rotverschoben. Dabei ist zu beachten, dass dieser Aspekt der Farbmodulation nur ein Teilfaktor ist, und andere Faktoren wie der pH-Wert und die genaue Anordnung von Orbitalen und dessen Bindungen ebenfalls Einfluss auf die emittierte Farbe nehmen.
 
-\noindent Versuch 2 enthält zwei Versuchsansätze. Der zweite der auf nur 50°C erhitzt wurde und nach dem Abkühlen wieder begann zu leuchten, tat dieses Schwächer als er es vor dem Erhitzungsprozesses tat. Dies lässt sich dadurch  erklären, dass Ansatz 1 zeigt, dass die Leuchtintensität ab 40°C beginnt zu fallen, was zeigt, dass der Denatuierungsprozess erst ab 40°C beginnt und entsprechend bei 50°C noch nicht lange genug stattfindet, um alle Enzyme irreversibel zu denaturieren. Bei Ansatz 1 erliegt das Leuchten außerdem erst bei 53°C, was zeigt, dass es bis 50°C noch stabil genug ist, um generell zu leuchten. Deshalb konnte sich ein Teil der Leuchtkraft wahrscheinlich  wiederherstellen, da nicht alle Enzyme denaturiert sind. Ansatz 1 wurde jedoch auf 80°C weiter erhitzt wodurch alle Enzyme und Luciferine denaturiert sind und entsprechend auch nach dem  Abkühlungsprozess nicht erneut leuchten konnten. 
+Versuch 2 enthält zwei Versuchsansätze. Der zweite der auf nur 50°C erhitzt wurde und nach dem Abkühlen wieder begann zu leuchten, tat dies Schwächer als er es vor dem Erhitzungsprozesses tat. Dies lässt sich dadurch erklären, dass Ansatz 1 zeigt, dass die Leuchtintensität ab 40°C beginnt zu fallen, was zeigt, dass der Denatuierungsprozess erst ab 40°C beginnt und entsprechend bei 50°C noch nicht lange genug stattfindet, um alle Enzyme irreversibel zu denaturieren. Bei Ansatz 1 erliegt das Leuchten außerdem erst bei 53°C, was zeigt, dass es bis 50°C noch stabil genug ist, um zu leuchten. Deshalb konnte sich ein Teil der Leuchtkraft wahrscheinlich  wiederherstellen, da nicht alle Enzyme irreversibel denaturiert sind. Ansatz 1 wurde jedoch auf 80°C weiter erhitzt wodurch alle Enzyme und Luciferine denaturiert sind und entsprechend auch nach dem Abkühlungsprozess nicht erneut leuchten konnten. 
 
-\noindent Versuch 4 ist ebenfalls im Augenmaß vermessen, weshalb die Temperaturabhängigkeitskurve nicht absolut aussagekräftig ist. Auch ist die Temperaturabhängigkeitsmessung abhängig vom Überleben des Glühwürmchens was nach einer Erhitzung von 40°C nicht mehr gegeben war. Jedoch lässt sich trotzdem im Vergleich mit den zuvor gezeigten Temperaturoptima eine klare Korrelation zwischen in vivo und in vitro zeigen. Hier liegt das Optimum dabei näher am Literaturwert von 22°C \cite{promegaanl}.
+Versuch 4 ist ebenfalls im Augenmaß vermessen, weshalb die Temperaturabhängigkeitskurve nicht absolut aussagekräftig ist. Auch ist die Temperaturabhängigkeitsmessung abhängig vom Überleben des Glühwürmchens was nach einer Erhitzung von 40°C nicht mehr gegeben war. Dabei war der gesundheitliche Stand des Glühwürmchens zu Beginn des Versuches bereits nicht ideal gewesen, weshalb auch durch die niedrige Anzahl an Versuchsdurchläufen($N=1$) nur begrenzt Rückschlüsse gezogen werden können. Jedoch lässt sich trotzdem im Vergleich mit den zuvor gezeigten Temperaturoptima eine klare Korrelation zwischen in vivo und in vitro zeigen. Hier liegt das Optimum mit 23°C dabei näher am Literaturwert von 22°C \cite{promegaanl}. 
 
-\noindent Versuch 3 der die pH-Abhängigkeit des Enzym-Substrat Systems aufzeigt ergab, dass das Enzym natürlicherweise in einem leicht sauren Puffer arbeitet. Das pH-Spektrum kann annähernd modelliert werden, ist jedoch auch nur eine Schätzung, weshalb auch hier ein großes Streumaß vorliegt. Das Enzym zeigt dabei eine niedrige Toleranz für pH-Wertänderungen, was innerhalb biologischer Systeme kein großes Problem darstellt, da Zellen generell kompartmentalisiert sind und somit wenig pH-Wertänderungen stattfinden. Zusätzlich hilft der Puffer des Kits dabei, dass der pH-Wet trotz Zugabe von starken Säuren und Basen nicht direkt weit vom Ursprungswert abweicht. Das spricht im Zweifelsfall sogar für eine niedrigere pH-Änderungstoleranz.
+Versuch 3 der die pH-Abhängigkeit des Enzym-Substrat Systems aufzeigt ergab, dass das Enzym natürlicherweise in einem leicht sauren Puffer arbeitet. Auch bei der Bestimmung des pH-Wertes durch einen Indikator kann man nicht auf den absolut genauen pH-Wert schließen, da auch der Indikator mit dem System interagieren kann, was den pH-Wert verschieben kann. Das pH-Spektrum kann annähernd modelliert werden, ist jedoch auch nur eine Schätzung, weshalb auch hier ein großes Streumaß vorliegt. Das Enzym zeigt dabei eine niedrige Toleranz für pH-Wertänderungen, was innerhalb biologischer Systeme kein großes Problem darstellt, da eukaryotische Zellen meist kompartmentalisiert sind und somit wenig pH-Wertänderungen stattfinden. Wie dieses Problem in Prokaryoten gelöst wird ist unbekannt. Zusätzlich hilft der Puffer des Kits dabei, dass der pH-Wet trotz Zugabe von starken Säuren und Basen nicht weit vom Ursprungswert abweicht. Das spricht im Zweifelsfall sogar für eine niedrigere pH-Änderungstoleranz.
+
+%% Ist das unbekannt?
 
 \section{Conclusion}
 
