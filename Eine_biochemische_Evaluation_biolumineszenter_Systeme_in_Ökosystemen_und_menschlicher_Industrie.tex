@@ -39,7 +39,11 @@
 % --- Layout ---
 \usepackage[left=4cm, right=2cm, top=2.5cm, bottom=2cm]{geometry} % Seitenränder
 \usepackage{setspace}           % line spacing
-\usepackage{fancyhdr}     
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}                 % clears header AND footer
+\fancyhead[L]{\leftmark}   % whatever you had in the header
+\fancyhead[R]{\thepage}    % page number only at top right   
 \usepackage{parskip}
 \setlength{\parindent}{0pt} 
 \setlength{\headheight}{14.5pt}
@@ -143,6 +147,7 @@
 \newpage 
 \thispagestyle{empty} % Keine Seitenzahl
 \tableofcontents
+\thispagestyle{empty} % Keine Seitenzahl
 
 \newpage
 
