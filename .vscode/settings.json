@@ -36,6 +36,7 @@
         "Cypridina",
         "Cypridinae",
         "cypridinaeigene",
+        "Dimorphismen",
         "Dinoflagellaten",
         "Eduktkonzentrationen",
         "endo",
@@ -84,6 +85,7 @@
         "Oxyluciferin",
         "Peroxy",
         "Peroxyoxalat",
+        "Populationsverbreitung",
         "Promega",
         "Regressionsgraphen",
         "relokalisiert",
@@ -97,7 +99,10 @@
         "Substratumsetzung",
         "Substratumsetzungen",
         "Symbionten",
-        "Thermie"
+        "Thermie",
+        "Vargula",
+        "vibrante",
+        "Zarubin"
     ],
     "workbench.colorTheme": "Lunar Pink"
 }
